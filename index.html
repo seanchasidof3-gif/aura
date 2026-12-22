@@ -3,9 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aura · Live markets</title>
-<meta name="description" content="Aura: live market charts for every ticker, with candlesticks, indicators, drawing tools, a full-market screener, heatmaps and buy/sell ratings. View only, no trading.">
-<link rel="icon" href="icon.png">
+<title>Aura Markets: live stock charts, candlesticks and buy/sell ratings</title>
+<meta name="description" content="Aura Markets: free live stock market charts for every ticker. Candlesticks, indicators, drawing tools, buy and sell ratings, a stock screener, S&amp;P 500 and crypto heatmaps. View only, no sign-up.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seanchasidof3-gif.github.io/aura/">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#0a2540">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aura Markets">
+<meta property="og:title" content="Aura Markets: live stock charts and buy/sell ratings">
+<meta property="og:description" content="Live candlestick charts for every ticker, buy and sell ratings, a screener and market heatmaps. Free, view only.">
+<meta property="og:url" content="https://seanchasidof3-gif.github.io/aura/">
+<meta property="og:image" content="https://seanchasidof3-gif.github.io/aura/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://seanchasidof3-gif.github.io/aura/share.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","name":"Aura Markets","alternateName":["Aura","Aura live markets"],"url":"https://seanchasidof3-gif.github.io/aura/",
+  "description":"Live stock market charts with candlesticks, buy and sell ratings, a screener and heatmaps. View only.",
+  "potentialAction":{"@type":"SearchAction","target":"https://seanchasidof3-gif.github.io/aura/?s={search_term_string}","query-input":"required name=search_term_string"}},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Is Aura Markets free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every chart, rating and screener on Aura Markets is free to view, with no sign-up."}},
+  {"@type":"Question","name":"Can I trade on Aura Markets?","acceptedAnswer":{"@type":"Answer","text":"No. Aura Markets is view only: you can study live charts and ratings, but you cannot buy, sell or open an account."}},
+  {"@type":"Question","name":"How are the Aura team ratings made?","acceptedAnswer":{"@type":"Answer","text":"Automated research bots vote on each stock: one reads the chart, one scores the business on deep value and quality, and an AI reviews the whole setup. A sell vote from the chart or AI reviewer caps a rating at Neutral. They are not financial advice."}}]}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -75,7 +96,7 @@ footer p{max-width:80ch;margin:0 0 10px}
 <body>
 <nav><div class="w">
   <a class="brand" href="#top"><img src="icon.png" alt="">Aura</a>
-  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a></div>
+  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#about">About</a></div>
   <span class="view">View only · no trading</span>
 </div></nav>
 <div class="tape" id="tape"></div>
@@ -132,6 +153,12 @@ footer p{max-width:80ch;margin:0 0 10px}
     <h2>Crypto, 24/7</h2>
     <p class="sub">Every major coin, sized by market value and coloured by its 24-hour move.</p>
     <div class="box" id="crypto"></div>
+  </section>
+  <section id="about">
+    <h2>About Aura Markets</h2>
+    <p class="sub">Aura Markets is a free, view-only website for following the stock market live. Search any stock, ETF, index, currency, commodity or cryptocurrency to see a live candlestick chart with indicators such as moving averages, RSI and MACD, plus drawing tools and time frames from one minute to monthly.</p>
+    <p class="sub">Each ticker shows a technical buy or sell rating from moving averages and oscillators. The Aura team ratings add a second opinion from automated research bots that look for cheap, unloved companies with strong cash flow, and check business quality. The screener filters the whole US market, and the heatmaps show the S&amp;P 500 and crypto at a glance.</p>
+    <p class="sub">There is nothing to sign up for and nothing to buy: Aura Markets cannot place trades.</p>
   </section>
 </div>
 </main>
