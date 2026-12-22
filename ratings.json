@@ -1,0 +1,401 @@
+{
+ "updated": "2026-12-22T20:22:41+00:00",
+ "picks": [
+  {
+   "symbol": "ELF",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 65/100: - ROE only 7%; - thin margin 4%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 23 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "KODK",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 65/100: - ROE only -11%; - thin margin -8%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 13 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "TREX",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 100/100: + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 24 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 79 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "CHA",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 100/100: + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 9 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "NAT",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 100/100: + ROE 34%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 8 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "TRLV",
+   "rating": "Strong buy",
+   "score": 0.73,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 55/100: - ROE only -46%; - thin margin -41%; + debt/equity < 1; + positive free cash flow; - shrinking revenue; + P/E 27 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "PAYX",
+   "rating": "Strong buy",
+   "score": 0.68,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 85/100: + ROE 47%; + profit margin >=10%; - high debt (D/E 1.2); + positive free cash flow; + growing revenue; + P/E 17 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; + RSI 59 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "TAC",
+   "rating": "Strong buy",
+   "score": 0.6,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "quality 15/100: - ROE only 6%; - thin margin 5%; - high debt (D/E 2.2); + positive free cash flow; - shrinking revenue; - P/E 40 rich or negative; - weak liquidity"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "VSNT",
+   "rating": "Buy",
+   "score": 0.54,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 70/100: - ROE only 8%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; - shrinking revenue; + P/E 5 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 66 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "KBR",
+   "rating": "Buy",
+   "score": 0.5,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 60/100: + ROE 27%; - thin margin 6%; - high debt (D/E 1.6); + positive free cash flow; + growing revenue; + P/E 9 reasonable; - weak liquidity"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "AVEX",
+   "rating": "Buy",
+   "score": 0.45,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 50/100: ? ROE>=15% (no data); - thin margin 2%; + debt/equity < 1; ? positive free cash flow (no data); + growing revenue; + P/E 33 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 79 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "EZPW",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 70/100: + ROE 15%; - thin margin 10%; + debt/equity < 1; - negative free cash flow; + growing revenue; + P/E 9 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "DPC",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 50/100: ? ROE>=15% (no data); - thin margin -17%; + debt/equity < 1; ? positive free cash flow (no data); + growing revenue; + P/E 33 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "AMRZ",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 80/100: - ROE only 10%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 18 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 56 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "IQMX",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "quality 35/100: ? ROE>=15% (no data); - thin margin 0%; + debt/equity < 1; ? positive free cash flow (no data); + growing revenue; - P/E -18 rich or negative; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "COHR",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 65/100: - ROE only 9%; + profit margin >=10%; + debt/equity < 1; - negative free cash flow; + growing revenue; + P/E 16 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 36 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "AXTI",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "quality 80/100: - ROE only 6%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 14 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 42 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "MP",
+   "rating": "Sell",
+   "score": -0.53,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "quality 35/100: - ROE only -2%; - thin margin -8%; + debt/equity < 1; - negative free cash flow; + growing revenue; - P/E 153 rich or negative; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 41 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "FLO",
+   "rating": "Strong sell",
+   "score": -0.67,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "quality 40/100: - ROE only 2%; - thin margin 1%; - high debt (D/E 1.5); + positive free cash flow; - shrinking revenue; + P/E 12 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 50 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "IREN",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "quality 25/100: - ROE only -34%; - thin margin -194%; - high debt (D/E 2.0); - negative free cash flow; - shrinking revenue; + P/E 27 reasonable; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "USAR",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "quality 25/100: - ROE only -5%; - thin margin 0%; + debt/equity < 1; - negative free cash flow; ? growing revenue (no data); - P/E -9 rich or negative; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 45 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "METC",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "quality 20/100: - ROE only -15%; - thin margin -12%; - high debt (D/E 1.3); - negative free cash flow; + growing revenue; - P/E 134 rich or negative; + current ratio >=1"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+    }
+   ]
+  }
+ ]
+}
