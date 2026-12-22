@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:42:09+00:00",
+ "updated": "2026-12-22T23:43:11+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -92,24 +92,6 @@
    ]
   },
   {
-   "symbol": "FLO",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 72/100 (Burry deep value 85, Buffett quality 40): + FCF yield 28%; + EV/EBITDA 6.5; + P/B 0.9; + 56% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE only "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
-    }
-   ]
-  },
-  {
    "symbol": "EZPW",
    "rating": "Neutral",
    "score": 0.0,
@@ -124,6 +106,24 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 72 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "FLO",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 72/100 (Burry deep value 85, Buffett quality 40): + FCF yield 28%; + EV/EBITDA 6.5; + P/B 0.9; + 56% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE only "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 50 healthy"
     }
    ]
   },
@@ -249,7 +249,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
     }
    ]
   },
