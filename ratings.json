@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:47:16+00:00",
+ "updated": "2026-12-22T23:49:18+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -10,12 +10,12 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 30/100 (Burry deep value 0, Buffett quality 100): - FCF yield 1%; - EV/EBITDA 15.8; - P/B 5.1; - 14% below 52-week high; - debt above cash; + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
+     "why": "value 30/100 (Burry deep value 0, Buffett quality 100): - FCF yield 1%; - EV/EBITDA 15.8; - P/B 5.1; - 12% below 52-week high; - debt above cash; + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 77 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 90 healthy"
     }
    ]
   },
@@ -195,7 +195,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 27 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
     }
    ]
   },
@@ -285,7 +285,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 31 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 39 healthy"
     }
    ]
   }
