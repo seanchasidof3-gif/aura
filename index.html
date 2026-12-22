@@ -92,6 +92,13 @@ h2{font-weight:700;font-size:30px;line-height:1.1;margin:0 0 6px}
 .earn{margin:0}.earn a{display:block;padding:14px 18px;border:1px solid var(--line);border-radius:14px;color:var(--sky);text-decoration:none;font-weight:600}.earn a:hover{border-color:var(--sky)}
 .nofund{color:var(--mut);margin:0;padding:18px;border:1px dashed var(--line);border-radius:16px;align-self:start}
 @media(max-width:980px){.filegrid{grid-template-columns:minmax(0,1fr)}#news{height:640px}}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:thin}
+.tabs button{flex:none;background:transparent;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tabs button:hover{color:inherit;border-color:var(--sky)}.tabs button.on{background:var(--sky);border-color:var(--sky);color:#04121f}
+.hubgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.hubgrid .box{height:520px}.hubgrid .wide{grid-column:1/-1;height:600px}
+.hubgrid h3{grid-column:1/-1;margin:10px 0 -4px;font-size:17px}
+@media(max-width:980px){.hubgrid{grid-template-columns:minmax(0,1fr)}}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 footer{border-top:1px solid var(--line);background:var(--deep);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:50px}
 footer p{max-width:80ch;margin:0 0 10px}
@@ -103,7 +110,7 @@ footer p{max-width:80ch;margin:0 0 10px}
 <body>
 <nav><div class="w">
   <a class="brand" href="#top"><img src="icon.png" alt="">Aura</a>
-  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#file">News</a><a href="#about">About</a></div>
+  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#hub">Hub</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#file">News</a><a href="#about">About</a></div>
   <span class="view">View only · no trading</span>
 </div></nav>
 <div class="tape" id="tape"></div>
@@ -159,6 +166,12 @@ footer p{max-width:80ch;margin:0 0 10px}
     <h2>Markets at a glance</h2>
     <p class="sub">Indices, futures, bonds, currencies and crypto, updating live.</p>
     <div class="two"><div class="box" id="overview"></div><div class="box" id="hot"></div></div>
+  </section>
+  <section id="hub">
+    <h2>Markets hub</h2>
+    <p class="sub">Every corner of the market in one place. Pick a tab; everything updates live.</p>
+    <div class="tabs" id="hubTabs" role="tablist"></div>
+    <div id="hubBody"></div>
   </section>
   <section id="heatmap">
     <h2>S&amp;P 500 heatmap</h2>
@@ -251,6 +264,59 @@ document.getElementById("find").addEventListener("submit", e => {
   e.preventDefault(); const s = guess(document.getElementById("q").value);
   if (s) { chart(s); document.getElementById("chart-sec").scrollIntoView({behavior: "smooth"}); }
 });
+
+/* Markets hub: tabs of live market widgets (official TradingView embeds), loaded when a tab opens */
+const IDX = [["FOREXCOM:SPXUSD","S&P 500"],["FOREXCOM:NSXUSD","Nasdaq 100"],["FOREXCOM:DJI","Dow 30"],["CAPITALCOM:RTY","Russell 2000"],
+  ["CAPITALCOM:VIX","VIX"],["TVC:DXY","US dollar index"],["INDEX:NKY","Nikkei 225"],["XETR:DAX","DAX"],["TVC:UKX","FTSE 100"],
+  ["EURONEXT:PX1","CAC 40"],["TVC:HSI","Hang Seng"],["TVC:TA35","Tel Aviv 35"]];
+const FUT = [["COMEX:GC1!","Gold"],["COMEX:SI1!","Silver"],["NYMEX:CL1!","Crude oil (WTI)"],["NYMEX:BB1!","Brent oil"],
+  ["NYMEX:NG1!","Natural gas"],["COMEX:HG1!","Copper"],["NYMEX:PL1!","Platinum"],["CBOT:ZC1!","Corn"],["CBOT:ZW1!","Wheat"],
+  ["CBOT:ZS1!","Soybeans"],["CME_MINI:ES1!","S&P 500 futures"],["CME_MINI:NQ1!","Nasdaq futures"]];
+const BONDS = [["TVC:US02Y","US 2-year"],["TVC:US05Y","US 5-year"],["TVC:US10Y","US 10-year"],["TVC:US30Y","US 30-year"],
+  ["TVC:DE10Y","Germany 10-year"],["TVC:GB10Y","UK 10-year"],["TVC:JP10Y","Japan 10-year"],["TVC:IL10Y","Israel 10-year"]];
+const quotes = (title, rows) => ({symbolsGroups: [{name: title, symbols: rows.map(([s, d]) => ({name: s, displayName: d}))}],
+  showSymbolLogo: true, width: "100%", height: "100%"});
+const HUB = {
+  "Indices": [["wide", "advanced-chart", {symbol: "FOREXCOM:SPXUSD", interval: "D", autosize: true, style: "3", hide_side_toolbar: true, withdateranges: true}],
+              ["", "market-quotes", quotes("World indices", IDX)],
+              ["", "stock-heatmap", {dataSource: "SPX500", grouping: "sector", blockSize: "market_cap_basic", blockColor: "change", hasTopBar: true, width: "100%", height: "100%"}]],
+  "Stocks": [["", "hotlists", {exchange: "US", dateRange: "1D", showChart: true, width: "100%", height: "100%"}],
+             ["", "stock-heatmap", {dataSource: "AllUSA", grouping: "sector", blockSize: "market_cap_basic", blockColor: "change", hasTopBar: true, width: "100%", height: "100%"}],
+             ["wide", "screener", {defaultColumn: "overview", defaultScreen: "most_capitalized", market: "america", width: "100%", height: "100%"}]],
+  "Crypto": [["", "crypto-coins-heatmap", {dataSource: "Crypto", blockSize: "market_cap_calc", blockColor: "24h_close_change|5", hasTopBar: true, width: "100%", height: "100%"}],
+             ["", "market-quotes", quotes("Top coins", [["BITSTAMP:BTCUSD","Bitcoin"],["BITSTAMP:ETHUSD","Ether"],["COINBASE:SOLUSD","Solana"],
+               ["BITSTAMP:XRPUSD","XRP"],["COINBASE:DOGEUSD","Dogecoin"],["COINBASE:ADAUSD","Cardano"],["COINBASE:AVAXUSD","Avalanche"],
+               ["COINBASE:LINKUSD","Chainlink"],["COINBASE:SHIBUSD","Shiba Inu"],["COINBASE:PEPEUSD","Pepe"],["COINBASE:SUIUSD","Sui"],["COINBASE:LTCUSD","Litecoin"]])],
+             ["wide", "screener", {defaultColumn: "overview", screener_type: "crypto_mkt", displayCurrency: "USD", width: "100%", height: "100%"}]],
+  "Futures": [["", "market-quotes", quotes("Commodities and index futures", FUT)],
+              ["", "advanced-chart", {symbol: "COMEX:GC1!", interval: "60", autosize: true, style: "1", hide_side_toolbar: true}],
+              ["wide", "advanced-chart", {symbol: "NYMEX:CL1!", interval: "60", autosize: true, style: "1", withdateranges: true}]],
+  "Forex": [["wide", "forex-cross-rates", {currencies: ["EUR","USD","JPY","GBP","CHF","AUD","CAD","NZD","CNY","ILS"], width: "100%", height: "100%"}],
+            ["wide", "forex-heat-map", {currencies: ["EUR","USD","JPY","GBP","CHF","AUD","CAD","NZD","CNY","ILS"], width: "100%", height: "100%"}]],
+  "Bonds": [["", "market-quotes", quotes("Government bond yields", BONDS)],
+            ["", "advanced-chart", {symbol: "TVC:US10Y", interval: "D", autosize: true, style: "3", hide_side_toolbar: true, withdateranges: true}]],
+  "ETFs": [["wide", "etf-heatmap", {dataSource: "AllUSEtf", blockSize: "aum", blockColor: "change", grouping: "asset_class", hasTopBar: true, width: "100%", height: "100%"}],
+           ["", "market-quotes", quotes("Popular ETFs", [["AMEX:SPY","S&P 500"],["NASDAQ:QQQ","Nasdaq 100"],["AMEX:IWM","Russell 2000"],
+             ["AMEX:GLD","Gold"],["AMEX:SLV","Silver"],["AMEX:USO","Oil"],["NASDAQ:TLT","20+ yr Treasuries"],["NASDAQ:IBIT","Bitcoin"],
+             ["AMEX:XLE","Energy"],["AMEX:XLF","Financials"],["NASDAQ:SMH","Semiconductors"],["AMEX:EIS","Israel"]])],
+           ["", "hotlists", {exchange: "AMEX", dateRange: "1D", showChart: true, width: "100%", height: "100%"}]],
+  "Calendar": [["wide", "events", {importanceFilter: "0,1", countryFilter: "us,eu,gb,jp,cn,il,de,ca", width: "100%", height: "100%"}]],
+  "Top stories": [["", "timeline", {feedMode: "market", market: "stock", displayMode: "regular", width: "100%", height: "100%"}],
+                  ["", "timeline", {feedMode: "market", market: "crypto", displayMode: "regular", width: "100%", height: "100%"}],
+                  ["wide", "timeline", {feedMode: "all_symbols", displayMode: "regular", width: "100%", height: "100%"}]],
+};
+function hub(tab){
+  document.querySelectorAll("#hubTabs button").forEach(b => b.classList.toggle("on", b.dataset.t === tab));
+  const parts = HUB[tab];
+  document.getElementById("hubBody").innerHTML = '<div class="hubgrid">' +
+    parts.map(([cls], i) => `<div class="box ${cls}" id="hub${i}"></div>`).join("") + "</div>";
+  parts.forEach(([, name, cfg], i) => widget("hub" + i, name, cfg));
+  try { localStorage.setItem("hubTab", tab); } catch (e) {}
+}
+document.getElementById("hubTabs").innerHTML = Object.keys(HUB).map(t => `<button type="button" role="tab" data-t="${t}">${t}</button>`).join("");
+document.getElementById("hubTabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) hub(b.dataset.t); });
+let hubStart = "Indices"; try { hubStart = HUB[localStorage.getItem("hubTab")] ? localStorage.getItem("hubTab") : hubStart; } catch (e) {}
+hub(hubStart);
 
 /* Aura team ratings, published by the Aura app every few minutes */
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
