@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:34:00+00:00",
+ "updated": "2026-12-22T23:36:02+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -285,7 +285,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
     }
    ]
   }
