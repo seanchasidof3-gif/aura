@@ -8,7 +8,7 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://aurastockmarket.com/">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="theme-color" content="#05070f">
+<meta name="theme-color" content="#08080a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura Markets">
 <meta property="og:title" content="Aura Markets: live stock charts and buy/sell ratings">
@@ -28,183 +28,206 @@
   {"@type":"Question","name":"How are the Aura team ratings made?","acceptedAnswer":{"@type":"Answer","text":"Automated research bots vote on each stock: one reads the chart, one scores the business on deep value and quality, and an AI reviews the whole setup. A sell vote from the chart or AI reviewer caps a rating at Neutral. They are not financial advice."}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a2540;--deep:#071a2e;--card:#0f2f50;--line:rgba(143,211,255,.16);--ink:#f3f8ff;--mut:#9fb6cc;--sky:#8fd3ff;--pink:#ff5c8a;--buy:#3ddc97;--sell:#ff5c8a}
+:root{--bg:#08080a;--panel:#111114;--panel2:#16161a;--line:#25252b;--line2:#34343c;--ink:#f2f2ee;--mut:#8a8a93;--dim:#5c5c66;
+  --acc:#d4ff3a;--buy:#3dff9a;--sell:#ff4d5e;--warn:#ffb020;--side:244px;
+  --disp:"Unbounded",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Space Grotesk",system-ui,-apple-system,sans-serif;overflow-x:clip}
-a{color:var(--sky)}
-.w{max-width:1240px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:20;background:rgba(7,26,46,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;gap:22px;height:62px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none}
-.brand img{width:32px;height:32px;border-radius:9px}
-.links{display:flex;gap:18px;overflow-x:auto;flex:1;scrollbar-width:none}.links::-webkit-scrollbar{display:none}
-.links a{flex:none;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;padding:8px 0}
-.links a:hover{color:var(--ink)}
-.view{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap}
-.tape{background:var(--deep);border-bottom:1px solid var(--line);min-height:46px}
-header{padding:34px 0 18px}
-h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
-h1 b{font-weight:700}
-.lead{color:var(--mut);max-width:62ch;margin:0}
-form.find{display:flex;gap:10px;margin:22px 0 0;max-width:560px}
-form.find input{flex:1;height:50px;border-radius:12px;border:1px solid var(--line);background:var(--deep);color:var(--ink);font:600 17px "Space Grotesk",sans-serif;padding:0 16px;text-transform:uppercase}
-form.find input:focus{outline:2px solid var(--sky);outline-offset:1px}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.35;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:22px 22px}
+a{color:var(--acc)}
+::selection{background:var(--acc);color:#000}
 button{font:inherit;cursor:pointer}
-.go{height:50px;padding:0 22px;border-radius:12px;border:0;background:var(--sky);color:#06203a;font-weight:700}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
-.chips button{border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;min-height:36px}
-.chips button:hover,.chips button.on{color:var(--ink);border-color:var(--sky)}
-.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;margin:22px 0 8px}
-.box{background:var(--deep);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-#chart{height:min(72vh,640px);min-height:440px}
-.side{display:grid;gap:16px;grid-template-rows:auto 1fr}
-.side .box{min-height:200px}
-#info{height:200px}
-#ta{height:440px}
-.symhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0}
-.symhead b{font-size:26px}.symhead span{color:var(--mut);font-size:14px}
-section{padding:46px 0 6px}
-h2{font-weight:700;font-size:30px;line-height:1.1;margin:0 0 6px}
-.sub{color:var(--mut);margin:0 0 18px;max-width:70ch}
-.band{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:46px;padding-bottom:40px}
-.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.pick{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;color:var(--ink);display:grid;gap:8px}
-.pick:hover{border-color:var(--sky)}
-.pick .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.pick .sym{font-size:20px;font-weight:700}
-.tag{font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
-.r-sb,.r-b{background:rgba(61,220,151,.15);color:var(--buy)}.r-n{background:rgba(159,182,204,.14);color:var(--mut)}.r-s,.r-ss{background:rgba(255,92,138,.15);color:var(--sell)}
-.meter{height:6px;border-radius:9px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
-.meter i{position:absolute;top:0;bottom:0;left:50%;border-radius:9px}
-.votes{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mut)}
-.votes span{border:1px solid var(--line);border-radius:8px;padding:2px 7px}
-.votes .buy{color:var(--buy)}.votes .avoid{color:var(--sell)}
-.why{font-size:13px;color:var(--mut);line-height:1.4}
-.empty{color:var(--mut);padding:20px;border:1px dashed var(--line);border-radius:14px}
-#heat{height:560px}#overview{height:520px}#screener{height:640px}#crypto{height:520px}
-.file{margin-top:34px}
-.filegrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}
+/* side rail */
+.rail{position:fixed;inset:0 auto 0 0;width:var(--side);border-right:1px solid var(--line);background:rgba(8,8,10,.92);
+  display:flex;flex-direction:column;padding:26px 22px;z-index:30;backdrop-filter:blur(8px)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font:700 18px var(--disp);letter-spacing:.06em}
+.brand img{width:34px;height:34px;border-radius:6px;border:1px solid var(--line2)}
+.brand small{display:block;font:500 10px var(--mono);letter-spacing:.18em;color:var(--mut);margin-top:2px}
+.clock{margin:26px 0 22px;padding:14px;border:1px solid var(--line);background:var(--panel)}
+.clock .t{font:600 26px var(--mono);letter-spacing:.02em}
+.clock .z{font:500 10.5px var(--mono);letter-spacing:.16em;color:var(--mut);text-transform:uppercase}
+.status{display:flex;align-items:center;gap:8px;margin-top:10px;font:600 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--dim);flex:none}
+.status.open i{background:var(--buy);box-shadow:0 0 10px var(--buy);animation:blink 1.4s infinite}.status.open{color:var(--buy)}
+.status.ext i{background:var(--warn);box-shadow:0 0 10px var(--warn)}.status.ext{color:var(--warn)}
+.status.shut{color:var(--mut)}
+@keyframes blink{50%{opacity:.3}}
+.menu{display:flex;flex-direction:column;gap:1px;overflow-y:auto;scrollbar-width:none}
+.menu a{display:flex;gap:12px;align-items:baseline;padding:8px 10px;color:var(--mut);text-decoration:none;font-weight:600;font-size:14.5px;border-left:2px solid transparent}
+.menu a span{font:500 11px var(--mono);color:var(--dim);width:18px}
+.menu a:hover,.menu a.on{color:var(--ink);border-left-color:var(--acc);background:linear-gradient(90deg,rgba(212,255,58,.07),transparent)}
+.menu a.on span{color:var(--acc)}
+.railfoot{margin-top:auto;font:500 10.5px/1.6 var(--mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;padding-top:18px}
+.railfoot b{color:var(--acc);font-weight:600}
+.page{margin-left:var(--side)}
+.tape{border-bottom:1px solid var(--line);min-height:46px;background:var(--bg)}
+.w{max-width:1280px;margin:0 auto;padding:0 32px}
+/* hero */
+.hero{padding:60px 0 34px;border-bottom:1px solid var(--line);position:relative}
+.kicker{font:600 11.5px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--acc);display:flex;align-items:center;gap:10px;margin:0 0 20px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--acc)}
+h1{font:800 clamp(38px,6.2vw,84px)/.96 var(--disp);letter-spacing:-.035em;margin:0;text-transform:uppercase}
+h1 em{font-style:normal;color:#55555e}
+h1 .hl{color:var(--acc)}
+.lead{color:var(--mut);font-size:17.5px;max-width:58ch;margin:24px 0 0}
+form.find{display:flex;margin:30px 0 0;max-width:640px;border:1px solid var(--line2);background:var(--panel);transition:border-color .2s,box-shadow .2s}
+form.find:focus-within{border-color:var(--acc);box-shadow:0 0 0 4px rgba(212,255,58,.12)}
+form.find label{display:flex;align-items:center;padding:0 0 0 18px;font:600 18px var(--mono);color:var(--acc)}
+form.find input{flex:1;height:58px;border:0;background:transparent;color:var(--ink);font:500 17px var(--mono);padding:0 14px;text-transform:uppercase;letter-spacing:.04em;outline:none}
+form.find input::placeholder{color:var(--dim);text-transform:none;letter-spacing:0}
+.go{border:0;background:var(--acc);color:#0a0a0a;font:700 13.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:0 24px}
+.go:hover{background:#e6ff7a}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.chips button{border:1px solid var(--line);background:transparent;color:var(--mut);padding:6px 12px;font:500 12.5px var(--mono);letter-spacing:.04em;min-height:34px}
+.chips button:hover{color:var(--ink);border-color:var(--line2)}
+.chips button.on{color:#0a0a0a;background:var(--acc);border-color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);margin-top:40px;background:var(--panel)}
+.stats div{padding:16px 18px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0}
+.stats b{display:block;font:700 22px var(--disp);letter-spacing:-.02em}
+.stats span{font:500 11px var(--mono);color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
+/* sections */
+section{padding:64px 0 8px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.num{font:600 11.5px var(--mono);color:var(--acc);letter-spacing:.2em;display:block;margin-bottom:10px}
+h2{font:700 clamp(26px,3.2vw,40px)/1.02 var(--disp);letter-spacing:-.03em;margin:0;text-transform:uppercase}
+.sub{color:var(--mut);margin:0;max-width:60ch}
+.box,.pick{background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden;position:relative}
+.box::after{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--acc);border-left:2px solid var(--acc);pointer-events:none;opacity:.8}
+.symhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.symhead b{font:700 24px var(--mono);letter-spacing:.02em}
+.symhead span{color:var(--mut);font-size:14px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px}
+#chart{height:min(72vh,660px);min-height:440px}
+.side{display:grid;gap:12px;grid-template-rows:auto 1fr}
+#info{height:200px}#ta{height:448px}
+.filegrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}
 #news{height:880px}
-.filecol{display:grid;gap:16px;grid-template-rows:380px 430px auto}
-.earn{margin:0}.earn a{display:block;padding:14px 18px;border:1px solid var(--line);border-radius:14px;color:var(--sky);text-decoration:none;font-weight:600}.earn a:hover{border-color:var(--sky)}
-.nofund{color:var(--mut);margin:0;padding:18px;border:1px dashed var(--line);border-radius:16px;align-self:start}
-@media(max-width:980px){.filegrid{grid-template-columns:minmax(0,1fr)}#news{height:640px}}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:thin}
-.tabs button{flex:none;background:transparent;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
-.tabs button:hover{color:inherit;border-color:var(--sky)}.tabs button.on{background:var(--sky);border-color:var(--sky);color:#04121f}
-.hubgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.filecol{display:grid;gap:12px;grid-template-rows:380px 430px auto}
+.earn{margin:0}.earn a{display:flex;justify-content:space-between;padding:16px 18px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;font:600 13px var(--mono);letter-spacing:.04em}
+.earn a:hover{border-color:var(--acc);color:var(--acc)}
+.nofund{color:var(--mut);margin:0;padding:18px;border:1px dashed var(--line2);align-self:start}
+.band{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:64px;padding-bottom:56px}
+.band section{padding-top:56px}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.pick{background:var(--bg);padding:16px;text-align:left;color:var(--ink);display:grid;gap:10px;transition:border-color .15s,transform .15s}
+.pick:hover{border-color:var(--acc);transform:translateY(-2px)}
+.pick .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pick .sym{font:700 19px var(--mono);letter-spacing:.02em}
+.tag{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;white-space:nowrap}
+.r-sb,.r-b{background:rgba(61,255,154,.12);color:var(--buy)}.r-n{background:rgba(138,138,147,.14);color:var(--mut)}.r-s,.r-ss{background:rgba(255,77,94,.13);color:var(--sell)}
+.meter{height:4px;background:var(--line);position:relative;overflow:hidden}
+.meter i{position:absolute;top:0;bottom:0;left:50%}
+.votes{display:flex;flex-wrap:wrap;gap:5px;font:500 11.5px var(--mono);color:var(--mut)}
+.votes span{border:1px solid var(--line);padding:2px 7px}
+.votes .buy{color:var(--buy)}.votes .avoid{color:var(--sell)}
+.why{font-size:13px;color:var(--mut);line-height:1.45}
+.empty{color:var(--mut);padding:22px;border:1px dashed var(--line2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+#overview{height:520px}#hot{height:520px}#heat{height:580px}#screener{height:660px}#crypto{height:540px}
+.tabs{display:flex;overflow-x:auto;border:1px solid var(--line);margin-bottom:12px;scrollbar-width:none;background:var(--panel)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1 0 auto;background:transparent;color:var(--mut);border:0;border-left:1px solid var(--line);padding:13px 18px;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.tabs button:first-child{border-left:0}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{background:var(--acc);color:#0a0a0a}
+.hubgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .hubgrid .box{height:520px}.hubgrid .wide{grid-column:1/-1;height:600px}
-.hubgrid h3{grid-column:1/-1;margin:10px 0 -4px;font-size:17px}
-@media(max-width:980px){.hubgrid{grid-template-columns:minmax(0,1fr)}}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-footer{border-top:1px solid var(--line);background:var(--deep);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:50px}
-footer p{max-width:80ch;margin:0 0 10px}
-@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto}.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.side{grid-template-columns:minmax(0,1fr)}#chart{height:70vh;min-height:420px}.view{display:none}nav .w{gap:14px}h2{font-size:25px}}
-/* ===== Futuristic theme ===== */
-:root{--bg:#05070f;--deep:rgba(10,16,32,.72);--card:rgba(16,24,46,.66);--line:rgba(120,200,255,.14);--ink:#eaf6ff;--mut:#8ea3bf;
-  --sky:#22e6ff;--vio:#8b5cf6;--pink:#ff3d8b;--buy:#2dffb3;--sell:#ff3d8b;--glow:0 0 0 1px rgba(34,230,255,.35),0 0 28px rgba(34,230,255,.18);
-  --mono:"JetBrains Mono",ui-monospace,monospace}
-body{background:var(--bg);font-family:"Space Grotesk",system-ui,-apple-system,sans-serif;letter-spacing:.005em}
-body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:radial-gradient(900px 600px at 12% -8%,rgba(139,92,246,.28),transparent 60%),
-             radial-gradient(800px 560px at 92% 8%,rgba(34,230,255,.20),transparent 60%),
-             radial-gradient(900px 700px at 50% 110%,rgba(255,61,139,.12),transparent 60%),var(--bg)}
-body::after{content:"";position:fixed;inset:-80px 0 0;z-index:-1;pointer-events:none;opacity:.5;
-  background-image:linear-gradient(rgba(120,200,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,200,255,.06) 1px,transparent 1px);
-  background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 78%);
-  animation:grid 18s linear infinite}
-@keyframes grid{to{transform:translateY(44px)}}
-::selection{background:rgba(34,230,255,.35)}
-nav{background:rgba(5,8,18,.62);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid transparent;
-  border-image:linear-gradient(90deg,transparent,rgba(34,230,255,.55),rgba(139,92,246,.55),transparent) 1}
-.brand{letter-spacing:.14em;text-transform:uppercase;font-size:19px}
-.brand img{box-shadow:0 0 18px rgba(34,230,255,.45)}
-.links a{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;position:relative}
-.links a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:linear-gradient(90deg,var(--sky),var(--vio));transition:right .25s}
-.links a:hover::after{right:0}
-.view{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:var(--sky);border-color:rgba(34,230,255,.35);display:flex;align-items:center;gap:8px;background:rgba(34,230,255,.06)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--buy);box-shadow:0 0 10px var(--buy);animation:pulse 1.6s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35;transform:scale(.75)}}
-.tape{background:rgba(5,8,18,.55);border-bottom:1px solid var(--line)}
-header{padding:56px 0 22px}
-h1{font-weight:300;letter-spacing:-.02em}
-h1 b{background:linear-gradient(92deg,#fff 0%,var(--sky) 45%,var(--vio) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(34,230,255,.28))}
-h2{font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}
-h2::before{content:"";width:10px;height:26px;border-radius:3px;background:linear-gradient(180deg,var(--sky),var(--vio));box-shadow:0 0 16px rgba(34,230,255,.6);flex:none}
-.sub,.lead{color:var(--mut)}
-form.find input{background:rgba(8,12,26,.75);border-color:rgba(34,230,255,.28);font-family:var(--mono);font-weight:500;letter-spacing:.06em;transition:box-shadow .2s,border-color .2s}
-form.find input:focus{outline:none;border-color:var(--sky);box-shadow:var(--glow)}
-.go{background:linear-gradient(110deg,var(--sky),var(--vio));color:#050814;box-shadow:0 0 22px rgba(34,230,255,.35);letter-spacing:.04em;transition:transform .15s,box-shadow .2s}
-.go:hover{transform:translateY(-1px);box-shadow:0 0 34px rgba(139,92,246,.5)}
-.chips button{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;background:rgba(10,16,32,.5);transition:all .2s}
-.chips button:hover,.chips button.on{border-color:var(--sky);color:#fff;box-shadow:var(--glow);background:rgba(34,230,255,.08)}
-.box,.pick{background:var(--deep);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);position:relative;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 20px 50px -24px rgba(0,0,0,.8);transition:border-color .25s,box-shadow .25s}
-.box{border-radius:18px}
-.box::before,.pick::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:1;
-  background:linear-gradient(135deg,rgba(34,230,255,.55),transparent 30%,transparent 70%,rgba(139,92,246,.55));
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;transition:opacity .25s}
-.box:hover::before,.pick:hover::before{opacity:1}
-.box:hover,.pick:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 36px -8px rgba(34,230,255,.28)}
-.band{background:linear-gradient(180deg,rgba(139,92,246,.07),rgba(34,230,255,.04));border-color:var(--line)}
-.pick{background:var(--card)}
-.pick .sym{font-family:var(--mono);letter-spacing:.02em}
-.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
-.r-sb,.r-b{box-shadow:0 0 14px rgba(45,255,179,.25)}.r-s,.r-ss{box-shadow:0 0 14px rgba(255,61,139,.25)}
-.meter{background:rgba(255,255,255,.06)}.meter i{box-shadow:0 0 10px currentColor}
-.votes span{font-family:var(--mono);font-size:11.5px}
-.tabs button{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;background:rgba(10,16,32,.5);transition:all .2s}
-.tabs button:hover{box-shadow:var(--glow)}
-.tabs button.on{background:linear-gradient(110deg,var(--sky),var(--vio));border-color:transparent;color:#050814;box-shadow:0 0 24px rgba(34,230,255,.35)}
-.earn a{background:rgba(10,16,32,.55);font-family:var(--mono);font-size:13.5px}.earn a:hover{box-shadow:var(--glow)}
-footer{background:rgba(5,8,18,.7);border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent,rgba(34,230,255,.4),rgba(139,92,246,.4),transparent) 1}
-@media(max-width:640px){.view{display:none}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}body::after,.dot{animation:none}}
+.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.about div{border:1px solid var(--line);background:var(--panel);padding:22px}
+.about h3{font:700 15px var(--disp);text-transform:uppercase;letter-spacing:-.01em;margin:0 0 10px}
+.about p{color:var(--mut);margin:0;font-size:14.5px}
+footer{border-top:1px solid var(--line);padding:36px 0 50px;color:var(--dim);font-size:13.5px;margin-top:70px}
+footer p{max-width:82ch;margin:0 0 10px}
+footer b{color:var(--ink)}
+/* tablets and phones: rail becomes a top bar */
+@media(max-width:1100px){
+  .rail{position:sticky;top:0;inset:auto;width:auto;flex-direction:row;align-items:center;gap:16px;padding:12px 18px;border-right:0;border-bottom:1px solid var(--line)}
+  .clock,.railfoot{display:none}
+  .menu{flex-direction:row;overflow-x:auto;gap:2px}
+  .menu a{flex:none;padding:6px 10px;border-left:0;border-bottom:2px solid transparent;white-space:nowrap;font-size:13.5px}
+  .menu a span{display:none}
+  .menu a:hover,.menu a.on{border-bottom-color:var(--acc);background:none}
+  .brand small{display:none}
+  .page{margin-left:0}
+  .mstat{display:flex!important}
+}
+.mstat{display:none;align-items:center;gap:8px;padding:10px 32px;border-bottom:1px solid var(--line);font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+@media(max-width:900px){.main,.filegrid,.two,.hubgrid,.about{grid-template-columns:minmax(0,1fr)}.sh{grid-template-columns:minmax(0,1fr);gap:10px}#news{height:640px}.filecol{grid-template-rows:auto}#profile{height:380px}#fin{height:430px}.side{grid-template-rows:auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:640px){.w{padding:0 16px}.mstat{padding:10px 16px}.hero{padding:40px 0 26px}.brand span{display:none}#chart{height:70vh;min-height:420px}.go{padding:0 16px}form.find input{height:52px;font-size:15px}.hubgrid .wide{height:520px}section{padding-top:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.status.open i{animation:none}.pick:hover{transform:none}}
 </style>
 </head>
 <body>
-<nav><div class="w">
-  <a class="brand" href="#top"><img src="icon.png" alt="">Aura</a>
-  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#hub">Hub</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#file">News</a><a href="#about">About</a></div>
-  <span class="view"><i class="dot"></i>LIVE · view only</span>
-</div></nav>
+<aside class="rail">
+  <a class="brand" href="#top"><img src="icon.png" alt=""><span>AURA<small>MARKET TERMINAL</small></span></a>
+  <div class="clock" aria-live="off">
+    <div class="z">New York</div>
+    <div class="t" id="nyClock">--:--:--</div>
+    <div class="status shut" id="mktStatus"><i></i><span>Checking…</span></div>
+  </div>
+  <nav class="menu" id="menu">
+    <a href="#chart-sec"><span>01</span>Chart</a>
+    <a href="#file"><span>02</span>Dossier</a>
+    <a href="#picks"><span>03</span>Bot signals</a>
+    <a href="#markets"><span>04</span>Pulse</a>
+    <a href="#hub"><span>05</span>The board</a>
+    <a href="#heatmap"><span>06</span>Heatmap</a>
+    <a href="#screener-sec"><span>07</span>Screener</a>
+    <a href="#crypto-sec"><span>08</span>Crypto</a>
+    <a href="#about"><span>09</span>About</a>
+  </nav>
+  <div class="railfoot"><b>● Read-only.</b><br>No accounts. No orders.<br>Just the market.</div>
+</aside>
+
+<div class="page">
+<div class="mstat" id="mstat"><span class="status shut" id="mktStatus2"><i></i><span>Checking…</span></span><span id="nyClock2"></span></div>
 <div class="tape" id="tape"></div>
 
 <main id="top">
 <div class="w" id="chart-sec">
-  <header>
-    <h1><b>Every market, live.</b> Every ticker, charted.</h1>
-    <p class="lead">Live candlestick charts with indicators and drawing tools, buy and sell ratings, and a screener of the whole market. Search any stock, ETF, index, currency, commodity or coin.</p>
+  <header class="hero">
+    <p class="kicker">Live market terminal · free · no sign-up</p>
+    <h1>The whole <span class="hl">market</span>,<br><em>on one</em> screen.</h1>
+    <p class="lead">Type any stock, fund, index, currency, commodity or coin. Get a live candlestick chart with real indicators and drawing tools, a buy-or-sell reading, the latest headlines and the company's numbers in one place.</p>
     <form class="find" id="find" autocomplete="off">
-      <input id="q" name="q" placeholder="Ticker, e.g. NVDA or BTCUSD" aria-label="Ticker" maxlength="24">
-      <button class="go" type="submit">Chart it</button>
+      <label for="q">›_</label>
+      <input id="q" name="q" placeholder="Search a ticker: NVDA, SPY, BTCUSD, gold…" aria-label="Ticker" maxlength="24">
+      <button class="go" type="submit">Open</button>
     </form>
     <div class="chips" id="chips"></div>
+    <div class="stats">
+      <div><b>100k+</b><span>Tickers worldwide</span></div>
+      <div><b>1 min</b><span>Candles, live</span></div>
+      <div><b>24/7</b><span>Crypto never stops</span></div>
+      <div><b>$0</b><span>Free, always</span></div>
+    </div>
   </header>
 
-  <p class="symhead"><b id="symName">NASDAQ:NVDA</b><span>Switch candles, bars, line or Heikin Ashi, add indicators and draw from the chart's toolbar.</span></p>
-  <div class="main">
-    <div class="box" id="chart"></div>
-    <div class="side">
-      <div class="box" id="info"></div>
-      <div class="box" id="ta"></div>
+  <section style="padding-top:40px">
+    <p class="symhead"><b id="symName">BATS:NVDA</b><span>Candles, bars, line or Heikin Ashi. Add indicators and draw right on the chart.</span></p>
+    <div class="main">
+      <div class="box" id="chart"></div>
+      <div class="side">
+        <div class="box" id="info"></div>
+        <div class="box" id="ta"></div>
+      </div>
     </div>
-  </div>
+  </section>
 
   <section class="file" id="file">
-    <h2><span id="fileSym">NVDA</span> news file</h2>
-    <p class="sub">Every headline about this ticker as it breaks, the key facts about the business, and its revenue, earnings and next earnings report. It follows whatever you search.</p>
+    <div class="sh"><div><span class="num">02 / DOSSIER</span><h2>The <span id="fileSym">NVDA</span> dossier</h2></div>
+      <p class="sub">Every headline the moment it lands, what the business actually does, and how much it earns. It switches to whatever you search.</p></div>
     <div class="filegrid">
       <div class="box" id="news"></div>
       <div class="filecol">
         <div class="box co" id="profile"></div>
         <div class="box co" id="fin"></div>
-        <p class="earn" id="earn"><a id="earnLink" target="_blank" rel="noopener" href="#">📅 Next earnings date, revenue and EPS forecasts ↗</a></p>
-        <p class="nofund" id="nofund" hidden>This is a currency, commodity or coin, so there's no company profile or earnings. Its news is on the left.</p>
+        <p class="earn" id="earn"><a id="earnLink" target="_blank" rel="noopener" href="#"><span>Next earnings · revenue and EPS forecasts</span><span>↗</span></a></p>
+        <p class="nofund" id="nofund" hidden>Coins, currencies and commodities have no company behind them, so there's no profile or earnings. The headlines are on the left.</p>
       </div>
     </div>
   </section>
@@ -213,59 +236,63 @@ footer{background:rgba(5,8,18,.7);border-top:1px solid transparent;border-image:
 <div class="band" id="picks">
   <div class="w">
     <section>
-      <h2>Aura team ratings</h2>
-      <p class="sub" id="picksSub">Aura's research bots each vote on what they're watching: Chart reads the price action, Sage checks the business, Claude weighs the whole setup. Tap a card to chart it.</p>
-      <div class="picks" id="picksList"><div class="empty">Loading the team's ratings…</div></div>
+      <div class="sh"><div><span class="num">03 / BOT SIGNALS</span><h2>What the bots think</h2></div>
+        <p class="sub" id="picksSub">Aura's research bots each cast a vote: Chart reads the price action, Sage judges the business, and Claude weighs up the whole setup. Tap a card to chart it.</p></div>
+      <div class="picks" id="picksList"><div class="empty">Loading the latest signals…</div></div>
     </section>
   </div>
 </div>
 
 <div class="w">
   <section id="markets">
-    <h2>Markets at a glance</h2>
-    <p class="sub">Indices, futures, bonds, currencies and crypto, updating live.</p>
+    <div class="sh"><div><span class="num">04 / PULSE</span><h2>Market pulse</h2></div>
+      <p class="sub">Indices, futures, bonds, currencies and crypto on the left. Today's biggest movers on the right.</p></div>
     <div class="two"><div class="box" id="overview"></div><div class="box" id="hot"></div></div>
   </section>
   <section id="hub">
-    <h2>Markets hub</h2>
-    <p class="sub">Every corner of the market in one place. Pick a tab; everything updates live.</p>
+    <div class="sh"><div><span class="num">05 / THE BOARD</span><h2>The full board</h2></div>
+      <p class="sub">Nine views of the market: indices, stocks, crypto, futures, forex, bonds, ETFs, the economic calendar and top stories. Pick one.</p></div>
     <div class="tabs" id="hubTabs" role="tablist"></div>
     <div id="hubBody"></div>
   </section>
   <section id="heatmap">
-    <h2>S&amp;P 500 heatmap</h2>
-    <p class="sub">Every company sized by market value and coloured by today's move. Hover a tile for details.</p>
+    <div class="sh"><div><span class="num">06 / HEATMAP</span><h2>The S&amp;P 500, in color</h2></div>
+      <p class="sub">Five hundred companies at a glance. Bigger tiles are bigger companies; green is up today, red is down.</p></div>
     <div class="box" id="heat"></div>
   </section>
   <section id="screener-sec">
-    <h2>Screener</h2>
-    <p class="sub">Filter the whole US market. The Technical Rating column is the buy/sell signal from moving averages and oscillators.</p>
+    <div class="sh"><div><span class="num">07 / SCREENER</span><h2>Sort the whole market</h2></div>
+      <p class="sub">Every US stock, filterable any way you like. The Technical Rating column is the buy/sell reading from moving averages and oscillators.</p></div>
     <div class="box" id="screener"></div>
   </section>
   <section id="crypto-sec">
-    <h2>Crypto, 24/7</h2>
-    <p class="sub">Every major coin, sized by market value and coloured by its 24-hour move.</p>
+    <div class="sh"><div><span class="num">08 / CRYPTO</span><h2>Crypto never sleeps</h2></div>
+      <p class="sub">Every major coin, sized by market value and colored by its last 24 hours. Open around the clock.</p></div>
     <div class="box" id="crypto"></div>
   </section>
   <section id="about">
-    <h2>About Aura Markets</h2>
-    <p class="sub">Aura Markets is a free, view-only website for following the stock market live. Search any stock, ETF, index, currency, commodity or cryptocurrency to see a live candlestick chart with indicators such as moving averages, RSI and MACD, plus drawing tools and time frames from one minute to monthly.</p>
-    <p class="sub">Each ticker shows a technical buy or sell rating from moving averages and oscillators. The Aura team ratings add a second opinion from automated research bots that look for cheap, unloved companies with strong cash flow, and check business quality. The screener filters the whole US market, and the heatmaps show the S&amp;P 500 and crypto at a glance.</p>
-    <p class="sub">There is nothing to sign up for and nothing to buy: Aura Markets cannot place trades.</p>
+    <div class="sh"><div><span class="num">09 / ABOUT</span><h2>What is Aura?</h2></div>
+      <p class="sub">A free, read-only market terminal. Look up anything, chart anything, and see what the market is doing right now.</p></div>
+    <div class="about">
+      <div><h3>Chart anything</h3><p>Stocks, ETFs, indices, currencies, commodities and crypto, from one-minute candles to monthly. Moving averages, RSI, MACD and drawing tools are built in.</p></div>
+      <div><h3>Two opinions</h3><p>Every ticker gets a technical buy or sell reading. Aura's bots add their own: they hunt for cheap, unloved companies with strong cash flow and check the quality of the business.</p></div>
+      <div><h3>Nothing to sign</h3><p>No account, no email, no orders. Aura can't trade or touch money. It only shows you the market.</p></div>
+    </div>
   </section>
 </div>
 </main>
 
 <footer><div class="w">
-  <p><b style="color:var(--ink)">Aura is view only.</b> You can't trade, open an account or move money on this site.</p>
-  <p>Nothing here is financial advice or a recommendation to buy or sell. Aura team ratings come from automated software and can be wrong. Technical ratings are computed signals, not advice. Do your own research. Trading carries risk of loss.</p>
+  <p><b>Aura is read-only.</b> You can't trade, open an account or move money here.</p>
+  <p>Nothing on this site is financial advice or a recommendation to buy or sell. Bot signals come from automated software and can be wrong; technical readings are computed signals, not advice. Do your own research. Trading carries a risk of loss.</p>
   <p>Charts, quotes, technical ratings, heatmaps and the screener are provided by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>. Some exchange data may be delayed.</p>
 </div></footer>
+</div>
 
 <script>
 {
 const TV = "https://s3.tradingview.com/external-embedding/embed-widget-";
-const THEME = {colorTheme: "dark", theme: "dark", isTransparent: true, locale: "en", backgroundColor: "rgba(6,9,20,1)", gridColor: "rgba(120,200,255,0.06)"};
+const THEME = {colorTheme: "dark", theme: "dark", isTransparent: true, locale: "en", backgroundColor: "rgba(17,17,20,1)", gridColor: "rgba(255,255,255,0.05)"};
 const CHIPS = [["BATS:NVDA","NVDA"],["BATS:AAPL","AAPL"],["BATS:TSLA","TSLA"],["BATS:SPY","SPY"],["BATS:QQQ","QQQ"],
   ["BITSTAMP:BTCUSD","Bitcoin"],["BITSTAMP:ETHUSD","Ether"],["OANDA:XAUUSD","Gold"],["TVC:USOIL","Oil"],["FX:EURUSD","EUR/USD"]];
 let SYM = "BATS:NVDA";
@@ -387,7 +414,7 @@ async function loadPicks(){
   catch (e) { document.getElementById("picksList").innerHTML = '<div class="empty">The team\'s ratings are not available right now.</div>'; return; }
   const P = d.picks || [];
   const when = d.updated ? new Date(d.updated).toLocaleString([], {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) : "";
-  document.getElementById("picksSub").textContent = `Aura's research bots each vote on what they're watching: Chart reads the price action, Sage checks the business, Claude weighs the whole setup. ${P.length} tickers, updated ${when}. Tap a card to chart it.`;
+  document.getElementById("picksSub").textContent = `Chart reads the price action, Sage judges the business, Claude weighs up the whole setup. ${P.length} tickers, last updated ${when}. Tap a card to chart it.`;
   document.getElementById("picksList").innerHTML = P.length ? P.map(p => {
     const pct = Math.abs(p.score) * 50, col = p.score >= 0 ? "var(--buy)" : "var(--sell)";
     const bar = p.score >= 0 ? `left:50%;width:${pct}%` : `left:${50 - pct}%;width:${pct}%`;
@@ -397,7 +424,7 @@ async function loadPicks(){
       <div class="meter"><i style="${bar};background:${col}"></i></div>
       <div class="votes">${p.votes.map(v => `<span class="${esc(v.stance)}">${esc(v.bot)}: ${esc(v.stance === "avoid" ? "sell" : v.stance)}</span>`).join("")}</div>
       <div class="why">${esc(why.length > 150 ? why.slice(0, 150) + "…" : why)}</div></button>`;
-  }).join("") : '<div class="empty">The team has nothing rated right now. Check back during market hours.</div>';
+  }).join("") : '<div class="empty">No signals right now. The bots post new ones during market hours.</div>';
 }
 document.getElementById("picksList").addEventListener("click", e => {
   const b = e.target.closest(".pick"); if (!b) return;
@@ -430,6 +457,24 @@ chart(p ? guess(p) : SYM);
 loadPicks();
 setInterval(loadPicks, 120000);
 }
+
+/* New York clock, market status and the active menu item */
+(function(){
+  function ny(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour12:false,weekday:"short",hour:"2-digit",minute:"2-digit",second:"2-digit"}).formatToParts(new Date());
+    const g=t=>(p.find(x=>x.type===t)||{}).value;return {wd:g("weekday"),h:+g("hour")%24,m:+g("minute"),s:g("second"),t:`${g("hour")%24<10?"0":""}${+g("hour")%24}:${g("minute")}:${g("second")}`}}
+  function tick(){const n=ny(),mins=n.h*60+n.m,wk=!["Sat","Sun"].includes(n.wd);
+    let cls="shut",txt="Market closed";
+    if(wk&&mins>=570&&mins<960){cls="open";txt="Market open"}
+    else if(wk&&mins>=240&&mins<570){cls="ext";txt="Pre-market"}
+    else if(wk&&mins>=960&&mins<1200){cls="ext";txt="After hours"}
+    else if(!wk){txt="Weekend · crypto only"}
+    for(const id of ["mktStatus","mktStatus2"]){const e=document.getElementById(id);if(e){e.className="status "+cls;e.lastElementChild.textContent=txt}}
+    document.getElementById("nyClock").textContent=n.t;const c2=document.getElementById("nyClock2");if(c2)c2.textContent="NY "+n.t}
+  tick();setInterval(tick,1000);
+  const links=[...document.querySelectorAll("#menu a")],secs=links.map(a=>document.querySelector(a.getAttribute("href")));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,j)=>a.classList.toggle("on",j===i))}}),{rootMargin:"-40% 0px -55% 0px"});
+  secs.forEach(s=>s&&io.observe(s));
+})();
 </script>
 </body>
 </html>
