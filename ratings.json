@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:54:33+00:00",
+ "updated": "2026-12-22T23:56:36+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -87,7 +87,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
     }
    ]
   },
@@ -148,13 +148,13 @@
   {
    "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.25,
+   "score": -0.3,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
     },
     {
      "bot": "Chart",
@@ -182,42 +182,6 @@
    ]
   },
   {
-   "symbol": "MP",
-   "rating": "Sell",
-   "score": -0.34,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 103.4; - P/B 3.7; + 48% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "KBH",
-   "rating": "Sell",
-   "score": -0.5,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 40/100 (Burry deep value 40, Buffett quality 40): - FCF yield -1%; - EV/EBITDA 12.5; + P/B 0.6; + 45% below 52-week high (unloved); - debt above cash; + 23% of shares sold short (crowded bet against it); - ROE only"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
-    }
-   ]
-  },
-  {
    "symbol": "VSNT",
    "rating": "Sell",
    "score": -0.5,
@@ -236,20 +200,20 @@
    ]
   },
   {
-   "symbol": "IMTX",
-   "rating": "Sell",
-   "score": -0.53,
+   "symbol": "MP",
+   "rating": "Strong sell",
+   "score": -0.61,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 37, Buffett quality 35): - FCF yield -10%; + P/B 2.0; + 46% below 52-week high (unloved); + net cash; - ROE only -54%; - thin margin 0%; + debt/equity < 1; - negative free cash flow; + grow"
+     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 103.4; - P/B 3.7; + 47% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 50 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
    ]
   },
@@ -274,13 +238,13 @@
   {
    "symbol": "METC",
    "rating": "Strong sell",
-   "score": -1.0,
+   "score": -0.7,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "stance": "neutral",
+     "why": "value 34/100 (Burry deep value 40, Buffett quality 20): - FCF yield -25%; + P/B 1.2; + 76% below 52-week high (unloved); - debt above cash; + 79% of shares sold short (crowded bet against it); - ROE only -15%; - thin mar"
     },
     {
      "bot": "Chart",
