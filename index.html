@@ -85,6 +85,13 @@ h2{font-weight:700;font-size:30px;line-height:1.1;margin:0 0 6px}
 .why{font-size:13px;color:var(--mut);line-height:1.4}
 .empty{color:var(--mut);padding:20px;border:1px dashed var(--line);border-radius:14px}
 #heat{height:560px}#overview{height:520px}#screener{height:640px}#crypto{height:520px}
+.file{margin-top:34px}
+.filegrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}
+#news{height:880px}
+.filecol{display:grid;gap:16px;grid-template-rows:380px 430px auto}
+.earn{margin:0}.earn a{display:block;padding:14px 18px;border:1px solid var(--line);border-radius:14px;color:var(--sky);text-decoration:none;font-weight:600}.earn a:hover{border-color:var(--sky)}
+.nofund{color:var(--mut);margin:0;padding:18px;border:1px dashed var(--line);border-radius:16px;align-self:start}
+@media(max-width:980px){.filegrid{grid-template-columns:minmax(0,1fr)}#news{height:640px}}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 footer{border-top:1px solid var(--line);background:var(--deep);padding:34px 0 46px;color:var(--mut);font-size:14px;margin-top:50px}
 footer p{max-width:80ch;margin:0 0 10px}
@@ -96,7 +103,7 @@ footer p{max-width:80ch;margin:0 0 10px}
 <body>
 <nav><div class="w">
   <a class="brand" href="#top"><img src="icon.png" alt="">Aura</a>
-  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#about">About</a></div>
+  <div class="links"><a href="#chart-sec">Chart</a><a href="#picks">Aura ratings</a><a href="#markets">Markets</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#file">News</a><a href="#about">About</a></div>
   <span class="view">View only · no trading</span>
 </div></nav>
 <div class="tape" id="tape"></div>
@@ -121,6 +128,20 @@ footer p{max-width:80ch;margin:0 0 10px}
       <div class="box" id="ta"></div>
     </div>
   </div>
+
+  <section class="file" id="file">
+    <h2><span id="fileSym">NVDA</span> news file</h2>
+    <p class="sub">Every headline about this ticker as it breaks, the key facts about the business, and its revenue, earnings and next earnings report. It follows whatever you search.</p>
+    <div class="filegrid">
+      <div class="box" id="news"></div>
+      <div class="filecol">
+        <div class="box co" id="profile"></div>
+        <div class="box co" id="fin"></div>
+        <p class="earn" id="earn"><a id="earnLink" target="_blank" rel="noopener" href="#">📅 Next earnings date, revenue and EPS forecasts ↗</a></p>
+        <p class="nofund" id="nofund" hidden>This is a currency, commodity or coin, so there's no company profile or earnings. Its news is on the left.</p>
+      </div>
+    </div>
+  </section>
 </div>
 
 <div class="band" id="picks">
@@ -195,6 +216,25 @@ function chart(sym){
     support_host: "https://www.tradingview.com"});
   widget("info", "symbol-info", {symbol: sym, width: "100%"});
   widget("ta", "technical-analysis", {symbol: sym, interval: "15m", width: "100%", height: "100%", showIntervalTabs: true, displayMode: "single"});
+  newsFile(sym);
+}
+
+/* The ticker's news file: live headlines, company facts, revenue, earnings and the next earnings report */
+const NO_COMPANY = /^(COINBASE|BITSTAMP|BINANCE|KRAKEN|OANDA|FX|FX_IDC|TVC|CRYPTO|CAPITALCOM):/;
+function newsFile(sym){
+  document.getElementById("fileSym").textContent = sym.split(":").pop();
+  widget("news", "timeline", {feedMode: "symbol", symbol: sym, displayMode: "regular", width: "100%", height: "100%"});
+  const company = !NO_COMPANY.test(sym);
+  document.getElementById("profile").hidden = document.getElementById("fin").hidden = !company;
+  document.getElementById("nofund").hidden = company;
+  document.getElementById("earn").hidden = !company;
+  document.getElementById("earnLink").href = "https://www.tradingview.com/symbols/" + sym.replace(":", "-") + "/financials-earnings/";
+  document.querySelector(".filecol").style.gridTemplateRows = company ? "" : "auto";
+  if (company && !sym.includes(":")) document.getElementById("earnLink").href = "https://www.tradingview.com/symbols/" + sym + "/financials-earnings/";
+  if (company) {
+    widget("profile", "symbol-profile", {symbol: sym, width: "100%", height: "100%"});
+    widget("fin", "financials", {symbol: sym, displayMode: "regular", width: "100%", height: "100%"});
+  }
 }
 
 function guess(raw){
