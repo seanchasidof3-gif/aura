@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:45:14+00:00",
+ "updated": "2026-12-22T23:47:16+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -172,12 +172,12 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 40/100 (Burry deep value 47, Buffett quality 25): - FCF yield -20%; + P/B 1.7; + 69% below 52-week high (unloved); + net cash; + 18% of shares sold short (crowded bet against it); - ROE only -56%; - thin margin 0%;"
+     "why": "value 40/100 (Burry deep value 47, Buffett quality 25): - FCF yield -20%; + P/B 1.7; + 68% below 52-week high (unloved); + net cash; + 18% of shares sold short (crowded bet against it); - ROE only -56%; - thin margin 0%;"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 36 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
     }
    ]
   },
@@ -285,7 +285,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 28 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 31 healthy"
     }
    ]
   }
