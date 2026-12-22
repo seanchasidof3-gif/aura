@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-22T21:36:04+00:00",
+ "updated": "2026-12-22T23:29:59+00:00",
  "picks": [
-  {
-   "symbol": "ELF",
-   "rating": "Strong buy",
-   "score": 1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 65/100: - ROE only 7%; - thin margin 4%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 23 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
-    }
-   ]
-  },
   {
    "symbol": "TREX",
    "rating": "Strong buy",
-   "score": 1.0,
+   "score": 0.73,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 100/100: + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 24 reasonable; + current ratio >=1"
+     "stance": "neutral",
+     "why": "value 30/100 (Burry deep value 0, Buffett quality 100): - FCF yield 1%; - EV/EBITDA 15.8; - P/B 5.1; - 14% below 52-week high; - debt above cash; + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
     },
     {
      "bot": "Chart",
@@ -38,107 +20,43 @@
    ]
   },
   {
-   "symbol": "CHA",
+   "symbol": "ELF",
    "rating": "Strong buy",
-   "score": 1.0,
+   "score": 0.7,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 100/100: + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 9 reasonable; + current ratio >=1"
+     "stance": "neutral",
+     "why": "value 34/100 (Burry deep value 20, Buffett quality 65): + FCF yield 5%; - EV/EBITDA 24.2; - P/B 4.6; + 25% below 52-week high; - debt above cash; - ROE only 7%; - thin margin 4%; + debt/equity < 1; + positive free cash f"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
     }
    ]
   },
   {
    "symbol": "NAT",
    "rating": "Strong buy",
-   "score": 1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 51/100 (Burry deep value 30, Buffett quality 100): + FCF yield 6%; + EV/EBITDA 9.7; - P/B 3.5; + 17% below 52-week high; - debt above cash; + ROE 34%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "PAYX",
-   "rating": "Strong buy",
-   "score": 0.68,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 85/100: + ROE 47%; + profit margin >=10%; - high debt (D/E 1.2); + positive free cash flow; + growing revenue; + P/E 17 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; + RSI 59 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "BEKE",
-   "rating": "Strong buy",
-   "score": 0.62,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 49/100 (Burry deep value 47, Buffett quality 55): + FCF yield 30%; + P/B 2.0; - 4% below 52-week high; + net cash; - ROE only 9%; - thin margin 7%; + debt/equity < 1; + positive free cash flow; - shrinking revenue;"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 58"
-    },
-    {
-     "bot": "Claude",
-     "stance": "neutral",
-     "why": "BEKE has a cheap free-cash-flow profile and is above its daily EMAs and VWAP, but the stock is up 5.5% on the day and has stalled near 19.00 to 19.02 on fading volume, with MACD histogram negative. The proposed 6-cent st"
-    }
-   ]
-  },
-  {
-   "symbol": "TAC",
-   "rating": "Strong buy",
-   "score": 0.6,
+   "score": 0.67,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "quality 15/100: - ROE only 6%; - thin margin 5%; - high debt (D/E 2.2); + positive free cash flow; - shrinking revenue; - P/E 40 rich or negative; - weak liquidity"
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
     }
    ]
   },
   {
-   "symbol": "VSNT",
+   "symbol": "KODK",
    "rating": "Buy",
    "score": 0.54,
    "penny": false,
@@ -146,84 +64,30 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "quality 70/100: - ROE only 8%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; - shrinking revenue; + P/E 5 reasonable; + current ratio >=1"
+     "why": "value 70/100 (Burry deep value 72, Buffett quality 65): + FCF yield 6%; + EV/EBITDA 5.2; + P/B 1.6; + 26% below 52-week high; + net cash; + 11% of shares sold short (crowded bet against it); - ROE only -11%; - thin margi"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 74 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "KODK",
-   "rating": "Buy",
-   "score": 0.52,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 65/100: - ROE only -11%; - thin margin -8%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 13 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
     }
    ]
   },
   {
    "symbol": "CYPH",
    "rating": "Buy",
-   "score": 0.5,
+   "score": 0.48,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "quality 60/100: + ROE 115%; + profit margin >=10%; + debt/equity < 1; - negative free cash flow; ? growing revenue (no data); - P/E -114 rich or negative; + current ratio >=1"
+     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -298%; + P/B 0.3; + 71% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 79 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "KBR",
-   "rating": "Buy",
-   "score": 0.5,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 60/100: + ROE 27%; - thin margin 6%; - high debt (D/E 1.6); + positive free cash flow; + growing revenue; + P/E 9 reasonable; - weak liquidity"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "AVEX",
-   "rating": "Buy",
-   "score": 0.45,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 50/100: ? ROE>=15% (no data); - thin margin 2%; + debt/equity < 1; ? positive free cash flow (no data); + growing revenue; + P/E 33 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 69 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
     }
    ]
   },
@@ -236,7 +100,7 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "quality 70/100: + ROE 15%; - thin margin 10%; + debt/equity < 1; - negative free cash flow; + growing revenue; + P/E 9 reasonable; + current ratio >=1"
+     "why": "value 63/100 (Burry deep value 60, Buffett quality 70): - FCF yield -1%; + EV/EBITDA 7.0; + P/B 1.2; + 39% below 52-week high (unloved); - debt above cash; + 29% of shares sold short (crowded bet against it); + ROE 15%; "
     },
     {
      "bot": "Chart",
@@ -246,81 +110,9 @@
    ]
   },
   {
-   "symbol": "ASST",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 50/100: - ROE only -13%; - thin margin 0%; + debt/equity < 1; - negative free cash flow; + growing revenue; + P/E 1 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 88 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "AMRZ",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 80/100: - ROE only 10%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 18 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "COHR",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 65/100: - ROE only 9%; + profit margin >=10%; + debt/equity < 1; - negative free cash flow; + growing revenue; + P/E 16 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 36 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "AXTI",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 80/100: - ROE only 6%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow; + growing revenue; + P/E 14 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 42 healthy"
-    }
-   ]
-  },
-  {
    "symbol": "FLO",
    "rating": "Neutral",
-   "score": -0.05,
+   "score": 0.0,
    "penny": false,
    "votes": [
     {
@@ -331,50 +123,122 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 50 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
     }
    ]
   },
   {
-   "symbol": "DPC",
+   "symbol": "KBR",
    "rating": "Neutral",
-   "score": -0.09,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "quality 50/100: ? ROE>=15% (no data); - thin margin -17%; + debt/equity < 1; ? positive free cash flow (no data); + growing revenue; + P/E 33 reasonable; + current ratio >=1"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 57 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "USAR",
-   "rating": "Sell",
-   "score": -0.57,
+   "score": 0.0,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 46/100 (Burry deep value 55, Buffett quality 25): - FCF yield -12%; + P/B 0.4; + 83% below 52-week high (unloved); + net cash; + 19% of shares sold short (crowded bet against it); - ROE only -5%; - thin margin 0%; "
+     "why": "value 38/100 (Burry deep value 29, Buffett quality 60): + FCF yield 6%; + EV/EBITDA 9.9; + P/B 2.7; - 14% below 52-week high; - debt above cash; + ROE 27%; - thin margin 6%; - high debt (D/E 1.6); + positive free cash fl"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 83 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "AVEX",
+   "rating": "Sell",
+   "score": -0.3,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "CGEM",
+   "rating": "Sell",
+   "score": -0.33,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 40/100 (Burry deep value 47, Buffett quality 25): - FCF yield -20%; + P/B 1.7; + 69% below 52-week high (unloved); + net cash; + 18% of shares sold short (crowded bet against it); - ROE only -56%; - thin margin 0%;"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 36 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "MP",
+   "rating": "Sell",
+   "score": -0.34,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 103.4; - P/B 3.7; + 48% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 24 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "VSNT",
+   "rating": "Sell",
+   "score": -0.5,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "DPC",
+   "rating": "Strong sell",
+   "score": -0.62,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 36/100 (Burry deep value 30, Buffett quality 50): ? FCF yield (no data); - P/B 6.5; + 36% below 52-week high (unloved); + net cash; ? ROE>=15% (no data); - thin margin -17%; + debt/equity < 1; ? positive free cash "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 80 healthy"
     }
    ]
   },
   {
    "symbol": "METC",
    "rating": "Strong sell",
-   "score": -0.64,
+   "score": -0.7,
    "penny": false,
    "votes": [
     {
@@ -385,25 +249,43 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 74 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
     }
    ]
   },
   {
-   "symbol": "MP",
+   "symbol": "MLYS",
    "rating": "Strong sell",
-   "score": -0.7,
+   "score": -1.0,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "neutral",
-     "why": "quality 35/100: - ROE only -2%; - thin margin -8%; + debt/equity < 1; - negative free cash flow; + growing revenue; - P/E 153 rich or negative; + current ratio >=1"
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 52 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "USAR",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
     }
    ]
   }
