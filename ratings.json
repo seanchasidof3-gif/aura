@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-22T23:29:59+00:00",
+ "updated": "2026-12-22T23:31:57+00:00",
  "picks": [
-  {
-   "symbol": "TREX",
-   "rating": "Strong buy",
-   "score": 0.73,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 30/100 (Burry deep value 0, Buffett quality 100): - FCF yield 1%; - EV/EBITDA 15.8; - P/B 5.1; - 14% below 52-week high; - debt above cash; + ROE 17%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 77 healthy"
-    }
-   ]
-  },
   {
    "symbol": "ELF",
    "rating": "Strong buy",
@@ -56,6 +38,24 @@
    ]
   },
   {
+   "symbol": "TREX",
+   "rating": "Strong buy",
+   "score": 0.6,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 77 healthy"
+    }
+   ]
+  },
+  {
    "symbol": "KODK",
    "rating": "Buy",
    "score": 0.54,
@@ -87,7 +87,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
     }
    ]
   },
@@ -148,13 +148,13 @@
   {
    "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.3,
+   "score": -0.25,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
@@ -182,6 +182,24 @@
    ]
   },
   {
+   "symbol": "KBH",
+   "rating": "Sell",
+   "score": -0.33,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 40/100 (Burry deep value 40, Buffett quality 40): - FCF yield -1%; - EV/EBITDA 12.5; + P/B 0.6; + 45% below 52-week high (unloved); - debt above cash; + 23% of shares sold short (crowded bet against it); - ROE only"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 44 healthy"
+    }
+   ]
+  },
+  {
    "symbol": "MP",
    "rating": "Sell",
    "score": -0.34,
@@ -195,7 +213,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 24 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 26 healthy"
     }
    ]
   },
@@ -214,6 +232,24 @@
      "bot": "Chart",
      "stance": "neutral",
      "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "IMTX",
+   "rating": "Sell",
+   "score": -0.53,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 36/100 (Burry deep value 37, Buffett quality 35): - FCF yield -10%; + P/B 2.0; + 46% below 52-week high (unloved); + net cash; - ROE only -54%; - thin margin 0%; + debt/equity < 1; - negative free cash flow; + grow"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 50 healthy"
     }
    ]
   },
