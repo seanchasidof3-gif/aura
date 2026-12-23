@@ -318,6 +318,14 @@ function widget(id, name, cfg){
   host.firstChild.appendChild(s);
 }
 
+/* The buy/sell rating can't use Cboe's (BATS) feed, so give it the stock's home exchange */
+const NYSE = new Set("A AA ABBV ABT ACN AFL AIG ALL AMT ANET APD APH AXP AZO BA BABA BAC BAX BBY BDX BK BLK BMY BRK.A BRK.B BSX BUD BX C CAT CB CCL CHWY CI CL CLF CMG CNC COF COP CRM CVNA CVS CVX D DAL DE DELL DG DHR DIS DOW DUK ECL EL EMR ENB EOG ET F FDX FCX GD GE GIS GM GME GS HAL HD HON HPQ HUM IBM ICE IP IT JNJ JPM K KKR KMI KO KR LLY LMT LOW LUV LVS LYV MA MCD MCK MCO MDT MET MMM MO MPC MRK MS MSCI NEE NEM NET NIO NKE NOC NOW NUE NVO NVS OKE ORCL OXY PANW PBR PFE PG PGR PINS PM PSX PLD PNC PSA RBLX RCL RTX SAP SCHW SHEL SHOP SLB SNAP SNOW SO SPG SPOT SQ XYZ SYK SYY T TGT TJX TM TMO TRV TSM TT TWLO U UBER UNH UNP UPS USB V VALE VLO VZ WFC WM WMT X XOM YUM ZTS SE SONY TOST CCJ OKLO SMR NU BE VST CEG ANF ACHR JOBY IONQ RDDT AI PATH GEV".split(" "));
+const ARCA = new Set("SPY DIA IWM GLD SLV USO UNG XLE XLF XLK XLV XLI XLY XLP XLU XLB XLRE XLC GDX GDXJ EEM EFA VTI VOO VEA VWO VNQ IVV IJH IJR ARKK ARKG KRE XBI XOP XME XRT SMH SOXL SOXS TQQQ SQQQ SPXL SPXS UVXY VXX EWJ EWZ EWW FXI KWEB MCHI INDA EIS HYG LQD TIP BND AGG IEMG SCHD JEPI DGRO RSP MDY TNA TZA LABU LABD NUGT DUST JNUG BITO GBTC UUP CPER URA LIT TAN ICLN JETS".split(" "));
+function taSym(sym){
+  const m = /^BATS:(.+)$/.exec(sym);
+  if (m) { const t = m[1]; return (NYSE.has(t) ? "NYSE:" : ARCA.has(t) ? "AMEX:" : "NASDAQ:") + t; }
+  return {"FOREXCOM:SPXUSD":"AMEX:SPY","FOREXCOM:NSXUSD":"NASDAQ:QQQ","FOREXCOM:DJI":"AMEX:DIA","OANDA:SPX500USD":"AMEX:SPY"}[sym] || sym;
+}
 function chart(sym){
   SYM = sym;
   document.getElementById("symName").textContent = sym;
@@ -326,7 +334,7 @@ function chart(sym){
     allow_symbol_change: true, hide_side_toolbar: false, withdateranges: true, details: false, calendar: false,
     support_host: "https://www.tradingview.com"});
   widget("info", "symbol-info", {symbol: sym, width: "100%"});
-  widget("ta", "technical-analysis", {symbol: sym, interval: "15m", width: "100%", height: "100%", showIntervalTabs: true, displayMode: "single"});
+  widget("ta", "technical-analysis", {symbol: taSym(sym), interval: "15m", width: "100%", height: "100%", showIntervalTabs: true, displayMode: "single"});
   newsFile(sym);
 }
 
