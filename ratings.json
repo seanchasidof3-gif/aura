@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:33:42+00:00",
+ "updated": "2026-12-23T12:35:45+00:00",
  "picks": [
   {
    "symbol": "VSNT",
@@ -262,7 +262,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 62 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 61 healthy"
     }
    ],
    "exchange": "NYSE"
