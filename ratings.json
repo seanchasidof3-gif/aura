@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:19:31+00:00",
+ "updated": "2026-12-23T00:21:35+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -38,20 +38,30 @@
    ]
   },
   {
-   "symbol": "NAT",
+   "symbol": "TZA",
    "rating": "Strong buy",
-   "score": 0.6,
+   "score": 0.63,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "stance": "neutral",
+     "why": "Small caps 3x down fund: no company to judge"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 51"
+    },
+    {
+     "bot": "Claude",
+     "stance": "neutral",
+     "why": "TZA is in a short-term uptrend, above its 20-day EMA and VWAP, with RSI near 51 and rising MACD histogram, which supports the long side in a risk-off tape. However, the 0.15 stop is only about 2.8 five-minute ATRs agains"
     }
    ]
   },
@@ -148,13 +158,13 @@
   {
    "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.3,
+   "score": -0.25,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
@@ -182,24 +192,6 @@
    ]
   },
   {
-   "symbol": "MP",
-   "rating": "Sell",
-   "score": -0.51,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 103.4; - P/B 3.7; + 47% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 45 healthy"
-    }
-   ]
-  },
-  {
    "symbol": "CGEM",
    "rating": "Sell",
    "score": -0.6,
@@ -214,6 +206,24 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 54 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "MP",
+   "rating": "Strong sell",
+   "score": -0.61,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 103.4; - P/B 3.7; + 47% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 47 healthy"
     }
    ]
   },
@@ -285,7 +295,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 45 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 54 healthy"
     }
    ]
   }
