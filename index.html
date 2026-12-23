@@ -8,7 +8,7 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://aurastockmarket.com/">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="theme-color" content="#08080a">
+<meta name="theme-color" content="#020805">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura Markets">
 <meta property="og:title" content="Aura Markets: live stock charts and buy/sell ratings">
@@ -28,216 +28,197 @@
   {"@type":"Question","name":"How are the Aura team ratings made?","acceptedAnswer":{"@type":"Answer","text":"Automated research bots vote on each stock: one reads the chart, one scores the business on deep value and quality, and an AI reviews the whole setup. A sell vote from the chart or AI reviewer caps a rating at Neutral. They are not financial advice."}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Exo+2:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#08080a;--panel:#111114;--panel2:#16161a;--line:#25252b;--line2:#34343c;--ink:#f2f2ee;--mut:#8a8a93;--dim:#5c5c66;
-  --acc:#d4ff3a;--buy:#3dff9a;--sell:#ff4d5e;--warn:#ffb020;--side:244px;
-  --disp:"Orbitron",system-ui,sans-serif;--body:"Exo 2",system-ui,-apple-system,sans-serif;--mono:"Share Tech Mono",ui-monospace,monospace}
+:root{--bg:#020805;--panel:#0a120e;--line:rgba(255,255,255,.1);--ink:#fff;--mut:#a3a8b5;--dim:#6b7080;
+  --acc:#22d48b;--sun:#ffb020;--buy:#22d48b;--sell:#ff4d63;--body:"Outfit",system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.35;
-  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:22px 22px}
-a{color:var(--acc)}
-::selection{background:var(--acc);color:#000}
-button{font:inherit;cursor:pointer}
-/* side rail */
-.rail{position:fixed;inset:0 auto 0 0;width:var(--side);border-right:1px solid var(--line);background:rgba(8,8,10,.92);
-  display:flex;flex-direction:column;padding:26px 22px;z-index:30;backdrop-filter:blur(8px)}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font:900 18px var(--disp);letter-spacing:.14em}
-.brand img{width:34px;height:34px;border-radius:6px;border:1px solid var(--line2)}
-.brand small{display:block;font:500 10px var(--mono);letter-spacing:.18em;color:var(--mut);margin-top:2px}
-.clock{margin:26px 0 22px;padding:14px;border:1px solid var(--line);background:var(--panel)}
-.clock .t{font:400 30px var(--mono);letter-spacing:.02em}
-.clock .z{font:500 10.5px var(--mono);letter-spacing:.16em;color:var(--mut);text-transform:uppercase}
-.status{display:flex;align-items:center;gap:8px;margin-top:10px;font:600 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase}
-.status i{width:8px;height:8px;border-radius:50%;background:var(--dim);flex:none}
-.status.open i{background:var(--buy);box-shadow:0 0 10px var(--buy);animation:blink 1.4s infinite}.status.open{color:var(--buy)}
-.status.ext i{background:var(--warn);box-shadow:0 0 10px var(--warn)}.status.ext{color:var(--warn)}
-.status.shut{color:var(--mut)}
-@keyframes blink{50%{opacity:.3}}
-.menu{display:flex;flex-direction:column;gap:1px;overflow-y:auto;scrollbar-width:none}
-.menu a{display:flex;gap:12px;align-items:baseline;padding:8px 10px;color:var(--mut);text-decoration:none;font-weight:600;font-size:14.5px;border-left:2px solid transparent}
-.menu a span{font:500 11px var(--mono);color:var(--dim);width:18px}
-.menu a:hover,.menu a.on{color:var(--ink);border-left-color:var(--acc);background:linear-gradient(90deg,rgba(212,255,58,.07),transparent)}
-.menu a.on span{color:var(--acc)}
-.railfoot{margin-top:auto;font:500 10.5px/1.6 var(--mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;padding-top:18px}
-.railfoot b{color:var(--acc);font-weight:600}
-.page{margin-left:var(--side)}
-.tape{border-bottom:1px solid var(--line);min-height:46px;background:var(--bg)}
-.w{max-width:1280px;margin:0 auto;padding:0 32px}
-/* hero */
-.hero{padding:60px 0 34px;border-bottom:1px solid var(--line);position:relative}
-.kicker{font:600 11.5px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--acc);display:flex;align-items:center;gap:10px;margin:0 0 20px}
-.kicker::before{content:"";width:28px;height:1px;background:var(--acc)}
-h1{font:900 clamp(32px,5.4vw,74px)/1.02 var(--disp);letter-spacing:.01em;margin:0;text-transform:uppercase}
-h1 em{font-style:normal;color:#55555e}
-h1 .hl{color:var(--acc);text-shadow:0 0 28px rgba(212,255,58,.35)}
-.lead{color:var(--mut);font-size:17.5px;max-width:58ch;margin:24px 0 0}
-form.find{display:flex;margin:30px 0 0;max-width:640px;border:1px solid var(--line2);background:var(--panel);transition:border-color .2s,box-shadow .2s}
-form.find:focus-within{border-color:var(--acc);box-shadow:0 0 0 4px rgba(212,255,58,.12)}
-form.find label{display:flex;align-items:center;padding:0 0 0 18px;font:600 18px var(--mono);color:var(--acc)}
-form.find input{flex:1;height:58px;border:0;background:transparent;color:var(--ink);font:500 17px var(--mono);padding:0 14px;text-transform:uppercase;letter-spacing:.04em;outline:none}
-form.find input::placeholder{color:var(--dim);text-transform:none;letter-spacing:0}
-.go{border:0;background:var(--acc);color:#0a0a0a;font:700 13.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:0 24px}
-.go:hover{background:#e6ff7a}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
-.chips button{border:1px solid var(--line);background:transparent;color:var(--mut);padding:6px 12px;font:500 12.5px var(--mono);letter-spacing:.04em;min-height:34px}
-.chips button:hover{color:var(--ink);border-color:var(--line2)}
-.chips button.on{color:#0a0a0a;background:var(--acc);border-color:var(--acc)}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);margin-top:40px;background:var(--panel)}
-.stats div{padding:16px 18px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0}
-.stats b{display:block;font:800 21px var(--disp);letter-spacing:.03em}
-.stats span{font:500 11px var(--mono);color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:#5ff0a8}button{font:inherit;cursor:pointer}
+::selection{background:var(--acc);color:#fff}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+/* top bar */
+.top{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,backdrop-filter .3s}
+.top.solid{background:rgba(0,0,0,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:16px;height:72px;max-width:1400px}
+.burger{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.burger:hover{background:rgba(255,255,255,.16)}
+.burger i,.burger i::before,.burger i::after{display:block;width:18px;height:2px;background:#fff;border-radius:2px;position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0}.burger i::before{top:-6px}.burger i::after{top:6px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:-.02em;flex:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+form.find{flex:1;max-width:520px;display:flex;align-items:center;height:46px;border-radius:999px;background:rgba(255,255,255,.1);padding:0 6px 0 16px;gap:8px;transition:background .2s,box-shadow .2s}
+form.find:focus-within{background:rgba(255,255,255,.16);box-shadow:0 0 0 2px rgba(34,212,139,.6)}
+form.find svg{flex:none;opacity:.8}
+form.find input{flex:1;border:0;background:transparent;color:#fff;font:500 16px var(--body);outline:none;text-transform:uppercase}
+form.find input::placeholder{color:#c3c7d1;text-transform:none}
+.go{border:0;height:36px;border-radius:999px;background:#fff;color:#000;font-weight:600;font-size:14px;padding:0 16px}
+.status{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);white-space:nowrap}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--dim)}
+.status.open i{background:var(--buy);box-shadow:0 0 10px var(--buy)}.status.ext i{background:var(--sun);box-shadow:0 0 10px var(--sun)}
+.status b{color:#fff;font-weight:600}
+.cta{border:0;height:46px;border-radius:999px;background:#fff;color:#000;font-weight:600;font-size:16px;padding:0 22px;text-decoration:none;display:inline-flex;align-items:center;flex:none;transition:transform .15s,box-shadow .2s}
+.cta:hover{transform:translateY(-1px);box-shadow:0 8px 30px rgba(255,255,255,.18)}
+.drop{position:fixed;top:78px;left:20px;z-index:50;width:280px;background:#111216;border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:0 30px 80px rgba(0,0,0,.7);display:none}
+.drop.show{display:block}
+.drop a{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:12px;color:#fff;text-decoration:none;font-weight:500}
+.drop a:hover,.drop a.on{background:rgba(255,255,255,.08)}.drop a::after{content:"›";color:var(--dim);font-size:20px}
+/* hero: space */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:22vh;isolation:isolate}
+#stars{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero{background:linear-gradient(180deg,#010604 0%,#03140b 45%,#0a2f1c 78%,#12432a 100%)}
+.forest{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%;z-index:-3;pointer-events:none}
+.glow{position:absolute;left:50%;top:40%;width:900px;height:420px;transform:translate(-50%,-50%);z-index:-2;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 45%,transparent 72%)}
+.planet{position:absolute;left:50%;bottom:calc(30vh - 180vw);width:180vw;height:180vw;transform:translateX(-50%);border-radius:50%;z-index:-2;
+  background:radial-gradient(circle at 50% 8%,#1a4bb8 0%,#0b2a77 6%,#03102e 22%,#000 45%);
+  box-shadow:0 -8px 40px rgba(80,150,255,.55),0 -30px 120px rgba(47,123,255,.45),inset 0 18px 40px rgba(140,190,255,.55)}
+.planet::before{content:"";position:absolute;inset:-2px;border-radius:50%;border-top:3px solid rgba(170,210,255,.9);filter:blur(2px)}
+.sun{position:absolute;left:50%;top:70vh;width:46vw;height:16vw;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(255,240,220,.95) 0%,rgba(255,200,150,.55) 12%,rgba(140,120,255,.18) 38%,transparent 68%);filter:blur(4px);animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.75;transform:translate(-50%,-50%) scale(1.06)}}
+.city{position:absolute;left:50%;bottom:6vh;width:70vw;height:18vh;transform:translateX(-50%);z-index:-1;pointer-events:none;opacity:.55;
+  background:radial-gradient(1.5px 1.5px at 20% 40%,#ffcf8a 50%,transparent 51%),radial-gradient(1px 1px at 32% 60%,#ffd9a0 50%,transparent 51%),
+  radial-gradient(2px 2px at 45% 30%,#ffbf70 50%,transparent 51%),radial-gradient(1px 1px at 58% 55%,#ffe0b0 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 66% 35%,#ffc880 50%,transparent 51%),radial-gradient(1px 1px at 78% 62%,#ffd090 50%,transparent 51%),
+  radial-gradient(1px 1px at 12% 70%,#ffd9a0 50%,transparent 51%),radial-gradient(2px 2px at 85% 45%,#ffb860 50%,transparent 51%);
+  background-size:180px 90px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 70%)}
+h1{font-weight:700;font-size:clamp(44px,7.4vw,104px);line-height:1;letter-spacing:-.045em;margin:0 0 18px;padding:0 20px;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.hero .lead{font-size:clamp(18px,2vw,24px);color:#e6e9f0;margin:0 0 34px;padding:0 20px;font-weight:400}
+.hero .cta{height:58px;font-size:18px;padding:0 32px}
+.fine{font-size:14px;color:var(--mut);margin-top:12px}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--mut);letter-spacing:.14em;text-transform:uppercase}
+.tape{border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:46px;background:#000}
 /* sections */
-section{padding:64px 0 8px}
-.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.num{font:600 11.5px var(--mono);color:var(--acc);letter-spacing:.2em;display:block;margin-bottom:10px}
-h2{font:800 clamp(22px,2.7vw,34px)/1.1 var(--disp);letter-spacing:.02em;margin:0;text-transform:uppercase}
-.sub{color:var(--mut);margin:0;max-width:60ch}
-.box,.pick{background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden;position:relative}
-.box::after{content:"";position:absolute;top:-1px;left:-1px;width:14px;height:14px;border-top:2px solid var(--acc);border-left:2px solid var(--acc);pointer-events:none;opacity:.8}
-.symhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
-.symhead b{font:400 26px var(--mono);letter-spacing:.02em}
-.symhead span{color:var(--mut);font-size:14px}
+section{padding:120px 0 20px}
+.ch{text-align:center;max-width:860px;margin:0 auto 46px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#4ee59c;margin:0 0 14px}
+h2{font-weight:700;font-size:clamp(38px,5.6vw,76px);line-height:1;letter-spacing:-.04em;margin:0 0 18px}
+.sub{color:var(--mut);font-size:19px;margin:0 auto;max-width:62ch}
+.box,.pick{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;position:relative}
+.stage{position:relative;padding:14px;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--line)}
+.stage::before{content:"";position:absolute;inset:8% 10% -6%;z-index:-1;background:radial-gradient(ellipse at center,rgba(34,212,139,.45),rgba(20,120,70,.28) 40%,transparent 70%);filter:blur(60px)}
+.symhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 12px;padding:4px 8px}
+.symhead b{font-size:22px;font-weight:700;letter-spacing:-.01em}.symhead span{color:var(--mut);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 26px}
+.chips button{border:1px solid var(--line);background:rgba(255,255,255,.04);color:#dfe3ea;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
+.chips button:hover{background:rgba(255,255,255,.1)}.chips button.on{background:#fff;color:#000;border-color:#fff}
 .main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px}
-#chart{height:min(72vh,660px);min-height:440px}
-.side{display:grid;gap:12px;grid-template-rows:auto 1fr}
-#info{height:200px}#ta{height:448px}
-.filegrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}
-#news{height:880px}
-.filecol{display:grid;gap:12px;grid-template-rows:380px 430px auto}
-.earn{margin:0}.earn a{display:flex;justify-content:space-between;padding:16px 18px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;font:600 13px var(--mono);letter-spacing:.04em}
-.earn a:hover{border-color:var(--acc);color:var(--acc)}
-.nofund{color:var(--mut);margin:0;padding:18px;border:1px dashed var(--line2);align-self:start}
-.band{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:64px;padding-bottom:56px}
-.band section{padding-top:56px}
-.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-.pick{background:var(--bg);padding:16px;text-align:left;color:var(--ink);display:grid;gap:10px;transition:border-color .15s,transform .15s}
-.pick:hover{border-color:var(--acc);transform:translateY(-2px)}
-.pick .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.pick .sym{font:400 21px var(--mono);letter-spacing:.02em}
-.tag{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;white-space:nowrap}
-.r-sb,.r-b{background:rgba(61,255,154,.12);color:var(--buy)}.r-n{background:rgba(138,138,147,.14);color:var(--mut)}.r-s,.r-ss{background:rgba(255,77,94,.13);color:var(--sell)}
-.meter{height:4px;background:var(--line);position:relative;overflow:hidden}
-.meter i{position:absolute;top:0;bottom:0;left:50%}
-.votes{display:flex;flex-wrap:wrap;gap:5px;font:500 11.5px var(--mono);color:var(--mut)}
-.votes span{border:1px solid var(--line);padding:2px 7px}
-.votes .buy{color:var(--buy)}.votes .avoid{color:var(--sell)}
-.why{font-size:13px;color:var(--mut);line-height:1.45}
-.empty{color:var(--mut);padding:22px;border:1px dashed var(--line2)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-#overview{height:520px}#hot{height:520px}#heat{height:580px}#screener{height:660px}#crypto{height:540px}
-.tabs{display:flex;overflow-x:auto;border:1px solid var(--line);margin-bottom:12px;scrollbar-width:none;background:var(--panel)}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:1 0 auto;background:transparent;color:var(--mut);border:0;border-left:1px solid var(--line);padding:13px 18px;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase}
-.tabs button:first-child{border-left:0}
-.tabs button:hover{color:var(--ink)}
-.tabs button.on{background:var(--acc);color:#0a0a0a}
-.hubgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+#chart{height:min(74vh,680px);min-height:460px}
+.side{display:grid;gap:12px;grid-template-rows:auto 1fr}#info{height:200px}#ta{height:468px}
+.filegrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
+#news{height:880px}.filecol{display:grid;gap:14px;grid-template-rows:380px 430px auto}
+.earn{margin:0}.earn a{display:flex;justify-content:space-between;padding:18px 22px;border-radius:999px;background:#fff;color:#000;text-decoration:none;font-weight:600}
+.earn a:hover{box-shadow:0 8px 30px rgba(255,255,255,.15)}
+.nofund{color:var(--mut);margin:0;padding:20px;border:1px dashed var(--line);border-radius:20px;align-self:start}
+/* sunset band */
+.dusk{position:relative;margin-top:120px;padding:0 0 110px;color:#1a0f05;isolation:isolate;overflow:hidden;
+  background:linear-gradient(180deg,#020805 0%,#052b1a 10%,#0d5a35 32%,#1f8a52 56%,#62c98e 80%,#bff0d3 100%)}
+.dusk::before{content:"";position:absolute;left:50%;top:44%;width:540px;height:540px;transform:translate(-50%,-50%);border-radius:50%;z-index:-1;
+  background:radial-gradient(circle,rgba(230,255,240,.55) 0%,rgba(150,240,190,.3) 25%,rgba(60,200,120,.12) 50%,transparent 70%)}
+.dusk::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;z-index:-1;background:linear-gradient(180deg,transparent,rgba(5,50,28,.45))}
+.dusk section{padding-top:130px}
+.dusk .eyebrow{color:#9dffcb}.dusk h2{color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.35)}.dusk .sub{color:#d8ffe9}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.pick{background:rgba(240,255,246,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.6);padding:18px;text-align:left;color:#06301c;display:grid;gap:10px;transition:transform .15s,box-shadow .2s}
+.pick:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(5,60,32,.3)}
+.pick .top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:static;height:auto;background:none}
+.pick .sym{font-size:21px;font-weight:700;letter-spacing:-.01em}
+.tag{font-size:12px;font-weight:700;border-radius:999px;padding:4px 11px;white-space:nowrap}
+.r-sb,.r-b{background:#0e9f63;color:#fff}.r-n{background:rgba(6,48,28,.12);color:#1d5a3a}.r-s,.r-ss{background:#d92f45;color:#fff}
+.meter{height:5px;border-radius:9px;background:rgba(6,48,28,.12);position:relative;overflow:hidden}.meter i{position:absolute;top:0;bottom:0;left:50%;border-radius:9px}
+.votes{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:#1d5a3a}
+.votes span{border:1px solid rgba(6,48,28,.18);border-radius:999px;padding:2px 9px}
+.votes .buy{color:#0b7d4e}.votes .avoid{color:#b8243a}
+.why{font-size:13.5px;color:#1d5a3a;line-height:1.45}
+.empty{color:#1d5a3a;padding:22px;border:1px dashed rgba(6,48,28,.3);border-radius:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#overview{height:520px}#hot{height:520px}#heat{height:600px}#screener{height:660px}#crypto{height:560px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 20px}
+.tabs button{background:rgba(255,255,255,.06);color:#dfe3ea;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:500}
+.tabs button:hover{background:rgba(255,255,255,.12)}.tabs button.on{background:#fff;color:#000;border-color:#fff}
+.hubgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .hubgrid .box{height:520px}.hubgrid .wide{grid-column:1/-1;height:600px}
-.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.about div{border:1px solid var(--line);background:var(--panel);padding:22px}
-.about h3{font:800 14px var(--disp);text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
-.about p{color:var(--mut);margin:0;font-size:14.5px}
-footer{border-top:1px solid var(--line);padding:36px 0 50px;color:var(--dim);font-size:13.5px;margin-top:70px}
-footer p{max-width:82ch;margin:0 0 10px}
-footer b{color:var(--ink)}
-/* tablets and phones: rail becomes a top bar */
-@media(max-width:1100px){
-  .rail{position:sticky;top:0;inset:auto;width:auto;flex-direction:row;align-items:center;gap:16px;padding:12px 18px;border-right:0;border-bottom:1px solid var(--line)}
-  .clock,.railfoot{display:none}
-  .menu{flex-direction:row;overflow-x:auto;gap:2px}
-  .menu a{flex:none;padding:6px 10px;border-left:0;border-bottom:2px solid transparent;white-space:nowrap;font-size:13.5px}
-  .menu a span{display:none}
-  .menu a:hover,.menu a.on{border-bottom-color:var(--acc);background:none}
-  .brand small{display:none}
-  .page{margin-left:0}
-  .mstat{display:flex!important}
-}
-.mstat{display:none;align-items:center;gap:8px;padding:10px 32px;border-bottom:1px solid var(--line);font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
-@media(max-width:900px){.main,.filegrid,.two,.hubgrid,.about{grid-template-columns:minmax(0,1fr)}.sh{grid-template-columns:minmax(0,1fr);gap:10px}#news{height:640px}.filecol{grid-template-rows:auto}#profile{height:380px}#fin{height:430px}.side{grid-template-rows:auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:640px){.w{padding:0 16px}.mstat{padding:10px 16px}.hero{padding:40px 0 26px}.brand span{display:none}#chart{height:70vh;min-height:420px}.go{padding:0 16px}form.find input{height:52px;font-size:15px}.hubgrid .wide{height:520px}section{padding-top:48px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.status.open i{animation:none}.pick:hover{transform:none}}
+.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.about div{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:30px}
+.about h3{font-size:24px;letter-spacing:-.02em;margin:0 0 10px}.about p{color:var(--mut);margin:0;font-size:16px}
+.final{text-align:center;padding:140px 20px 40px}
+footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);font-size:14px;margin-top:80px}
+footer p{max-width:84ch;margin:0 0 10px}footer b{color:#fff}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:1000px){.status{display:none}.main,.filegrid,.two,.hubgrid,.about{grid-template-columns:minmax(0,1fr)}#news{height:640px}.filecol{grid-template-rows:auto}#profile{height:380px}#fin{height:430px}.side{grid-template-rows:auto}}
+@media(max-width:700px){.top .w{gap:10px;padding:0 14px}.top .cta{display:none}form.find .go{display:none}.brand span{display:none}
+  .w{padding:0 16px}section{padding-top:84px}.hero{padding-top:20vh}.planet{bottom:calc(28vh - 240vw);width:240vw;height:240vw}.sun{width:90vw;height:30vw;top:72vh}
+  #chart{height:70vh;min-height:420px}.stage{padding:8px;border-radius:22px}.hubgrid .wide{height:520px}.dusk section{padding-top:90px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sun{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<aside class="rail">
-  <a class="brand" href="#top"><img src="icon.png" alt=""><span>AURA<small>MARKET TERMINAL</small></span></a>
-  <div class="clock" aria-live="off">
-    <div class="z">New York</div>
-    <div class="t" id="nyClock">--:--:--</div>
-    <div class="status shut" id="mktStatus"><i></i><span>Checking…</span></div>
-  </div>
-  <nav class="menu" id="menu">
-    <a href="#chart-sec"><span>01</span>Chart</a>
-    <a href="#file"><span>02</span>Dossier</a>
-    <a href="#picks"><span>03</span>Bot signals</a>
-    <a href="#markets"><span>04</span>Pulse</a>
-    <a href="#hub"><span>05</span>The board</a>
-    <a href="#heatmap"><span>06</span>Heatmap</a>
-    <a href="#screener-sec"><span>07</span>Screener</a>
-    <a href="#crypto-sec"><span>08</span>Crypto</a>
-    <a href="#about"><span>09</span>About</a>
-  </nav>
-  <div class="railfoot"><b>● Read-only.</b><br>No accounts. No orders.<br>Just the market.</div>
-</aside>
-
-<div class="page">
-<div class="mstat" id="mstat"><span class="status shut" id="mktStatus2"><i></i><span>Checking…</span></span><span id="nyClock2"></span></div>
-<div class="tape" id="tape"></div>
+<header class="top" id="topbar"><div class="w">
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i></button>
+  <a class="brand" href="#top"><img src="icon.png" alt=""><span>Aura</span></a>
+  <form class="find" id="find" autocomplete="off" role="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" name="q" placeholder="Search any ticker" aria-label="Ticker" maxlength="24">
+    <button class="go" type="submit">Go</button>
+  </form>
+  <span class="status shut" id="mktStatus"><i></i><span>Checking…</span></span>
+  <span class="status" style="margin-left:0"><b id="nyClock">--:--:--</b>&nbsp;NY</span>
+  <a class="cta" href="#chart-sec">Open charts</a>
+</div></header>
+<nav class="drop" id="menu" aria-label="Sections">
+  <a href="#chart-sec">Live chart</a><a href="#file">Ticker dossier</a><a href="#picks">Bot signals</a><a href="#markets">Market pulse</a>
+  <a href="#hub">The full board</a><a href="#heatmap">Heatmap</a><a href="#screener-sec">Screener</a><a href="#crypto-sec">Crypto</a><a href="#about">About Aura</a>
+</nav>
 
 <main id="top">
-<div class="w" id="chart-sec">
-  <header class="hero">
-    <p class="kicker">Live market terminal · free · no sign-up</p>
-    <h1>The whole <span class="hl">market</span>,<br><em>on one</em> screen.</h1>
-    <p class="lead">Type any stock, fund, index, currency, commodity or coin. Get a live candlestick chart with real indicators and drawing tools, a buy-or-sell reading, the latest headlines and the company's numbers in one place.</p>
-    <form class="find" id="find" autocomplete="off">
-      <label for="q">›_</label>
-      <input id="q" name="q" placeholder="Search a ticker: NVDA, SPY, BTCUSD, gold…" aria-label="Ticker" maxlength="24">
-      <button class="go" type="submit">Open</button>
-    </form>
-    <div class="chips" id="chips"></div>
-    <div class="stats">
-      <div><b>100k+</b><span>Tickers worldwide</span></div>
-      <div><b>1 min</b><span>Candles, live</span></div>
-      <div><b>24/7</b><span>Crypto never stops</span></div>
-      <div><b>$0</b><span>Free, always</span></div>
-    </div>
-  </header>
+<div class="hero">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <svg class="forest" id="forest" aria-hidden="true" preserveAspectRatio="none"></svg>
+  <div class="glow" aria-hidden="true"></div>
+  <h1>Watch the money<br>move. Live.</h1>
+  <p class="lead">Every stock, coin and currency on Earth, charted the second it trades.</p>
+  <a class="cta" href="#chart-sec">Start charting</a>
+  <p class="fine">Free forever. No account, no card.</p>
+  <div class="scroll">Scroll</div>
+</div>
+<div class="tape" id="tape"></div>
 
-  <section style="padding-top:40px">
-    <p class="symhead"><b id="symName">BATS:NVDA</b><span>Candles, bars, line or Heikin Ashi. Add indicators and draw right on the chart.</span></p>
-    <div class="main">
-      <div class="box" id="chart"></div>
-      <div class="side">
-        <div class="box" id="info"></div>
-        <div class="box" id="ta"></div>
+<div class="w" id="chart-sec">
+  <section>
+    <div class="ch reveal"><p class="eyebrow">Live chart</p><h2>Charts with superpowers</h2>
+      <p class="sub">One-minute candles to monthly. Indicators, drawing tools and a live buy-or-sell reading, for any ticker you can name.</p></div>
+    <div class="chips" id="chips"></div>
+    <div class="stage reveal">
+      <p class="symhead"><b id="symName">BATS:NVDA</b><span>Switch to bars, line or Heikin Ashi from the toolbar.</span></p>
+      <div class="main">
+        <div class="box" id="chart"></div>
+        <div class="side"><div class="box" id="info"></div><div class="box" id="ta"></div></div>
       </div>
     </div>
   </section>
 
   <section class="file" id="file">
-    <div class="sh"><div><span class="num">02 / DOSSIER</span><h2>The <span id="fileSym">NVDA</span> dossier</h2></div>
-      <p class="sub">Every headline the moment it lands, what the business actually does, and how much it earns. It switches to whatever you search.</p></div>
+    <div class="ch reveal"><p class="eyebrow">Ticker dossier</p><h2>The story behind <span id="fileSym">NVDA</span></h2>
+      <p class="sub">Breaking headlines, what the company does and what it earns, all following whatever you search.</p></div>
     <div class="filegrid">
       <div class="box" id="news"></div>
       <div class="filecol">
         <div class="box co" id="profile"></div>
         <div class="box co" id="fin"></div>
-        <p class="earn" id="earn"><a id="earnLink" target="_blank" rel="noopener" href="#"><span>Next earnings · revenue and EPS forecasts</span><span>↗</span></a></p>
+        <p class="earn" id="earn"><a id="earnLink" target="_blank" rel="noopener" href="#"><span>Next earnings, revenue and EPS forecasts</span><span>↗</span></a></p>
         <p class="nofund" id="nofund" hidden>Coins, currencies and commodities have no company behind them, so there's no profile or earnings. The headlines are on the left.</p>
       </div>
     </div>
   </section>
 </div>
 
-<div class="band" id="picks">
+<div class="dusk" id="picks">
   <div class="w">
     <section>
-      <div class="sh"><div><span class="num">03 / BOT SIGNALS</span><h2>What the bots think</h2></div>
-        <p class="sub" id="picksSub">Aura's research bots each cast a vote: Chart reads the price action, Sage judges the business, and Claude weighs up the whole setup. Tap a card to chart it.</p></div>
+      <div class="ch reveal"><p class="eyebrow">Bot signals</p><h2>The bots never blink</h2>
+        <p class="sub" id="picksSub">Aura's research bots study the market around the clock and vote on what they find. Tap a card to chart it.</p></div>
       <div class="picks" id="picksList"><div class="empty">Loading the latest signals…</div></div>
     </section>
   </div>
@@ -245,54 +226,53 @@ footer b{color:var(--ink)}
 
 <div class="w">
   <section id="markets">
-    <div class="sh"><div><span class="num">04 / PULSE</span><h2>Market pulse</h2></div>
-      <p class="sub">Indices, futures, bonds, currencies and crypto on the left. Today's biggest movers on the right.</p></div>
+    <div class="ch reveal"><p class="eyebrow">Market pulse</p><h2>The world, right now</h2>
+      <p class="sub">Indices, futures, bonds, currencies and crypto, next to today's biggest movers.</p></div>
     <div class="two"><div class="box" id="overview"></div><div class="box" id="hot"></div></div>
   </section>
   <section id="hub">
-    <div class="sh"><div><span class="num">05 / THE BOARD</span><h2>The full board</h2></div>
-      <p class="sub">Nine views of the market: indices, stocks, crypto, futures, forex, bonds, ETFs, the economic calendar and top stories. Pick one.</p></div>
+    <div class="ch reveal"><p class="eyebrow">The full board</p><h2>Every corner, one tap away</h2>
+      <p class="sub">Indices, stocks, crypto, futures, forex, bonds, ETFs, the economic calendar and top stories.</p></div>
     <div class="tabs" id="hubTabs" role="tablist"></div>
     <div id="hubBody"></div>
   </section>
   <section id="heatmap">
-    <div class="sh"><div><span class="num">06 / HEATMAP</span><h2>The S&amp;P 500, in color</h2></div>
-      <p class="sub">Five hundred companies at a glance. Bigger tiles are bigger companies; green is up today, red is down.</p></div>
+    <div class="ch reveal"><p class="eyebrow">Heatmap</p><h2>Five hundred companies. One glance.</h2>
+      <p class="sub">Tile size is company size. Green is up today, red is down.</p></div>
     <div class="box" id="heat"></div>
   </section>
   <section id="screener-sec">
-    <div class="sh"><div><span class="num">07 / SCREENER</span><h2>Sort the whole market</h2></div>
-      <p class="sub">Every US stock, filterable any way you like. The Technical Rating column is the buy/sell reading from moving averages and oscillators.</p></div>
+    <div class="ch reveal"><p class="eyebrow">Screener</p><h2>Find the needle</h2>
+      <p class="sub">Filter every US stock your way. The Technical Rating column is the buy/sell reading from moving averages and oscillators.</p></div>
     <div class="box" id="screener"></div>
   </section>
   <section id="crypto-sec">
-    <div class="sh"><div><span class="num">08 / CRYPTO</span><h2>Crypto never sleeps</h2></div>
-      <p class="sub">Every major coin, sized by market value and colored by its last 24 hours. Open around the clock.</p></div>
+    <div class="ch reveal"><p class="eyebrow">Crypto</p><h2>The market that never sleeps</h2>
+      <p class="sub">Every major coin, sized by value and colored by its last 24 hours.</p></div>
     <div class="box" id="crypto"></div>
   </section>
   <section id="about">
-    <div class="sh"><div><span class="num">09 / ABOUT</span><h2>What is Aura?</h2></div>
-      <p class="sub">A free, read-only market terminal. Look up anything, chart anything, and see what the market is doing right now.</p></div>
+    <div class="ch reveal"><p class="eyebrow">About Aura</p><h2>Built to watch, not to sell</h2></div>
     <div class="about">
-      <div><h3>Chart anything</h3><p>Stocks, ETFs, indices, currencies, commodities and crypto, from one-minute candles to monthly. Moving averages, RSI, MACD and drawing tools are built in.</p></div>
-      <div><h3>Two opinions</h3><p>Every ticker gets a technical buy or sell reading. Aura's bots add their own: they hunt for cheap, unloved companies with strong cash flow and check the quality of the business.</p></div>
-      <div><h3>Nothing to sign</h3><p>No account, no email, no orders. Aura can't trade or touch money. It only shows you the market.</p></div>
+      <div class="reveal"><h3>Chart anything</h3><p>Stocks, ETFs, indices, currencies, commodities and crypto. Moving averages, RSI, MACD and drawing tools are built in.</p></div>
+      <div class="reveal"><h3>Two opinions</h3><p>A technical buy-or-sell reading on every ticker, plus Aura's bots: they hunt for cheap, unloved companies with strong cash flow.</p></div>
+      <div class="reveal"><h3>Nothing to sign</h3><p>No account, no email, no orders. Aura can't trade or touch money. It just shows you the market.</p></div>
     </div>
   </section>
+  <div class="final reveal"><h2>Your market. Your view.</h2><p class="sub" style="margin-bottom:30px">Pick a ticker and take off.</p><a class="cta" href="#chart-sec" style="height:58px;font-size:18px;padding:0 32px">Start charting</a></div>
 </div>
 </main>
 
 <footer><div class="w">
   <p><b>Aura is read-only.</b> You can't trade, open an account or move money here.</p>
   <p>Nothing on this site is financial advice or a recommendation to buy or sell. Bot signals come from automated software and can be wrong; technical readings are computed signals, not advice. Do your own research. Trading carries a risk of loss.</p>
-  <p>Charts, quotes, technical ratings, heatmaps and the screener are provided by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>. Some exchange data may be delayed.</p>
+  <p>Charts, quotes, technical ratings, heatmaps and the screener are provided by <a href="https://www.tradingview.com/" rel="noopener">TradingView</a>. Some exchange data may be delayed. Artwork on this page is drawn in code by Aura.</p>
 </div></footer>
-</div>
 
 <script>
 {
 const TV = "https://s3.tradingview.com/external-embedding/embed-widget-";
-const THEME = {colorTheme: "dark", theme: "dark", isTransparent: true, locale: "en", backgroundColor: "rgba(17,17,20,1)", gridColor: "rgba(255,255,255,0.05)"};
+const THEME = {colorTheme: "dark", theme: "dark", isTransparent: true, locale: "en", backgroundColor: "rgba(13,14,18,1)", gridColor: "rgba(255,255,255,0.05)"};
 const CHIPS = [["BATS:NVDA","NVDA"],["BATS:AAPL","AAPL"],["BATS:TSLA","TSLA"],["BATS:SPY","SPY"],["BATS:QQQ","QQQ"],
   ["BITSTAMP:BTCUSD","Bitcoin"],["BITSTAMP:ETHUSD","Ether"],["OANDA:XAUUSD","Gold"],["TVC:USOIL","Oil"],["FX:EURUSD","EUR/USD"]];
 let SYM = "BATS:NVDA";
@@ -474,6 +454,50 @@ setInterval(loadPicks, 120000);
   const links=[...document.querySelectorAll("#menu a")],secs=links.map(a=>document.querySelector(a.getAttribute("href")));
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=secs.indexOf(e.target);links.forEach((a,j)=>a.classList.toggle("on",j===i))}}),{rootMargin:"-40% 0px -55% 0px"});
   secs.forEach(s=>s&&io.observe(s));
+})();
+
+/* starfield, menu, top bar and scroll reveals */
+(function(){
+  const c=document.getElementById("stars"),x=c.getContext("2d"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;let S=[],W,H,last=0;
+  const rnd=(a,b)=>a+Math.random()*(b-a);
+  function make(top){const coin=Math.random()<.32,z=rnd(.45,1.15);
+    return {coin,z,x:rnd(0,W),y:top?rnd(-H,H):rnd(-160,-40),vy:rnd(38,80)*z,sway:rnd(.6,1.6),ph:rnd(0,6.28),rot:rnd(-.6,.6),vr:rnd(-.9,.9),
+      flip:rnd(0,6.28),vf:rnd(1.5,3.6),w:(coin?26:74)*z,h:(coin?26:34)*z}}
+  function size(){const r=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0);
+    S=Array.from({length:Math.max(18,Math.round(W*H/26000))},()=>make(true)).sort((a,b)=>a.z-b.z)}
+  function bill(o,sc){const w=o.w,h=o.h,g=x.createLinearGradient(-w/2,-h/2,w/2,h/2);
+    g.addColorStop(0,"#1e8f55");g.addColorStop(.5,"#7fdc9f");g.addColorStop(1,"#167045");
+    x.fillStyle=g;x.beginPath();x.roundRect(-w/2,-h/2,w,h,3*o.z);x.fill();
+    x.strokeStyle="rgba(10,60,30,.7)";x.lineWidth=1.2*o.z;x.strokeRect(-w/2+4*o.z,-h/2+4*o.z,w-8*o.z,h-8*o.z);
+    x.fillStyle="rgba(10,70,35,.55)";x.beginPath();x.ellipse(0,0,h*.32,h*.32,0,0,6.283);x.fill();
+    x.fillStyle="#eafff1";x.font=`700 ${h*.46}px Outfit,sans-serif`;x.textAlign="center";x.textBaseline="middle";x.fillText("$",0,h*.02)}
+  function coin(o,sc){const r=o.w/2,g=x.createRadialGradient(-r*.3,-r*.3,r*.1,0,0,r);
+    g.addColorStop(0,"#fff3b0");g.addColorStop(.55,"#f5b83a");g.addColorStop(1,"#a8690f");
+    x.fillStyle=g;x.beginPath();x.arc(0,0,r,0,6.283);x.fill();x.strokeStyle="rgba(120,70,5,.8)";x.lineWidth=1.4*o.z;x.beginPath();x.arc(0,0,r*.78,0,6.283);x.stroke();
+    x.fillStyle="#7a4a06";x.font=`800 ${r*1.05}px Outfit,sans-serif`;x.textAlign="center";x.textBaseline="middle";x.fillText("$",0,r*.06)}
+  function draw(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;x.clearRect(0,0,W,H);
+    for(let i=0;i<S.length;i++){const o=S[i];
+      if(!still){o.y+=o.vy*dt;o.ph+=dt*o.sway;o.rot+=o.vr*dt;o.flip+=o.vf*dt}
+      if(o.y>H+80){S[i]=make(false);continue}
+      const sc=Math.cos(o.flip);x.save();x.globalAlpha=.35+.6*(o.z-.45)/.7;
+      x.translate(o.x+Math.sin(o.ph)*30*o.z,o.y);x.rotate(o.rot);x.scale(1,Math.max(.08,Math.abs(sc)));
+      if(o.z<.7){x.filter="blur(1.2px)"}
+      o.coin?coin(o,sc):bill(o,sc);x.restore()}
+    if(!still)requestAnimationFrame(draw)}
+  (function trees(){const f=document.getElementById("forest");if(!f)return;const W2=1600,H2=420;f.setAttribute("viewBox",`0 0 ${W2} ${H2}`);
+    const layers=[["#0e3a24",.55,150,26],["#0a2c1b",.75,110,34],["#04170d",1,80,44]];let out=`<defs><linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fd98a" stop-opacity="0"/><stop offset="1" stop-color="#3fd98a" stop-opacity=".18"/></linearGradient></defs>`;
+    layers.forEach(([col,sc,base,step],li)=>{let d="";for(let x0=-20;x0<W2+40;x0+=step*(0.7+Math.random()*0.6)){const h=(base+Math.random()*120)*sc+li*30,w=h*0.42,y=H2-li*18;
+      d+=`M${x0} ${y}L${x0+w/2} ${y-h}L${x0+w} ${y}Z`;d+=`M${x0+w*.1} ${y-h*.42}L${x0+w/2} ${y-h*1.02}L${x0+w*.9} ${y-h*.42}Z`}
+      out+=`<path d="${d}" fill="${col}"/><rect x="0" y="${H2-li*18-10}" width="${W2}" height="${li*18+10}" fill="${col}"/>`;if(li<2)out+=`<rect x="0" y="0" width="${W2}" height="${H2}" fill="url(#mist)"/>`});
+    f.innerHTML=out})();
+  size();addEventListener("resize",size);requestAnimationFrame(draw);
+  const b=document.getElementById("burger"),m=document.getElementById("menu");
+  b.addEventListener("click",e=>{e.stopPropagation();const on=m.classList.toggle("show");b.setAttribute("aria-expanded",on)});
+  document.addEventListener("click",e=>{if(!m.contains(e.target)){m.classList.remove("show");b.setAttribute("aria-expanded",false)}});
+  m.addEventListener("click",e=>{if(e.target.closest("a"))m.classList.remove("show")});
+  const top=document.getElementById("topbar");const solid=()=>top.classList.toggle("solid",scrollY>40);solid();addEventListener("scroll",solid,{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 })();
 </script>
 </body>
