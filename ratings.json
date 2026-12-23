@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:16:24+00:00",
+ "updated": "2026-12-23T09:18:27+00:00",
  "picks": [
   {
    "symbol": "SPWH",
@@ -207,23 +207,23 @@
    "exchange": "NYSE"
   },
   {
-   "symbol": "MSTR",
+   "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.34,
+   "score": -0.25,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 37, Buffett quality 40): - FCF yield -12%; + P/B 0.5; + 68% below 52-week high (unloved); + debt above cash; - ROE only -22%; - thin margin 0%; + debt/equity < 1; - negative free cash flow;"
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
-   "exchange": "NASDAQ"
+   "exchange": "NYSE"
   },
   {
    "symbol": "USAR",
@@ -277,7 +277,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 78 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 72 healthy"
     }
    ],
    "exchange": "NYSE"
