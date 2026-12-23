@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T09:36:53+00:00",
+ "updated": "2026-12-23T09:38:57+00:00",
  "picks": [
+  {
+   "symbol": "GGB",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 7% on 9.7M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 67/100 (Burry deep value 68, Buffett quality 65): + FCF yield 34%; + EV/EBITDA 1.6; + P/B 0.8; + 16% below 52-week high; - debt above cash; - ROE only 5%; - thin margin 4%; + debt/equity < 1; + positive free cash f"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 92 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
   {
    "symbol": "SPWH",
    "rating": "Strong buy",
@@ -207,6 +231,44 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 55 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "AVEX",
+   "rating": "Sell",
+   "score": -0.33,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 56 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "NAT",
+   "rating": "Sell",
+   "score": -0.33,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
     }
    ],
    "exchange": "NYSE"
