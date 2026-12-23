@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:30:10+00:00",
+ "updated": "2026-12-23T00:32:24+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -40,7 +40,7 @@
   {
    "symbol": "TZA",
    "rating": "Strong buy",
-   "score": 0.6,
+   "score": 0.61,
    "penny": false,
    "votes": [
     {
@@ -61,7 +61,25 @@
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "TZA is a 3x inverse small-cap fund, so its rise fits today's risk-off tape, and price sits above VWAP and all three daily EMAs with rising 5m MACD. The 2.47 reward-to-risk is attractive, but the 0.15 stop is only about 2"
+     "why": "TZA is a 3x inverse small-cap fund that is up 2.05% in a risk-off tape, and the price sits above VWAP and the 20-day EMA with MACD rising. The proposed entry and stop are tight (about 2.7 five-minute ATRs), but the targe"
+    }
+   ]
+  },
+  {
+   "symbol": "CYPH",
+   "rating": "Buy",
+   "score": 0.58,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -298%; + P/B 0.3; + 73% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 41 healthy"
     }
    ]
   },
@@ -79,25 +97,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "CYPH",
-   "rating": "Buy",
-   "score": 0.48,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -298%; + P/B 0.3; + 72% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 47 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
     }
    ]
   },
@@ -158,13 +158,13 @@
   {
    "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.25,
+   "score": -0.3,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
     },
     {
      "bot": "Chart",
@@ -205,7 +205,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 52 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 50 healthy"
     }
    ]
   },
@@ -248,13 +248,13 @@
   {
    "symbol": "METC",
    "rating": "Strong sell",
-   "score": -0.7,
+   "score": -1.0,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 34/100 (Burry deep value 40, Buffett quality 20): - FCF yield -25%; + P/B 1.2; + 76% below 52-week high (unloved); - debt above cash; + 79% of shares sold short (crowded bet against it); - ROE only -15%; - thin mar"
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
