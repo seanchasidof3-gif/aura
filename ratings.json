@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:13:15+00:00",
+ "updated": "2026-12-23T00:15:19+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -51,17 +51,17 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 53 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 53"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 51"
     },
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "TZA is in a daily uptrend (price above the 20, 50 and 200-day EMAs) and trades above VWAP with healthy momentum, and the 2.53 reward-to-risk is arithmetically correct. However, the 5-minute bars show zero volume througho"
+     "why": "The setup has a reasonable 2.5 reward-to-risk with a stop about three 5-minute ATRs away, and price sits above VWAP and the 20-day EMA. However, the 50-day EMA (49.58) is below the 200-day (49.87), contradicting the tech"
     }
    ]
   },
