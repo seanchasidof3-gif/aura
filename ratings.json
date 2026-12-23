@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-23T12:35:45+00:00",
+ "updated": "2026-12-23T12:37:49+00:00",
  "picks": [
+  {
+   "symbol": "ADT",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 59/100 (Burry deep value 52, Buffett quality 75): + FCF yield 18%; + EV/EBITDA 5.6; + P/B 2.0; - 0% below 52-week high; - debt above cash; + ROE 17%; + profit margin >=10%; - high debt (D/E 2.2); + positive free ca"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 56 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
   {
    "symbol": "VSNT",
    "rating": "Strong buy",
@@ -247,25 +266,6 @@
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "AMRZ",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 61 healthy"
-    }
-   ],
-   "exchange": "NYSE"
   }
  ]
 }
