@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:06:07+00:00",
+ "updated": "2026-12-23T09:08:12+00:00",
  "picks": [
   {
    "symbol": "NAT",
@@ -178,6 +178,25 @@
    "exchange": "NYSE"
   },
   {
+   "symbol": "MSTR",
+   "rating": "Sell",
+   "score": -0.34,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 37, Buffett quality 40): - FCF yield -12%; + P/B 0.5; + 68% below 52-week high (unloved); + debt above cash; - ROE only -22%; - thin margin 0%; + debt/equity < 1; - negative free cash flow;"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "MLYS",
    "rating": "Sell",
    "score": -0.5,
@@ -230,6 +249,25 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "USAR",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 73 healthy"
     }
    ],
    "exchange": "NASDAQ"
