@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:38:49+00:00",
+ "updated": "2026-12-23T04:40:52+00:00",
  "picks": [
   {
    "symbol": "NAT",
@@ -197,23 +197,23 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "MP",
-   "rating": "Strong sell",
-   "score": -0.61,
+   "symbol": "USAR",
+   "rating": "Sell",
+   "score": -0.57,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 103.4; - P/B 3.7; + 47% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
+     "why": "value 46/100 (Burry deep value 55, Buffett quality 25): - FCF yield -12%; + P/B 0.4; + 83% below 52-week high (unloved); + net cash; + 19% of shares sold short (crowded bet against it); - ROE only -5%; - thin margin 0%; "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 55 healthy"
     }
    ],
-   "exchange": "NYSE"
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "METC",
@@ -233,6 +233,25 @@
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "MP",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
+    }
+   ],
+   "exchange": "NYSE"
   }
  ]
 }
