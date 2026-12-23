@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:37:47+00:00",
+ "updated": "2026-12-23T08:39:49+00:00",
  "picks": [
   {
    "symbol": "NAT",
@@ -102,6 +102,25 @@
    "exchange": "NYSE"
   },
   {
+   "symbol": "EZPW",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 63/100 (Burry deep value 60, Buffett quality 70): - FCF yield -1%; + EV/EBITDA 6.8; + P/B 1.2; + 39% below 52-week high (unloved); - debt above cash; + 29% of shares sold short (crowded bet against it); + ROE 15%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "FLO",
    "rating": "Neutral",
    "score": 0.0,
@@ -178,25 +197,6 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "HLN",
-   "rating": "Sell",
-   "score": -0.6,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 40/100 (Burry deep value 27, Buffett quality 70): + FCF yield 4%; - EV/EBITDA 17.2; + P/B 1.9; + 17% below 52-week high; - debt above cash; - ROE only 10%; + profit margin >=10%; + debt/equity < 1; + positive free "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
-    }
-   ],
-   "exchange": "NYSE"
-  },
-  {
    "symbol": "MP",
    "rating": "Strong sell",
    "score": -0.61,
@@ -230,25 +230,6 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "EZPW",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
     }
    ],
    "exchange": "NASDAQ"
