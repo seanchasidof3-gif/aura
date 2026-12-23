@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:21:41+00:00",
+ "updated": "2026-12-23T11:23:44+00:00",
  "picks": [
   {
    "symbol": "GGB",
@@ -74,28 +74,9 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "VSNT",
-   "rating": "Strong buy",
-   "score": 0.78,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 69/100 (Burry deep value 68, Buffett quality 70): + FCF yield 31%; + EV/EBITDA 3.8; + P/B 0.7; + 15% below 52-week high; - debt above cash; - ROE only 8%; + profit margin >=10%; + debt/equity < 1; + positive free c"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
    "symbol": "KODK",
-   "rating": "Buy",
-   "score": 0.54,
+   "rating": "Strong buy",
+   "score": 0.64,
    "penny": false,
    "votes": [
     {
@@ -106,7 +87,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 47 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -182,10 +163,29 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 45 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 44 healthy"
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "KBR",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 29, Buffett quality 60): + FCF yield 6%; + EV/EBITDA 10.2; + P/B 2.7; - 14% below 52-week high; - debt above cash; + ROE 27%; - thin margin 6%; - high debt (D/E 1.6); + positive free cash f"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 83 healthy"
+    }
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "RLX",
@@ -212,25 +212,6 @@
    "exchange": "NYSE"
   },
   {
-   "symbol": "KBR",
-   "rating": "Sell",
-   "score": -0.25,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 83 healthy"
-    }
-   ],
-   "exchange": "NYSE"
-  },
-  {
    "symbol": "UUUU",
    "rating": "Sell",
    "score": -0.29,
@@ -244,7 +225,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 64 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 62 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -263,7 +244,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 56 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -301,7 +282,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 57 healthy"
     }
    ],
    "exchange": "NYSE"
