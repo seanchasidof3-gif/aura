@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:03:27+00:00",
+ "updated": "2026-12-23T00:05:31+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -87,7 +87,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ]
   },
@@ -166,7 +166,7 @@
   {
    "symbol": "CGEM",
    "rating": "Sell",
-   "score": -0.33,
+   "score": -0.5,
    "penny": false,
    "votes": [
     {
@@ -177,7 +177,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
    ]
   },
@@ -285,7 +285,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 43 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 44 healthy"
     }
    ]
   }
