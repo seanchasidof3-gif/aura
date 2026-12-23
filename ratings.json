@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:21:35+00:00",
+ "updated": "2026-12-23T00:23:52+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -40,7 +40,7 @@
   {
    "symbol": "TZA",
    "rating": "Strong buy",
-   "score": 0.63,
+   "score": 0.62,
    "penny": false,
    "votes": [
     {
@@ -61,7 +61,7 @@
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "TZA is in a short-term uptrend, above its 20-day EMA and VWAP, with RSI near 51 and rising MACD histogram, which supports the long side in a risk-off tape. However, the 0.15 stop is only about 2.8 five-minute ATRs agains"
+     "why": "TZA is in a daily uptrend (price above the 20-day and 50-day EMAs) and trades above VWAP, with the risk-off tape supporting this inverse small-cap fund. However, the target is about 7 five-minute ATRs away while the stop"
     }
    ]
   },
@@ -79,7 +79,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 42 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 43 healthy"
     }
    ]
   },
@@ -97,7 +97,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ]
   },
@@ -158,13 +158,13 @@
   {
    "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.25,
+   "score": -0.3,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
     },
     {
      "bot": "Chart",
@@ -205,7 +205,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 54 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 52 healthy"
     }
    ]
   },
@@ -223,7 +223,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 47 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
    ]
   },
