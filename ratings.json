@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:23:29+00:00",
+ "updated": "2026-12-23T12:25:31+00:00",
  "picks": [
   {
    "symbol": "ADT",
@@ -186,7 +186,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 62 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 65 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -243,7 +243,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 61 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NASDAQ"
