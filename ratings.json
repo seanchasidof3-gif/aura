@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:28:19+00:00",
+ "updated": "2026-12-23T14:30:21+00:00",
  "picks": [
   {
    "symbol": "NAT",
@@ -148,7 +148,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 32 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -186,7 +186,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 49 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 47 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -224,7 +224,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -243,7 +243,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 58 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 52 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -281,7 +281,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 39 healthy"
     }
    ]
   }
