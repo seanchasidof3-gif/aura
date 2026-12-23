@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:01:15+00:00",
+ "updated": "2026-12-23T01:01:16+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -17,7 +17,8 @@
      "stance": "buy",
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 90 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "ELF",
@@ -35,7 +36,8 @@
      "stance": "buy",
      "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "TZA",
@@ -63,7 +65,8 @@
      "stance": "neutral",
      "why": "TZA is a 3x inverse small-cap fund that is up 2.05% in a risk-off tape, and the price sits above VWAP and the 20-day EMA with MACD rising. The proposed entry and stop are tight (about 2.7 five-minute ATRs), but the targe"
     }
-   ]
+   ],
+   "exchange": "AMEX"
   },
   {
    "symbol": "CYPH",
@@ -81,7 +84,8 @@
      "stance": "neutral",
      "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 41 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "KODK",
@@ -99,7 +103,8 @@
      "stance": "neutral",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "EZPW",
@@ -117,7 +122,8 @@
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 76 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "FLO",
@@ -135,7 +141,8 @@
      "stance": "avoid",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "KBR",
@@ -153,7 +160,8 @@
      "stance": "neutral",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 83 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "AVEX",
@@ -171,7 +179,8 @@
      "stance": "neutral",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "VSNT",
@@ -189,7 +198,8 @@
      "stance": "neutral",
      "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "CGEM",
@@ -207,7 +217,8 @@
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 50 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "MP",
@@ -225,7 +236,8 @@
      "stance": "avoid",
      "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "DPC",
@@ -243,7 +255,8 @@
      "stance": "avoid",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 80 healthy"
     }
-   ]
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "METC",
@@ -261,7 +274,8 @@
      "stance": "avoid",
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "MLYS",
@@ -279,7 +293,8 @@
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "USAR",
@@ -297,7 +312,8 @@
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 52 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   }
  ]
 }

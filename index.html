@@ -321,9 +321,10 @@ function widget(id, name, cfg){
 /* The buy/sell rating can't use Cboe's (BATS) feed, so give it the stock's home exchange */
 const NYSE = new Set("A AA ABBV ABT ACN AFL AIG ALL AMT ANET APD APH AXP AZO BA BABA BAC BAX BBY BDX BK BLK BMY BRK.A BRK.B BSX BUD BX C CAT CB CCL CHWY CI CL CLF CMG CNC COF COP CRM CVNA CVS CVX D DAL DE DELL DG DHR DIS DOW DUK ECL EL EMR ENB EOG ET F FDX FCX GD GE GIS GM GME GS HAL HD HON HPQ HUM IBM ICE IP IT JNJ JPM K KKR KMI KO KR LLY LMT LOW LUV LVS LYV MA MCD MCK MCO MDT MET MMM MO MPC MRK MS MSCI NEE NEM NET NIO NKE NOC NOW NUE NVO NVS OKE ORCL OXY PANW PBR PFE PG PGR PINS PM PSX PLD PNC PSA RBLX RCL RTX SAP SCHW SHEL SHOP SLB SNAP SNOW SO SPG SPOT SQ XYZ SYK SYY T TGT TJX TM TMO TRV TSM TT TWLO U UBER UNH UNP UPS USB V VALE VLO VZ WFC WM WMT X XOM YUM ZTS SE SONY TOST CCJ OKLO SMR NU BE VST CEG ANF ACHR JOBY IONQ RDDT AI PATH GEV".split(" "));
 const ARCA = new Set("SPY DIA IWM GLD SLV USO UNG XLE XLF XLK XLV XLI XLY XLP XLU XLB XLRE XLC GDX GDXJ EEM EFA VTI VOO VEA VWO VNQ IVV IJH IJR ARKK ARKG KRE XBI XOP XME XRT SMH SOXL SOXS TQQQ SQQQ SPXL SPXS UVXY VXX EWJ EWZ EWW FXI KWEB MCHI INDA EIS HYG LQD TIP BND AGG IEMG SCHD JEPI DGRO RSP MDY TNA TZA LABU LABD NUGT DUST JNUG BITO GBTC UUP CPER URA LIT TAN ICLN JETS".split(" "));
+const HOME = {};  // ticker -> exchange, filled from the bots' ratings file
 function taSym(sym){
   const m = /^BATS:(.+)$/.exec(sym);
-  if (m) { const t = m[1]; return (NYSE.has(t) ? "NYSE:" : ARCA.has(t) ? "AMEX:" : "NASDAQ:") + t; }
+  if (m) { const t = m[1]; if (HOME[t]) return HOME[t] + ":" + t; return (NYSE.has(t) ? "NYSE:" : ARCA.has(t) ? "AMEX:" : "NASDAQ:") + t; }
   return {"FOREXCOM:SPXUSD":"AMEX:SPY","FOREXCOM:NSXUSD":"NASDAQ:QQQ","FOREXCOM:DJI":"AMEX:DIA","OANDA:SPX500USD":"AMEX:SPY"}[sym] || sym;
 }
 function chart(sym){
@@ -380,7 +381,8 @@ const FUT = [["OANDA:XAUUSD","Gold"],["OANDA:XAGUSD","Silver"],["TVC:USOIL","Cru
   ["OANDA:NATGASUSD","Natural gas"],["OANDA:XCUUSD","Copper"],["OANDA:XPTUSD","Platinum"],["OANDA:CORNUSD","Corn"],["OANDA:WHEATUSD","Wheat"],
   ["OANDA:SOYBNUSD","Soybeans"],["OANDA:SPX500USD","S&P 500 (trades nearly 24h)"],["FOREXCOM:NSXUSD","Nasdaq 100 (trades nearly 24h)"]];
 const BONDS = [["NASDAQ:SHY","US 1-3 yr Treasuries"],["NASDAQ:IEF","US 7-10 yr Treasuries"],["NASDAQ:TLT","US 20+ yr Treasuries"],
-  ["AMEX:TIP","Inflation-protected"],["AMEX:LQD","Corporate (investment grade)"],["AMEX:HYG","Corporate (high yield)"],["NASDAQ:BNDX","International bonds"]];
+  ["AMEX:TIP","Inflation-protected"],["AMEX:LQD","Corporate (investment grade)"],["AMEX:HYG","Corporate (high yield)"],["NASDAQ:BNDX","International bonds"],
+  ["NASDAQ:BND","Total US bond market"],["AMEX:AGG","US aggregate bonds"],["NASDAQ:EMB","Emerging-market bonds"],["NASDAQ:MBB","Mortgage-backed bonds"],["AMEX:MUB","Municipal bonds"],["AMEX:BIL","1-3 month T-bills"]];
 const quotes = (title, rows) => ({symbolsGroups: [{name: title, symbols: rows.map(([s, d]) => ({name: s, displayName: d}))}],
   showSymbolLogo: true, width: "100%", height: "100%"});
 const HUB = {
@@ -433,6 +435,7 @@ async function loadPicks(){
   try { const r = await fetch("ratings.json?t=" + Date.now(), {cache: "no-store"}); d = await r.json(); }
   catch (e) { document.getElementById("picksList").innerHTML = '<div class="empty">The team\'s ratings are not available right now.</div>'; return; }
   const P = d.picks || [];
+  P.forEach(p => { if (p.exchange) HOME[p.symbol] = p.exchange; });
   const when = d.updated ? new Date(d.updated).toLocaleString([], {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) : "";
   document.getElementById("picksSub").textContent = `Chart reads the price action, Sage judges the business, Claude weighs up the whole setup. ${P.length} tickers, last updated ${when}. Tap a card to chart it.`;
   document.getElementById("picksList").innerHTML = P.length ? P.map(p => {
