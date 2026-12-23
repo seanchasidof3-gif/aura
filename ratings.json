@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-23T21:26:10+00:00",
+ "updated": "2026-12-23T21:28:13+00:00",
  "picks": [
-  {
-   "symbol": "SGRY",
-   "rating": "Strong buy",
-   "score": 0.77,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 30/100 (Burry deep value 32, Buffett quality 25): + FCF yield 10%; - EV/EBITDA 13.0; + P/B 2.2; - 0% below 52-week high; - debt above cash; - ROE only 2%; - thin margin -3%; - high debt (D/E 1.0); + positive free c"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 68 healthy"
-    }
-   ]
-  },
   {
    "symbol": "XLV",
    "rating": "Strong buy",
@@ -42,30 +24,6 @@
     }
    ],
    "exchange": "AMEX"
-  },
-  {
-   "symbol": "CIBR",
-   "rating": "Strong buy",
-   "score": 0.74,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Cybersecurity fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 117.95 with volume, RSI 56"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "NAT",
@@ -100,7 +58,36 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 45 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "CIBR",
+   "rating": "Strong buy",
+   "score": 0.64,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Cybersecurity fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 117.95 with volume, RSI 56"
+    },
+    {
+     "bot": "Claude",
+     "stance": "neutral",
+     "why": "CIBR is in a daily uptrend, above its 50- and 200-day averages and VWAP, but the opening-range breakout above 117.95 has stalled. Price has been chopping between about 117.90 and 118.29 for the last hour, MACD histogram "
     }
    ],
    "exchange": "NASDAQ"
@@ -114,12 +101,12 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -279%; + P/B 0.3; + 71% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
+     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -279%; + P/B 0.3; + 72% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 68 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 63 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -313,25 +300,6 @@
    "exchange": "NYSE"
   },
   {
-   "symbol": "UUUU",
-   "rating": "Sell",
-   "score": -0.29,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 48/100 (Burry deep value 47, Buffett quality 50): - FCF yield -5%; + P/B 1.9; + 77% below 52-week high (unloved); + net cash; + 26% of shares sold short (crowded bet against it); - ROE only -14%; - thin margin -100"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 27 healthy"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
    "symbol": "USAR",
    "rating": "Sell",
    "score": -0.3,
@@ -345,7 +313,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 26 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 23 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -364,10 +332,29 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 21 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 20 healthy"
     }
    ],
    "exchange": "NYSE"
+  },
+  {
+   "symbol": "RETO",
+   "rating": "Sell",
+   "score": -0.38,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 32/100 (Burry deep value 40, Buffett quality 15): - FCF yield -2593%; + P/B 0.0; + 100% below 52-week high (unloved); - debt above cash; + 102% of shares sold short (crowded bet against it); - ROE only -44%; - thin"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 41 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "GAB",
