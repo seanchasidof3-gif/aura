@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:52:45+00:00",
+ "updated": "2026-12-23T11:54:47+00:00",
  "picks": [
   {
    "symbol": "GGB",
@@ -163,7 +163,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 42 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -263,7 +263,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 62 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 61 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -282,7 +282,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 56 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NYSE"
