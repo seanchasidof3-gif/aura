@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:15:56+00:00",
+ "updated": "2026-12-23T21:17:58+00:00",
  "picks": [
   {
    "symbol": "CYPH",
@@ -45,6 +45,30 @@
    "exchange": "AMEX"
   },
   {
+   "symbol": "CIBR",
+   "rating": "Strong buy",
+   "score": 0.74,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Cybersecurity fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 117.95 with volume, RSI 56"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "NAT",
    "rating": "Strong buy",
    "score": 0.67,
@@ -83,35 +107,6 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "CIBR",
-   "rating": "Strong buy",
-   "score": 0.63,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Cybersecurity fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 117.95 with volume, RSI 56"
-    },
-    {
-     "bot": "Claude",
-     "stance": "neutral",
-     "why": "CIBR is in a daily uptrend (20 EMA above 50 above 200) and trades above VWAP, with a volume surge on the latest 5-minute bar. The setup is only moderately attractive: the 2.5 reward-to-risk depends on a target of 118.76 "
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
    "symbol": "EWU",
    "rating": "Neutral",
    "score": 0.0,
@@ -136,30 +131,6 @@
    "exchange": "AMEX"
   },
   {
-   "symbol": "EWP",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Spain stocks fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 61 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 55.71 with volume, RSI 61"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
    "symbol": "VGK",
    "rating": "Neutral",
    "score": 0.0,
@@ -179,6 +150,30 @@
      "bot": "Rocket",
      "stance": "buy",
      "why": "opening-range breakout over 84.59 with volume, RSI 59"
+    }
+   ],
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "LIT",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Lithium and batteries fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 55.66 with volume, RSI 58"
     }
    ],
    "exchange": "AMEX"
@@ -215,7 +210,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ]
   },
@@ -313,7 +308,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 26 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 24 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -338,6 +333,24 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "ALM",
+   "rating": "Sell",
+   "score": -0.32,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 42/100 (Burry deep value 30, Buffett quality 70): - FCF yield -1%; - EV/EBITDA 90.7; - P/B 6.8; + 62% below 52-week high (unloved); + net cash; + ROE 34%; + profit margin >=10%; - high debt (D/E 1.4); - negative fr"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 32 healthy"
+    }
+   ]
+  },
+  {
    "symbol": "MP",
    "rating": "Sell",
    "score": -0.34,
@@ -351,7 +364,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 17 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 21 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -412,24 +425,6 @@
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "ALM",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 27 healthy"
-    }
-   ]
   },
   {
    "symbol": "METC",
