@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:05:31+00:00",
+ "updated": "2026-12-23T00:07:50+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -40,7 +40,7 @@
   {
    "symbol": "NAT",
    "rating": "Strong buy",
-   "score": 0.67,
+   "score": 0.6,
    "penny": false,
    "votes": [
     {
@@ -51,7 +51,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
     }
    ]
   },
@@ -285,7 +285,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 44 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
     }
    ]
   }
