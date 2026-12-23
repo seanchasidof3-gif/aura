@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:18:04+00:00",
+ "updated": "2026-12-23T14:20:07+00:00",
  "picks": [
   {
    "symbol": "ADT",
@@ -53,7 +53,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 49 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -148,7 +148,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 36 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -224,7 +224,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 51 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 47 healthy"
     }
    ],
    "exchange": "NASDAQ"
