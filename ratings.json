@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-23T16:01:21+00:00",
+ "updated": "2026-12-23T16:03:26+00:00",
  "picks": [
+  {
+   "symbol": "BMBL",
+   "rating": "Strong buy",
+   "score": 1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 58/100 (Burry deep value 60, Buffett quality 55): + FCF yield 18%; + EV/EBITDA 5.5; + P/B 1.4; - 0% below 52-week high; - debt above cash; - ROE only -76%; - thin margin -62%; + debt/equity < 1; + positive free cas"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
   {
    "symbol": "CYPH",
    "rating": "Strong buy",
@@ -39,35 +58,6 @@
    ]
   },
   {
-   "symbol": "TZA",
-   "rating": "Strong buy",
-   "score": 0.61,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Small caps 3x down fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 62"
-    },
-    {
-     "bot": "Claude",
-     "stance": "neutral",
-     "why": "TZA is a 3x inverse small-cap fund, so its gains come from small-cap weakness, which fits the risk-off tape, and the price is holding above VWAP and the 20-day EMA. However, the last several 5-minute bars have stalled be"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
    "symbol": "BIP",
    "rating": "Strong buy",
    "score": 0.6,
@@ -86,48 +76,30 @@
    ]
   },
   {
-   "symbol": "BCRX",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 64/100 (Burry deep value 70, Buffett quality 50): + FCF yield 17%; + EV/EBITDA 4.8; + 37% below 52-week high (unloved); - debt above cash; + 11% of shares sold short (crowded bet against it); ? ROE>=15% (no data); "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 44 healthy"
-    }
-   ]
-  },
-  {
    "symbol": "DPC",
    "rating": "Sell",
-   "score": -0.26,
+   "score": -0.24,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 30, Buffett quality 50): ? FCF yield (no data); - P/B 6.7; + 36% below 52-week high (unloved); + net cash; ? ROE>=15% (no data); - thin margin -17%; + debt/equity < 1; ? positive free cash "
+     "why": "value 36/100 (Burry deep value 30, Buffett quality 50): ? FCF yield (no data); - P/B 6.7; + 35% below 52-week high (unloved); + net cash; ? ROE>=15% (no data); - thin margin -17%; + debt/equity < 1; ? positive free cash "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 65"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 67"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "DPC is a cash-burning company with a -17% profit margin, an EV/EBITDA of -132 and no free-cash-flow data, so it fails the owner's Burry-style value screen even though the intraday setup is orderly. The stock sits well be"
+     "why": "DPC is in a short-term rebound above VWAP and its 20- and 50-day averages, but it is still below its 200-day average and the 50-day sits under the 200-day, so the longer trend is down. The fundamentals fail the owner's B"
     }
    ],
    "exchange": "NYSE"
@@ -243,20 +215,39 @@
    ]
   },
   {
-   "symbol": "PCG",
+   "symbol": "TRLV",
    "rating": "Sell",
-   "score": -0.53,
+   "score": -0.5,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 35/100 (Burry deep value 33, Buffett quality 40): - FCF yield -20%; + EV/EBITDA 9.3; + P/B 1.0; + 23% below 52-week high; - debt above cash; - ROE only 9%; + profit margin >=10%; - high debt (D/E 1.9); - negative f"
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 28 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "KODK",
+   "rating": "Sell",
+   "score": -0.5,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 36 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -329,12 +320,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 62 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
     }
    ]
   },
   {
-   "symbol": "ABX",
+   "symbol": "METC",
    "rating": "Strong sell",
    "score": -1.0,
    "penny": false,
@@ -347,9 +338,10 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 21 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "MLYS",
@@ -365,7 +357,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 51 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -389,7 +381,7 @@
    ]
   },
   {
-   "symbol": "LBRT",
+   "symbol": "PPTA",
    "rating": "Strong sell",
    "score": -1.0,
    "penny": false,
@@ -402,28 +394,9 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
     }
    ]
-  },
-  {
-   "symbol": "ASTS",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 28/100 (Burry deep value 32, Buffett quality 20): - FCF yield -16%; - P/B 5.0; + 78% below 52-week high (unloved); + debt above cash; + 25% of shares sold short (crowded bet against it); - ROE only -43%; - thin mar"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   }
  ]
 }
