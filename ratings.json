@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:20:01+00:00",
+ "updated": "2026-12-23T21:22:04+00:00",
  "picks": [
   {
    "symbol": "XLV",
@@ -66,7 +66,7 @@
   {
    "symbol": "CIBR",
    "rating": "Strong buy",
-   "score": 0.63,
+   "score": 0.62,
    "penny": false,
    "votes": [
     {
@@ -87,7 +87,7 @@
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "CIBR is above its 20, 50 and 200-day averages with price above VWAP, but it is in a risk-off market and the intraday breakout has stalled just above 118.22 after several failed pushes. The 0.52 target sits above the day "
+     "why": "CIBR is in a daily uptrend and trades above VWAP with a constructive opening-range breakout, but it is well extended above its 20-day EMA in a risk-off tape. The target of 118.74 sits above the day high of 118.49, so the"
     }
    ],
    "exchange": "NASDAQ"
@@ -106,7 +106,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 64 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 63 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -239,7 +239,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 53 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
     }
    ]
   },
@@ -319,7 +319,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 23 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 27 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -338,7 +338,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 19 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 23 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -357,7 +357,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 16 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 21 healthy"
     }
    ],
    "exchange": "NYSE"
