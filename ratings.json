@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:57:35+00:00",
+ "updated": "2026-12-23T13:59:38+00:00",
  "picks": [
   {
    "symbol": "ADT",
@@ -167,7 +167,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; - RSI 75 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; - RSI 79 healthy"
     }
    ],
    "exchange": "NYSE"
