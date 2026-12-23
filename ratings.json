@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:28:43+00:00",
+ "updated": "2026-12-23T20:30:45+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -29,12 +29,12 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 4.7M shares, holding above VWAP near the high"
+     "why": "up 6% on 5.0M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "why": "value 12/100 (Burry deep value 7, Buffett quality 25): - FCF yield -5%; + P/B 2.4; - 0% below 52-week high; - debt above cash; - ROE only -9%; - thin margin -3%; + debt/equity < 1; - negative free cash flow; - shrinking "
     },
     {
      "bot": "Chart",
@@ -129,39 +129,15 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -286%; + P/B 0.3; + 73% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
+     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): - FCF yield -279%; + P/B 0.3; + 72% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); + ROE 115%; + profit margin >=10%"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 65 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 67 healthy"
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "HYG",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "High-yield bonds fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 76.16 with volume, RSI 60"
-    }
-   ],
-   "exchange": "AMEX"
   },
   {
    "symbol": "HUBG",
@@ -172,12 +148,12 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 60/100 (Burry deep value 62, Buffett quality 55): + FCF yield 5%; + EV/EBITDA 5.1; + P/B 0.6; + 66% below 52-week high (unloved); - debt above cash; - ROE only 6%; - thin margin 3%; + debt/equity < 1; + positive fr"
+     "why": "value 60/100 (Burry deep value 62, Buffett quality 55): + FCF yield 5%; + EV/EBITDA 5.1; + P/B 0.7; + 66% below 52-week high (unloved); - debt above cash; - ROE only 6%; - thin margin 3%; + debt/equity < 1; + positive fr"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 78 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 77 healthy"
     }
    ]
   },
@@ -200,6 +176,25 @@
    ]
   },
   {
+   "symbol": "BIOA",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 60/100 (Burry deep value 75, Buffett quality 25): - FCF yield -29%; + EV/EBITDA 0.4; + P/B 0.7; + 81% below 52-week high (unloved); + net cash; + 11% of shares sold short (crowded bet against it); - ROE only -35%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 37 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "BHF",
    "rating": "Neutral",
    "score": 0.0,
@@ -218,44 +213,38 @@
    ]
   },
   {
-   "symbol": "EVGO",
+   "symbol": "ABX",
    "rating": "Neutral",
-   "score": -0.17,
-   "penny": true,
+   "score": -0.05,
+   "penny": false,
    "votes": [
     {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 16% on 4.4M shares, holding above VWAP near the high"
-    },
-    {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - P/B 29.1; + 56% below 52-week high (unloved); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive"
+     "stance": "buy",
+     "why": "value 54/100 (Burry deep value 50, Buffett quality 65): ? FCF yield (no data); + EV/EBITDA 8.2; + P/B 1.3; + 52% below 52-week high (unloved); - debt above cash; + 19% of shares sold short (crowded bet against it); - ROE"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 72 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 68 healthy"
     }
-   ],
-   "exchange": "NASDAQ"
+   ]
   },
   {
    "symbol": "DNN",
    "rating": "Neutral",
-   "score": -0.17,
+   "score": -0.16,
    "penny": true,
    "votes": [
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 3% on 24.5M shares, holding above VWAP near the high"
+     "why": "up 3% on 24.9M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 21/100 (Burry deep value 22, Buffett quality 20): - FCF yield -7%; - P/B 6.9; + 54% below 52-week high (unloved); + debt above cash; - ROE only -15%; - thin margin 0%; - high debt (D/E 1.6); - negative free cash fl"
+     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - P/B 6.9; + 54% below 52-week high (unloved); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive "
     },
     {
      "bot": "Chart",
@@ -264,6 +253,30 @@
     }
    ],
    "exchange": "AMEX"
+  },
+  {
+   "symbol": "EVGO",
+   "rating": "Neutral",
+   "score": -0.17,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 16% on 4.7M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 20/100 (Burry deep value 25, Buffett quality 10): - FCF yield -37%; - P/B 29.5; + 56% below 52-week high (unloved); - debt above cash; + 24% of shares sold short (crowded bet against it); - ROE only -44%; - thin ma"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "TRLV",
@@ -285,25 +298,6 @@
    "exchange": "NYSE"
   },
   {
-   "symbol": "RETO",
-   "rating": "Sell",
-   "score": -0.38,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 32/100 (Burry deep value 40, Buffett quality 15): - FCF yield -2299%; + P/B 0.0; + 100% below 52-week high (unloved); - debt above cash; + 102% of shares sold short (crowded bet against it); - ROE only -44%; - thin"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 29 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
    "symbol": "UUUU",
    "rating": "Sell",
    "score": -0.45,
@@ -317,7 +311,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 61 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -336,7 +330,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
     }
    ],
    "exchange": "NASDAQ"
