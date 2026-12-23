@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:25:58+00:00",
+ "updated": "2026-12-23T00:28:01+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -61,25 +61,7 @@
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "TZA is a 3x inverse small-cap fund, so this is judged only on the intraday setup: price is 51.81, just above VWAP 51.73 and the 20-day EMA, with 5-minute MACD rising and RSI near 51. However, the daily trend is mixed (50"
-    }
-   ]
-  },
-  {
-   "symbol": "NAT",
-   "rating": "Strong buy",
-   "score": 0.6,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
+     "why": "TZA is in a short-term uptrend, trading above its 20-day EMA, 50-day EMA and VWAP, with a rising 5-minute MACD and RSI near 51, and the 2.47 reward-to-risk is acceptable. However, the price is already up 2% on the day an"
     }
    ]
   },
@@ -97,7 +79,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 43 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 42 healthy"
     }
    ]
   },
@@ -176,13 +158,13 @@
   {
    "symbol": "AVEX",
    "rating": "Sell",
-   "score": -0.3,
+   "score": -0.25,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 26/100 (Burry deep value 15, Buffett quality 50): ? FCF yield (no data); - EV/EBITDA 20.1; - P/B 224.5; + 51% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin 2%; + debt/equity <"
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
@@ -296,6 +278,24 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "USAR",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 53 healthy"
     }
    ]
   }
