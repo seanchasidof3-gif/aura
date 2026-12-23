@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:26:39+00:00",
+ "updated": "2026-12-23T09:28:43+00:00",
  "picks": [
   {
    "symbol": "SPWH",
@@ -21,6 +21,30 @@
      "bot": "Chart",
      "stance": "buy",
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "NXDR",
+   "rating": "Strong buy",
+   "score": 0.82,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 6% on 2.3M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 30/100 (Burry deep value 22, Buffett quality 50): - FCF yield 3%; + P/B 2.7; - 0% below 52-week high; + net cash; - ROE only -4%; - thin margin -6%; + debt/equity < 1; + positive free cash flow; + growing revenue; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -64,25 +88,6 @@
      "bot": "Chart",
      "stance": "buy",
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 90 healthy"
-    }
-   ],
-   "exchange": "NYSE"
-  },
-  {
-   "symbol": "NAT",
-   "rating": "Strong buy",
-   "score": 0.6,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -207,20 +212,25 @@
    "exchange": "NYSE"
   },
   {
-   "symbol": "AVEX",
-   "rating": "Sell",
-   "score": -0.25,
-   "penny": false,
+   "symbol": "RLX",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": true,
    "votes": [
     {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 4% on 3.0M shares, holding above VWAP near the high"
+    },
+    {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "stance": "buy",
+     "why": "value 51/100 (Burry deep value 45, Buffett quality 65): - FCF yield -25%; + P/B 0.9; + 32% below 52-week high (unloved); + net cash; - ROE only 6%; + profit margin >=10%; + debt/equity < 1; - negative free cash flow; + g"
     },
     {
      "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 55 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -240,25 +250,6 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 69 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "VSNT",
-   "rating": "Sell",
-   "score": -0.5,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
     }
    ],
    "exchange": "NASDAQ"
