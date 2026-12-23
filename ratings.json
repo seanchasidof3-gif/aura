@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-23T21:38:27+00:00",
+ "updated": "2026-12-23T21:40:30+00:00",
  "picks": [
+  {
+   "symbol": "SGRY",
+   "rating": "Strong buy",
+   "score": 0.77,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 30/100 (Burry deep value 32, Buffett quality 25): + FCF yield 10%; - EV/EBITDA 13.0; + P/B 2.2; - 0% below 52-week high; - debt above cash; - ROE only 2%; - thin margin -3%; - high debt (D/E 1.0); + positive free c"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 68 healthy"
+    }
+   ]
+  },
   {
    "symbol": "XLV",
    "rating": "Strong buy",
@@ -26,6 +44,30 @@
    "exchange": "AMEX"
   },
   {
+   "symbol": "CIBR",
+   "rating": "Strong buy",
+   "score": 0.74,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Cybersecurity fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 117.95 with volume, RSI 56"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "CDNA",
    "rating": "Strong buy",
    "score": 0.7,
@@ -39,7 +81,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 59 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 56 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -62,35 +104,6 @@
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "CIBR",
-   "rating": "Strong buy",
-   "score": 0.63,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Cybersecurity fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 117.95 with volume, RSI 56"
-    },
-    {
-     "bot": "Claude",
-     "stance": "neutral",
-     "why": "CIBR sits above its VWAP and rising daily averages, and the last bar's volume spike supports the trend. However, the target at 118.74 sits above the day high of 118.49 and needs a breakout into a risk-off tape, while MAC"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "CYPH",
@@ -215,7 +228,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 56 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
     }
    ]
   },
@@ -351,7 +364,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 20 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 21 healthy"
     }
    ],
    "exchange": "NYSE"
