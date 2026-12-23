@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:07:50+00:00",
+ "updated": "2026-12-23T14:09:53+00:00",
  "picks": [
   {
    "symbol": "NAT",
@@ -162,12 +162,12 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 54/100 (Burry deep value 55, Buffett quality 50): - FCF yield -7%; + P/B 0.7; + 67% below 52-week high (unloved); + net cash; + 10% of shares sold short (crowded bet against it); - ROE only -13%; - thin margin 0%; "
+     "why": "value 54/100 (Burry deep value 55, Buffett quality 50): - FCF yield -7%; + P/B 0.7; + 66% below 52-week high (unloved); + net cash; + 10% of shares sold short (crowded bet against it); - ROE only -13%; - thin margin 0%; "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 38 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -205,7 +205,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 61 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -243,7 +243,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 66 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 65 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -262,7 +262,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 60 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 62 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -281,7 +281,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 58 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 55 healthy"
     }
    ],
    "exchange": "NASDAQ"
