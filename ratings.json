@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:23:52+00:00",
+ "updated": "2026-12-23T00:25:58+00:00",
  "picks": [
   {
    "symbol": "TREX",
@@ -40,7 +40,7 @@
   {
    "symbol": "TZA",
    "rating": "Strong buy",
-   "score": 0.62,
+   "score": 0.61,
    "penny": false,
    "votes": [
     {
@@ -61,7 +61,25 @@
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "TZA is in a daily uptrend (price above the 20-day and 50-day EMAs) and trades above VWAP, with the risk-off tape supporting this inverse small-cap fund. However, the target is about 7 five-minute ATRs away while the stop"
+     "why": "TZA is a 3x inverse small-cap fund, so this is judged only on the intraday setup: price is 51.81, just above VWAP 51.73 and the 20-day EMA, with 5-minute MACD rising and RSI near 51. However, the daily trend is mixed (50"
+    }
+   ]
+  },
+  {
+   "symbol": "NAT",
+   "rating": "Strong buy",
+   "score": 0.6,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
     }
    ]
   },
@@ -278,24 +296,6 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "USAR",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 54 healthy"
     }
    ]
   }
