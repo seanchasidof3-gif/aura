@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-23T01:22:28+00:00",
+ "updated": "2026-12-23T01:24:31+00:00",
  "picks": [
-  {
-   "symbol": "KODK",
-   "rating": "Strong buy",
-   "score": 1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 70/100 (Burry deep value 72, Buffett quality 65): + FCF yield 6%; + EV/EBITDA 5.2; + P/B 1.6; + 25% below 52-week high; + net cash; + 11% of shares sold short (crowded bet against it); - ROE only -11%; - thin margi"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
-    }
-   ],
-   "exchange": "NYSE"
-  },
   {
    "symbol": "NAT",
    "rating": "Strong buy",
@@ -97,6 +78,25 @@
      "bot": "Chart",
      "stance": "buy",
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 90 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "KODK",
+   "rating": "Buy",
+   "score": 0.54,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 70/100 (Burry deep value 72, Buffett quality 65): + FCF yield 6%; + EV/EBITDA 5.2; + P/B 1.6; + 26% below 52-week high; + net cash; + 11% of shares sold short (crowded bet against it); - ROE only -11%; - thin margi"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NYSE"
