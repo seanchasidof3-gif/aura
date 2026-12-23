@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:19:22+00:00",
+ "updated": "2026-12-23T12:21:25+00:00",
  "picks": [
   {
    "symbol": "VSNT",
@@ -53,7 +53,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 49 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 48 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -136,19 +136,19 @@
   },
   {
    "symbol": "KBR",
-   "rating": "Neutral",
-   "score": 0.0,
+   "rating": "Sell",
+   "score": -0.25,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 29, Buffett quality 60): + FCF yield 6%; + EV/EBITDA 10.2; + P/B 2.7; - 14% below 52-week high; - debt above cash; + ROE 27%; - thin margin 6%; - high debt (D/E 1.6); + positive free cash f"
+     "stance": "avoid",
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 83 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -167,10 +167,29 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 62 healthy"
     }
    ],
    "exchange": "AMEX"
+  },
+  {
+   "symbol": "METC",
+   "rating": "Sell",
+   "score": -0.37,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 34/100 (Burry deep value 40, Buffett quality 20): - FCF yield -25%; + P/B 1.2; + 76% below 52-week high (unloved); - debt above cash; + 79% of shares sold short (crowded bet against it); - ROE only -15%; - thin mar"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "AVEX",
@@ -205,7 +224,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 60 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 61 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -224,29 +243,10 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 57 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "METC",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "AMRZ",
