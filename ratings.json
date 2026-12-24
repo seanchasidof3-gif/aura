@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-24T19:32:59+00:00",
+ "updated": "2026-12-24T19:35:02+00:00",
  "picks": [
-  {
-   "symbol": "CMRC",
-   "rating": "Strong buy",
-   "score": 0.8,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 27% on 25.8M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 41/100 (Burry deep value 42, Buffett quality 40): + FCF yield 8%; + EV/EBITDA 11.1; - P/B 6.6; - 6% below 52-week high; + debt above cash; - ROE only -14%; - thin margin -2%; - high debt (D/E 3.1); + positive free "
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
   {
    "symbol": "XLV",
    "rating": "Strong buy",
@@ -82,12 +58,12 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 42, Buffett quality 30): + FCF yield 9%; - EV/EBITDA 21.8; - P/B 6.7; - 0% below 52-week high; + debt above cash; + 11% of shares sold short (crowded bet against it); - ROE only 8%; - thin "
+     "why": "value 38/100 (Burry deep value 42, Buffett quality 30): + FCF yield 9%; - EV/EBITDA 21.8; - P/B 6.7; - -1% below 52-week high; + debt above cash; + 11% of shares sold short (crowded bet against it); - ROE only 8%; - thin"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -112,6 +88,30 @@
      "bot": "Rocket",
      "stance": "buy",
      "why": "opening-range breakout over 40.54 with volume, RSI 57"
+    }
+   ],
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "XLU",
+   "rating": "Buy",
+   "score": 0.35,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Utilities fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 57"
     }
    ],
    "exchange": "AMEX"
@@ -149,7 +149,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 37 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 36 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -176,7 +176,7 @@
   {
    "symbol": "AGLT",
    "rating": "Sell",
-   "score": -0.33,
+   "score": -0.25,
    "penny": false,
    "votes": [
     {
@@ -187,7 +187,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 44 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
     }
    ]
   },
@@ -205,7 +205,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 56 healthy"
     }
    ],
    "exchange": "NYSE"
