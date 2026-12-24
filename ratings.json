@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:17:57+00:00",
+ "updated": "2026-12-24T20:20:00+00:00",
  "picks": [
   {
    "symbol": "XLV",
@@ -26,25 +26,25 @@
    "exchange": "AMEX"
   },
   {
-   "symbol": "SMPL",
+   "symbol": "CHDN",
    "rating": "Strong buy",
-   "score": 0.69,
+   "score": 0.76,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "buy",
-     "why": "value 76/100 (Burry deep value 85, Buffett quality 55): + FCF yield 11%; + EV/EBITDA 6.7; + P/B 0.8; + 39% below 52-week high (unloved); - debt above cash; + 15% of shares sold short (crowded bet against it); - ROE only "
+     "stance": "neutral",
+     "why": "value 44/100 (Burry deep value 30, Buffett quality 75): + FCF yield 5%; + EV/EBITDA 11.1; - P/B 4.8; + 17% below 52-week high; - debt above cash; + ROE 37%; + profit margin >=10%; - high debt (D/E 3.4); + positive free c"
     },
     {
      "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 68 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 56"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 68"
     }
    ],
    "exchange": "NASDAQ"
@@ -67,24 +67,6 @@
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "AGLT",
-   "rating": "Strong buy",
-   "score": 0.6,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - 10% below 52-week high; + net cash; ? ROE>=15% (no data); - thin margin 0%; ? debt/equity < 1 (no data); ? positive free cash flow (no data)"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 53 healthy"
-    }
-   ]
   },
   {
    "symbol": "XLU",
@@ -168,6 +150,25 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "BEP",
+   "rating": "Sell",
+   "score": -0.33,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 8/100 (Burry deep value 7, Buffett quality 10): - FCF yield -43%; - EV/EBITDA 31.9; + P/B 2.7; - 11% below 52-week high; - debt above cash; - ROE only -1%; - thin margin -4%; - high debt (D/E 1.1); - negative free "
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 33 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
    "symbol": "XIFR",
    "rating": "Sell",
    "score": -0.41,
@@ -185,6 +186,24 @@
     }
    ],
    "exchange": "NYSE"
+  },
+  {
+   "symbol": "AGLT",
+   "rating": "Sell",
+   "score": -0.5,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - 11% below 52-week high; + net cash; ? ROE>=15% (no data); - thin margin 0%; ? debt/equity < 1 (no data); ? positive free cash flow (no data)"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 43 healthy"
+    }
+   ]
   },
   {
    "symbol": "TPR",
@@ -219,29 +238,10 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "TRIN",
-   "rating": "Strong sell",
-   "score": -0.61,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 27, Buffett quality 65): + FCF yield 5%; + P/B 1.2; - 13% below 52-week high; - debt above cash; - ROE only 14%; + profit margin >=10%; - high debt (D/E 1.2); + positive free cash flow; + g"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
-    }
-   ],
-   "exchange": "NYSE"
   }
  ]
 }
