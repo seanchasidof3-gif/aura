@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:36:22+00:00",
+ "updated": "2026-12-24T17:38:26+00:00",
  "picks": [
   {
    "symbol": "RNW",
@@ -26,6 +26,35 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "CMRC",
+   "rating": "Strong buy",
+   "score": 0.68,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 27% on 24.3M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 41/100 (Burry deep value 42, Buffett quality 40): + FCF yield 8%; + EV/EBITDA 11.1; - P/B 6.6; - 6% below 52-week high; + debt above cash; - ROE only -14%; - thin margin -2%; - high debt (D/E 3.1); + positive free "
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+    },
+    {
+     "bot": "Claude",
+     "stance": "neutral",
+     "why": "CMRC has a heavy-volume pop of about 27% and is holding just above VWAP at 4.12, which fits the penny breakout idea. But the last dozen 5-minute bars are a tight 4.11 to 4.13 range with volume fading to about 10k, and th"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "RPD",
    "rating": "Strong buy",
    "score": 0.68,
@@ -39,36 +68,36 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 71 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 70 healthy"
     }
    ],
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "XLV",
+   "symbol": "XLU",
    "rating": "Strong buy",
-   "score": 0.62,
+   "score": 0.6,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "Healthcare fund: no company to judge"
+     "why": "Utilities fund: no company to judge"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 61 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 61"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 66"
     },
     {
      "bot": "Claude",
      "stance": "neutral",
-     "why": "XLV is in a healthy daily uptrend (price above the 20, 50 and 200-day EMAs) and trades above VWAP in a risk-on tape, so the trend backdrop supports the long. However, the proposed entry of 181.30 sits at the day high of "
+     "why": "XLU is in a risk-on uptrend and trades above VWAP with healthy RSI, but the proposed entry at 43.68 sits at the day high after a roughly 1.2% intraday run from 43.16, which makes it a chase. The 9-cent stop is about two "
     }
    ],
    "exchange": "AMEX"
@@ -87,7 +116,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -144,7 +173,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 74 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 72 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -163,29 +192,10 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 59 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "CXM",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 53/100 (Burry deep value 52, Buffett quality 55): + FCF yield 7%; - EV/EBITDA 16.7; + P/B 2.6; + 29% below 52-week high; + net cash; + 10% of shares sold short (crowded bet against it); - ROE only 5%; - thin margin"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 35 healthy"
-    }
-   ],
-   "exchange": "NYSE"
   },
   {
    "symbol": "AGLT",
@@ -219,7 +229,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 77 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 68 healthy"
     }
    ],
    "exchange": "NYSE"
