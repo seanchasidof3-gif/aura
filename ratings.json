@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:12:39+00:00",
+ "updated": "2026-12-24T09:14:42+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -117,7 +117,7 @@
    ]
   },
   {
-   "symbol": "TECK",
+   "symbol": "OXM",
    "rating": "Neutral",
    "score": 0.0,
    "penny": false,
@@ -125,15 +125,34 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 81/100 (Burry deep value 82, Buffett quality 80): + FCF yield 10%; + EV/EBITDA 3.7; + P/B 1.2; + 33% below 52-week high (unloved); + debt above cash; - ROE only 14%; + profit margin >=10%; + debt/equity < 1; + posi"
+     "why": "value 64/100 (Burry deep value 75, Buffett quality 40): + FCF yield 17%; + EV/EBITDA 11.4; + P/B 0.6; + 51% below 52-week high (unloved); - debt above cash; + 53% of shares sold short (crowded bet against it); - ROE only"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 77 healthy"
     }
    ],
    "exchange": "NYSE"
+  },
+  {
+   "symbol": "UUUU",
+   "rating": "Sell",
+   "score": -0.29,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 48/100 (Burry deep value 47, Buffett quality 50): - FCF yield -5%; + P/B 1.8; + 77% below 52-week high (unloved); + net cash; + 26% of shares sold short (crowded bet against it); - ROE only -14%; - thin margin -100"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
+    }
+   ],
+   "exchange": "AMEX"
   },
   {
    "symbol": "USAR",
@@ -208,25 +227,6 @@
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "ABVX",
-   "rating": "Sell",
-   "score": -0.56,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 32/100 (Burry deep value 30, Buffett quality 35): - FCF yield -1%; - P/B 5.9; + 45% below 52-week high (unloved); + net cash; - ROE only -40%; - thin margin 0%; + debt/equity < 1; - negative free cash flow; + growi"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   }
  ]
 }
