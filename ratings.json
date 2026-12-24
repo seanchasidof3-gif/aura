@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:25:40+00:00",
+ "updated": "2026-12-24T07:27:43+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -37,25 +37,6 @@
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
     }
    ]
-  },
-  {
-   "symbol": "FTAI",
-   "rating": "Strong buy",
-   "score": 0.6,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "IMVT",
@@ -246,24 +227,6 @@
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "PLAY",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
-    }
-   ]
   }
  ]
 }
