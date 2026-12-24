@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:28:30+00:00",
+ "updated": "2026-12-24T03:30:32+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -41,13 +41,13 @@
   {
    "symbol": "FTAI",
    "rating": "Strong buy",
-   "score": 0.6,
+   "score": 0.68,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 25, Buffett quality 70): - FCF yield -3%; - EV/EBITDA 23.5; - P/B 47.2; + 38% below 52-week high (unloved); - debt above cash; + 10% of shares sold short (crowded bet against it); + ROE 154"
     },
     {
      "bot": "Chart",
@@ -74,30 +74,6 @@
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 75 healthy"
     }
    ]
-  },
-  {
-   "symbol": "PACB",
-   "rating": "Buy",
-   "score": 0.36,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 4% on 8.7M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 46/100 (Burry deep value 50, Buffett quality 35): + FCF yield 8%; + 51% below 52-week high (unloved); - debt above cash; + 20% of shares sold short (crowded bet against it); ? ROE>=15% (no data); - thin margin -81%"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "ABX",
