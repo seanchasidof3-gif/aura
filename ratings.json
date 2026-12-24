@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:26:09+00:00",
+ "updated": "2026-12-24T17:28:11+00:00",
  "picks": [
   {
    "symbol": "RNW",
@@ -26,54 +26,6 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "RPD",
-   "rating": "Strong buy",
-   "score": 0.68,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 42, Buffett quality 30): + FCF yield 9%; - EV/EBITDA 21.8; - P/B 6.7; - 0% below 52-week high; + debt above cash; + 11% of shares sold short (crowded bet against it); - ROE only 8%; - thin "
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 70 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "XLU",
-   "rating": "Strong buy",
-   "score": 0.61,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Utilities fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 65"
-    },
-    {
-     "bot": "Claude",
-     "stance": "neutral",
-     "why": "XLU is in a risk-on uptrend and trades above VWAP and its 20, 50 and 200-day EMAs, so the setup is constructive. However, the entry at 43.66 sits at the day high after a rally from 43.53, so it is more of a chase than a "
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
    "symbol": "SPWR",
    "rating": "Strong buy",
    "score": 0.6,
@@ -87,7 +39,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -125,7 +77,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -144,7 +96,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 70 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 72 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -169,6 +121,25 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "RPD",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 42, Buffett quality 30): + FCF yield 9%; - EV/EBITDA 21.8; - P/B 6.7; - -0% below 52-week high; + debt above cash; + 11% of shares sold short (crowded bet against it); - ROE only 8%; - thin"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 73 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "CXM",
    "rating": "Neutral",
    "score": 0.0,
@@ -177,15 +148,34 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 53/100 (Burry deep value 52, Buffett quality 55): + FCF yield 7%; - EV/EBITDA 16.7; + P/B 2.6; + 28% below 52-week high; + net cash; + 10% of shares sold short (crowded bet against it); - ROE only 5%; - thin margin"
+     "why": "value 53/100 (Burry deep value 52, Buffett quality 55): + FCF yield 7%; - EV/EBITDA 16.7; + P/B 2.6; + 29% below 52-week high; + net cash; + 10% of shares sold short (crowded bet against it); - ROE only 5%; - thin margin"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 51 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 45 healthy"
     }
    ],
    "exchange": "NYSE"
+  },
+  {
+   "symbol": "BIOA",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 60/100 (Burry deep value 75, Buffett quality 25): - FCF yield -28%; + EV/EBITDA 0.5; + P/B 0.7; + 80% below 52-week high (unloved); + net cash; + 11% of shares sold short (crowded bet against it); - ROE only -35%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 49 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "AGLT",
@@ -238,7 +228,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NASDAQ"
