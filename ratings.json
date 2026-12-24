@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:34:01+00:00",
+ "updated": "2026-12-24T01:36:04+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -168,6 +168,24 @@
    ]
   },
   {
+   "symbol": "AGLT",
+   "rating": "Sell",
+   "score": -0.5,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 16/100 (Burry deep value 23, Buffett quality 0): ? FCF yield (no data); + 25% below 52-week high; + net cash; ? ROE>=15% (no data); - thin margin 0%; ? debt/equity < 1 (no data); ? positive free cash flow (no data)"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 45 healthy"
+    }
+   ]
+  },
+  {
    "symbol": "MP",
    "rating": "Sell",
    "score": -0.51,
@@ -222,25 +240,6 @@
      "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
     }
    ]
-  },
-  {
-   "symbol": "MRP",
-   "rating": "Strong sell",
-   "score": -1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
-    }
-   ],
-   "exchange": "NYSE"
   }
  ]
 }
