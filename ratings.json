@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:16:57+00:00",
+ "updated": "2026-12-24T02:18:59+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -74,6 +74,30 @@
      "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 75 healthy"
     }
    ]
+  },
+  {
+   "symbol": "PACB",
+   "rating": "Buy",
+   "score": 0.36,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 4% on 9.1M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 46/100 (Burry deep value 50, Buffett quality 35): + FCF yield 8%; + 51% below 52-week high (unloved); - debt above cash; + 20% of shares sold short (crowded bet against it); ? ROE>=15% (no data); - thin margin -81%"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "ABX",
@@ -168,20 +192,20 @@
    ]
   },
   {
-   "symbol": "AGLT",
+   "symbol": "BIP",
    "rating": "Sell",
-   "score": -0.5,
+   "score": -0.33,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 16/100 (Burry deep value 23, Buffett quality 0): ? FCF yield (no data); + 25% below 52-week high; + net cash; ? ROE>=15% (no data); - thin margin 0%; ? debt/equity < 1 (no data); ? positive free cash flow (no data)"
+     "why": "value 14/100 (Burry deep value 10, Buffett quality 25): - FCF yield 0%; + EV/EBITDA 10.7; - P/B 5.2; - 2% below 52-week high; - debt above cash; - ROE only 6%; - thin margin 0%; - high debt (D/E 2.0); + positive free cas"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 45 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 28 healthy"
     }
    ]
   },
@@ -232,7 +256,7 @@
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - P/B 14.9; + 60% below 52-week high (unloved); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive"
+     "why": "value 0/100 (Burry deep value 0, Buffett quality 0): ? FCF yield (no data); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive free cash flow (no data); ? growing revenue (no d"
     },
     {
      "bot": "Chart",
