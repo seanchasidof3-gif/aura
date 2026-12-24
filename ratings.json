@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:29:17+00:00",
+ "updated": "2026-12-24T13:31:20+00:00",
  "picks": [
   {
    "symbol": "BMBL",
@@ -112,6 +112,24 @@
    "exchange": "NYSE"
   },
   {
+   "symbol": "NUAI",
+   "rating": "Sell",
+   "score": -0.25,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - P/B 3.5; + 41% below 52-week high (unloved); ? ROE>=15% (no data); ? profit margin >=10% (no data); ? debt/equity < 1 (no data); ? positive "
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
+    }
+   ]
+  },
+  {
    "symbol": "UUUU",
    "rating": "Sell",
    "score": -0.29,
@@ -203,25 +221,6 @@
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "ABVX",
-   "rating": "Sell",
-   "score": -0.56,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 32/100 (Burry deep value 30, Buffett quality 35): - FCF yield -1%; - P/B 5.9; + 45% below 52-week high (unloved); + net cash; - ROE only -40%; - thin margin 0%; + debt/equity < 1; - negative free cash flow; + growi"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   }
  ]
 }
