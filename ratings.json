@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:46:04+00:00",
+ "updated": "2026-12-26T20:54:04+00:00",
  "picks": [
   {
    "symbol": "XLV",
@@ -73,27 +73,23 @@
    ]
   },
   {
-   "symbol": "PLAY",
+   "symbol": "BIOA",
    "rating": "Neutral",
    "score": 0.0,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 40/100 (Burry deep value 47, Buffett quality 25): + FCF yield 7%; + EV/EBITDA 11.2; - P/B 16.1; + 57% below 52-week high (unloved); - debt above cash; + 38% of shares sold short (crowded bet against it); - ROE only"
+     "stance": "buy",
+     "why": "value 60/100 (Burry deep value 75, Buffett quality 25): - FCF yield -28%; + EV/EBITDA 0.3; + P/B 0.7; + 80% below 52-week high (unloved); + net cash; + 13% of shares sold short (crowded bet against it); - ROE only -35%; "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 9.37 with volume, RSI 56"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
     }
-   ]
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "ONDS",
