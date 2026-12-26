@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:04:32+00:00",
+ "updated": "2026-12-26T21:17:23+00:00",
  "picks": [
   {
    "symbol": "XLV",
@@ -24,30 +24,6 @@
     }
    ],
    "exchange": "AMEX"
-  },
-  {
-   "symbol": "MWYN",
-   "rating": "Buy",
-   "score": 0.46,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 37% on 3.0M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 21/100 (Burry deep value 15, Buffett quality 35): - FCF yield -24%; - P/B 8.2; + 64% below 52-week high (unloved); - debt above cash; - ROE only -13%; - thin margin -10%; + debt/equity < 1; - negative free cash flo"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; - RSI 73 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "AGLT",
@@ -151,6 +127,24 @@
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "BMNR",
+   "rating": "Sell",
+   "score": -0.29,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "BitMine (holds ether) fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 60 healthy"
+    }
+   ]
   },
   {
    "symbol": "XE",
