@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:49:04+00:00",
+ "updated": "2026-12-27T01:02:04+00:00",
  "picks": [
   {
    "symbol": "XLV",
@@ -47,6 +47,25 @@
      "why": "opening-range breakout over 17.70 with volume, RSI 57"
     }
    ]
+  },
+  {
+   "symbol": "BIOA",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 60/100 (Burry deep value 75, Buffett quality 25): - FCF yield -28%; + EV/EBITDA 0.3; + P/B 0.7; + 80% below 52-week high (unloved); + net cash; + 13% of shares sold short (crowded bet against it); - ROE only -35%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "PLAY",
@@ -127,24 +146,6 @@
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "BMNR",
-   "rating": "Sell",
-   "score": -0.29,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "BitMine (holds ether) fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 60 healthy"
-    }
-   ]
   },
   {
    "symbol": "XE",
