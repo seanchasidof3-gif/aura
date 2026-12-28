@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:15:43+00:00",
+ "updated": "2026-12-28T14:22:21+00:00",
  "picks": [
   {
    "symbol": "CCL",
@@ -15,7 +15,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 50 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 49 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -53,7 +53,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
     }
    ]
   },
@@ -71,25 +71,7 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 71 healthy"
-    }
-   ]
-  },
-  {
-   "symbol": "BFLY",
-   "rating": "Strong buy",
-   "score": 0.68,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -0%; - P/B 8.2; + 45% below 52-week high (unloved); + net cash; + 17% of shares sold short (crowded bet against it); - ROE only -28%; - thin margin -44%"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 49 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 69 healthy"
     }
    ]
   },
@@ -107,10 +89,28 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "SLS",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield -1%; - P/B 15.9; + 61% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -40%; - thin margin 0%;"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 28 healthy"
+    }
+   ]
   },
   {
    "symbol": "LRCX",
@@ -126,7 +126,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -145,7 +145,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 47 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -164,7 +164,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 43 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 45 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -183,7 +183,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
     }
    ]
   },
@@ -201,7 +201,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 59 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -220,7 +220,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NYSE"
