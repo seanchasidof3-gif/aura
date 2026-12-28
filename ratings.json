@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:31:28+00:00",
+ "updated": "2026-12-28T20:37:41+00:00",
  "picks": [
   {
    "symbol": "ALOY",
@@ -20,34 +20,10 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "UAMY",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 15% on 13.5M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 43/100 (Burry deep value 47, Buffett quality 35): - FCF yield -13%; + P/B 2.4; + 75% below 52-week high (unloved); + net cash; + 27% of shares sold short (crowded bet against it); - ROE only -17%; - thin margin -55"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
-    }
-   ],
-   "exchange": "NYSE"
   },
   {
    "symbol": "VELO",
@@ -68,10 +44,34 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 72 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "UAMY",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 13% on 13.7M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 43/100 (Burry deep value 47, Buffett quality 35): - FCF yield -13%; + P/B 2.4; + 76% below 52-week high (unloved); + net cash; + 27% of shares sold short (crowded bet against it); - ROE only -17%; - thin margin -55"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 51 healthy"
+    }
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "TMC",
@@ -82,12 +82,12 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 19% on 13.3M shares, holding above VWAP near the high"
+     "why": "up 17% on 13.7M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield 0%; + 74% below 52-week high (unloved); + net cash; + 15% of shares sold short (crowded bet against it); ? ROE>=15% (no data); - thin margin 0%; ? debt/"
+     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield 0%; + 75% below 52-week high (unloved); + net cash; + 15% of shares sold short (crowded bet against it); ? ROE>=15% (no data); - thin margin 0%; ? debt/"
     },
     {
      "bot": "Chart",
@@ -106,7 +106,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 2.9M shares, holding above VWAP near the high"
+     "why": "up 6% on 3.0M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -130,105 +130,57 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 17% on 4.6M shares, holding above VWAP near the high"
+     "why": "up 16% on 4.7M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 42/100 (Burry deep value 32, Buffett quality 65): - FCF yield -38%; - P/B 3.1; + 56% below 52-week high (unloved); + debt above cash; + 14% of shares sold short (crowded bet against it); ? ROE>=15% (no data); + pro"
+     "why": "value 42/100 (Burry deep value 32, Buffett quality 65): - FCF yield -38%; - P/B 3.1; + 57% below 52-week high (unloved); + debt above cash; + 14% of shares sold short (crowded bet against it); ? ROE>=15% (no data); + pro"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 61 healthy"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 42 sh make $2.94 at the target, but buying and selling costs $5.00"
+     "why": "Not reviewed, it can't be bought: too small after fees: 43 sh make $4.30 at the target, but buying and selling costs $5.00"
     }
    ],
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "TGB",
+   "symbol": "PACB",
    "rating": "Neutral",
    "score": 0.0,
-   "penny": false,
+   "penny": true,
    "votes": [
     {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 40/100 (Burry deep value 35, Buffett quality 50): - FCF yield -2%; + EV/EBITDA 7.5; - P/B 3.5; + 39% below 52-week high (unloved); - debt above cash; - ROE only 11%; - thin margin 7%; + debt/equity < 1; - negative "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 69 healthy"
-    },
-    {
-     "bot": "Rocket",
+     "bot": "Gem",
      "stance": "buy",
-     "why": "opening-range breakout over 5.99 with volume, RSI 69"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
-   "symbol": "EWQ",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
+     "why": "up 4% on 7.2M shares, holding above VWAP near the high"
+    },
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "France stocks fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 42.37 with volume, RSI 60"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
-   "symbol": "EWL",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Switzerland stocks fund: no company to judge"
+     "why": "value 46/100 (Burry deep value 50, Buffett quality 35): + FCF yield 8%; + 49% below 52-week high (unloved); - debt above cash; + 20% of shares sold short (crowded bet against it); ? ROE>=15% (no data); - thin margin -81%"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 62.91 with volume, RSI 65"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 63 healthy"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 1 sh make $0.10 at the target, but buying and selling costs $5.00"
+     "why": "Not reviewed, it can't be bought: too small after fees: 51 sh make $3.57 at the target, but buying and selling costs $5.00"
     }
    ],
-   "exchange": "AMEX"
+   "exchange": "NASDAQ"
   },
   {
-   "symbol": "EPOL",
+   "symbol": "SLS",
    "rating": "Neutral",
    "score": 0.0,
    "penny": false,
@@ -236,25 +188,15 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "Poland stocks fund: no company to judge"
+     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield -1%; - P/B 15.9; + 61% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -40%; - thin margin 0%;"
     },
     {
      "bot": "Chart",
-     "stance": "buy",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 59 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 40.44 with volume, RSI 59"
-    },
-    {
-     "bot": "Claude",
-     "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 2 sh make $0.16 at the target, but buying and selling costs $5.00"
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; + RSI 49 healthy"
     }
    ],
-   "exchange": "AMEX"
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "SNAP",
@@ -265,17 +207,17 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 48/100 (Burry deep value 47, Buffett quality 50): + FCF yield 9%; - EV/EBITDA 60.5; - P/B 4.5; + 38% below 52-week high (unloved); + debt above cash; - ROE only -7%; - thin margin -2%; - high debt (D/E 1.9); + posi"
+     "why": "value 48/100 (Burry deep value 47, Buffett quality 50): + FCF yield 9%; - EV/EBITDA 60.5; - P/B 4.5; + 39% below 52-week high (unloved); + debt above cash; - ROE only -7%; - thin margin -2%; - high debt (D/E 1.9); + posi"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 63"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 60"
     }
    ],
    "exchange": "NYSE"
@@ -289,7 +231,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 26.4M shares, holding above VWAP near the high"
+     "why": "up 6% on 26.9M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -299,7 +241,45 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 51 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "USAR",
+   "rating": "Sell",
+   "score": -0.47,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 46/100 (Burry deep value 55, Buffett quality 25): - FCF yield -11%; + P/B 0.5; + 79% below 52-week high (unloved); + net cash; + 27% of shares sold short (crowded bet against it); - ROE only -5%; - thin margin 0%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GRRR",
+   "rating": "Strong sell",
+   "score": -0.61,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -92%; + P/B 1.0; + 75% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE only -37%; - thin mar"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
     }
    ],
    "exchange": "NASDAQ"
