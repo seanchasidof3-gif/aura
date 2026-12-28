@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:55:02+00:00",
+ "updated": "2026-12-28T17:01:11+00:00",
  "picks": [
   {
    "symbol": "NLST",
@@ -10,22 +10,22 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 49/100 (Burry deep value 27, Buffett quality 100): + FCF yield 7%; - EV/EBITDA 18.5; - P/B 13.7; - 13% below 52-week high; + net cash; + ROE 129%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow"
+     "why": "value 49/100 (Burry deep value 27, Buffett quality 100): + FCF yield 7%; - EV/EBITDA 18.5; - P/B 13.7; - 12% below 52-week high; + net cash; + ROE 129%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 77 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; - RSI 83 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: a real mover, +16.1% today on 3.0x the usual volume, 81% of the last hour was buying"
+     "why": "riding with the trend: whales buying, +17.0% today on 3.2x the usual volume, 83% of the last hour was buying"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Netlist shows strong reported fundamentals, with net cash, about a 7% free cash flow yield and rapid growth, but it scores only 27 on deep value and trades at 13.7x book after a huge run from its 52-week low. The entry c"
+     "why": "Netlist's reported quality is strong (net cash, about 7% free cash flow yield, high margins), but this entry chases a stock already up 17%, sitting at its day high, about 7.5% above VWAP with 5-minute RSI at 83. The 7.20"
     }
    ]
   },
@@ -43,12 +43,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 62 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 58"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 62"
     }
    ],
    "exchange": "AMEX"
@@ -72,12 +72,12 @@
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: a real mover, +14.4% today on 1.7x the usual volume, 70% of the last hour was buying"
+     "why": "riding with the trend: a real mover, +14.2% today on 1.6x the usual volume, 66% of the last hour was buying"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 2 sh make $2.24 at the target, but buying and selling costs $5.00"
+     "why": "Not reviewed, it can't be bought: too small after fees: 2 sh make $2.10 at the target, but buying and selling costs $5.00"
     }
    ]
   },
@@ -95,12 +95,12 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 54"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 55"
     },
     {
      "bot": "Claude",
@@ -124,17 +124,17 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 55"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 56"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 2 sh make $0.24 at the target, but buying and selling costs $5.00"
+     "why": "Not reviewed, it can't be bought: too small after fees: 2 sh make $0.30 at the target, but buying and selling costs $5.00"
     }
    ],
    "exchange": "AMEX"
@@ -148,7 +148,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 11% on 2.9M shares, holding above VWAP near the high"
+     "why": "up 11% on 3.0M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -163,7 +163,7 @@
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 44 sh make $5.28 at the target, but buying and selling costs $5.00"
+     "why": "Not reviewed, it can't be bought: too small after fees: 45 sh make $4.50 at the target, but buying and selling costs $5.00"
     }
    ]
   },
@@ -176,7 +176,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 5.4M shares, holding above VWAP near the high"
+     "why": "up 6% on 5.5M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -186,7 +186,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 61 healthy"
     }
    ]
   },
@@ -199,7 +199,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 13.1M shares, holding above VWAP near the high"
+     "why": "up 5% on 13.5M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -209,12 +209,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 61 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: a real mover, +5.5% today on 1.7x the usual volume, 64% of the last hour was buying"
+     "why": "riding with the trend: a real mover, +5.2% today on 1.7x the usual volume, 56% of the last hour was buying"
     }
    ]
   },
@@ -227,12 +227,12 @@
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 62/100 (Burry deep value 60, Buffett quality 65): ? FCF yield (no data); + EV/EBITDA 7.8; + P/B 1.2; + 54% below 52-week high (unloved); - debt above cash; + 25% of shares sold short (crowded bet against it); - ROE"
+     "why": "value 62/100 (Burry deep value 60, Buffett quality 65): ? FCF yield (no data); + EV/EBITDA 7.8; + P/B 1.2; + 53% below 52-week high (unloved); - debt above cash; + 25% of shares sold short (crowded bet against it); - ROE"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 61 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 59 healthy"
     }
    ]
   },
@@ -250,7 +250,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 47 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -288,7 +288,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
     }
    ],
    "exchange": "NYSE"
