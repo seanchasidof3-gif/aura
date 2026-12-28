@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:20:51+00:00",
+ "updated": "2026-12-28T18:25:53+00:00",
  "picks": [
   {
    "symbol": "RNW",
@@ -15,46 +15,17 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: whales buying, +0.2% today on 6.7x the usual volume, 66% of the last hour was buying"
+     "why": "riding with the trend: whales buying, +0.2% today on 6.6x the usual volume, 65% of the last hour was buying"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 67"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "BMBL",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 58/100 (Burry deep value 60, Buffett quality 55): + FCF yield 18%; + EV/EBITDA 5.5; + P/B 1.4; - 0% below 52-week high; - debt above cash; - ROE only -76%; - thin margin -62%; + debt/equity < 1; + positive free cas"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 46"
-    },
-    {
-     "bot": "Claude",
-     "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 14 sh make $0.28 at the target, but buying and selling costs $5.00"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 58"
     }
    ],
    "exchange": "NASDAQ"
@@ -73,12 +44,12 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 54"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 57"
     },
     {
      "bot": "Claude",
@@ -89,6 +60,30 @@
    "exchange": "AMEX"
   },
   {
+   "symbol": "CRML",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 27% on 82.2M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 68/100 (Burry deep value 80, Buffett quality 40): + FCF yield 9%; + P/B 1.4; + 83% below 52-week high (unloved); + net cash; + 23% of shares sold short (crowded bet against it); - ROE only -99%; - thin margin 0%; +"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "CSAI",
    "rating": "Neutral",
    "score": 0.0,
@@ -97,7 +92,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 27% on 2.5M shares, holding above VWAP near the high"
+     "why": "up 26% on 2.5M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -107,7 +102,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 74 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 76 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -155,7 +150,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
     },
     {
      "bot": "Claude",
@@ -174,7 +169,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 7% on 7.2M shares, holding above VWAP near the high"
+     "why": "up 8% on 7.2M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -184,12 +179,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: a real mover, +7.1% today on 1.7x the usual volume, 60% of the last hour was buying"
+     "why": "riding with the trend: a real mover, +8.3% today on 1.6x the usual volume, 52% of the last hour was buying"
     }
    ],
    "exchange": "NASDAQ"
@@ -203,7 +198,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 18.1M shares, holding above VWAP near the high"
+     "why": "up 6% on 18.4M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -213,12 +208,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: a real mover, +6.0% today on 1.7x the usual volume, 68% of the last hour was buying"
+     "why": "riding with the trend: a real mover, +6.1% today on 1.6x the usual volume, 62% of the last hour was buying"
     }
    ],
    "exchange": "NASDAQ"
@@ -237,12 +232,12 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: whales buying, +0.0% today on 4.6x the usual volume, 87% of the last hour was buying"
+     "why": "riding with the trend: whales buying, +0.0% today on 4.4x the usual volume, 94% of the last hour was buying"
     },
     {
      "bot": "Claude",
@@ -261,7 +256,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 11% on 9.9M shares, holding above VWAP near the high"
+     "why": "up 12% on 10.0M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -271,10 +266,29 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
     }
    ],
    "exchange": "NYSE"
+  },
+  {
+   "symbol": "WYFI",
+   "rating": "Sell",
+   "score": -0.37,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 34/100 (Burry deep value 40, Buffett quality 20): - FCF yield -167%; + P/B 0.9; + 84% below 52-week high (unloved); - debt above cash; + 34% of shares sold short (crowded bet against it); - ROE only -30%; - thin ma"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 43 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "USAR",
@@ -290,26 +304,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "WYFI",
-   "rating": "Sell",
-   "score": -0.54,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 34/100 (Burry deep value 40, Buffett quality 20): - FCF yield -167%; + P/B 0.9; + 84% below 52-week high (unloved); - debt above cash; + 34% of shares sold short (crowded bet against it); - ROE only -30%; - thin ma"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 46 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
     }
    ],
    "exchange": "NASDAQ"
