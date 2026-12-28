@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T13:39:56+00:00",
+ "updated": "2026-12-28T13:44:33+00:00",
  "picks": [
   {
    "symbol": "TSLA",
-   "rating": "Buy",
-   "score": 0.48,
+   "rating": "Strong buy",
+   "score": 0.67,
    "penny": false,
    "votes": [
     {
@@ -15,10 +15,33 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 71 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 65"
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "AGLT",
+   "rating": "Strong buy",
+   "score": 0.6,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 10/100 (Burry deep value 15, Buffett quality 0): ? FCF yield (no data); - 13% below 52-week high; + net cash; ? ROE>=15% (no data); - thin margin 0%; ? debt/equity < 1 (no data); ? positive free cash flow (no data)"
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 53 healthy"
+    }
+   ]
   },
   {
    "symbol": "CCL",
@@ -34,7 +57,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 33 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 38 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -53,26 +76,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "SNDK",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 82/100 (Burry deep value 75, Buffett quality 100): + FCF yield 11%; + EV/EBITDA 4.5; - P/B 5.6; + 71% below 52-week high (unloved); + net cash; + ROE 141%; + profit margin >=10%; + debt/equity < 1; + positive free "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 56 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -91,7 +95,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 53 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -110,7 +114,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 34 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; - RSI 33 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -129,7 +133,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 70 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -148,7 +152,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 61 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -167,7 +171,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 56 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 52 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -186,29 +190,29 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
     }
    ],
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "RGTI",
+   "symbol": "NU",
    "rating": "Strong sell",
-   "score": -0.62,
+   "score": -0.67,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield -1%; - P/B 6.8; + 63% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -9%; - thin margin 0%; +"
+     "why": "value 39/100 (Burry deep value 30, Buffett quality 60): ? FCF yield (no data); - P/B 4.5; + 30% below 52-week high (unloved); + net cash; + ROE 31%; + profit margin >=10%; ? debt/equity < 1 (no data); ? positive free cas"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 45 healthy"
     }
    ],
-   "exchange": "NASDAQ"
+   "exchange": "NYSE"
   },
   {
    "symbol": "NBIS",
@@ -219,7 +223,7 @@
     {
      "bot": "Sage",
      "stance": "avoid",
-     "why": "value 28/100 (Burry deep value 32, Buffett quality 20): - FCF yield -73%; - EV/EBITDA 59.7; + P/B 2.3; + 70% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE onl"
+     "why": "value 28/100 (Burry deep value 32, Buffett quality 20): - FCF yield -73%; - EV/EBITDA 59.7; + P/B 2.3; + 69% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE onl"
     },
     {
      "bot": "Chart",
