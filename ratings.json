@@ -1,24 +1,58 @@
 {
- "updated": "2026-12-28T21:41:31+00:00",
+ "updated": "2026-12-28T21:46:41+00:00",
  "picks": [
   {
-   "symbol": "NLST",
-   "rating": "Strong buy",
-   "score": 0.62,
+   "symbol": "RIOT",
+   "rating": "Neutral",
+   "score": 0.0,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 49/100 (Burry deep value 27, Buffett quality 100): + FCF yield 7%; - EV/EBITDA 18.5; - P/B 13.7; - 14% below 52-week high; + net cash; + ROE 129%; + profit margin >=10%; + debt/equity < 1; + positive free cash flow"
+     "why": "Riot Platforms (bitcoin miner) fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 61 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 61"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "U",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 30/100 (Burry deep value 15, Buffett quality 65): - FCF yield 3%; - EV/EBITDA 62.3; - P/B 7.3; - 4% below 52-week high; + net cash; - ROE only -10%; - thin margin -16%; + debt/equity < 1; + positive free cash flow;"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 53"
+    },
+    {
+     "bot": "Claude",
+     "stance": "avoid",
+     "why": "The daily trend is up and Unity is stronger than the market, but intraday the stock has faded from 54.52 to about 53.8 on real selling volume, and the small bounce since then came on almost no volume (362 to 1,500 shares"
     }
    ],
-   "exchange": "NASDAQ"
+   "exchange": "NYSE"
   },
   {
    "symbol": "XLV",
@@ -44,7 +78,7 @@
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: not enough free cash (no margin or borrowing)"
+     "why": "The daily trend is healthy and XLV is slightly stronger than the market, but the intraday picture is thin: the last six 5-minute bars show almost no volume, so the current price, VWAP edge and MACD reading are unreliable"
     }
    ],
    "exchange": "AMEX"
@@ -73,34 +107,10 @@
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: too small after fees: 2 sh make $0.30 at the target, but buying and selling costs $5.00"
+     "why": "XLU is holding up better than the market, but it is up only 0.05% in a tight 43.58 to 43.85 range, and the last bars drifted up on almost no volume. The stop is just 6 cents away (about two 5-minute ATRs) and sits inside"
     }
    ],
    "exchange": "AMEX"
-  },
-  {
-   "symbol": "RIOT",
-   "rating": "Neutral",
-   "score": -0.11,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Riot Platforms (bitcoin miner) fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 66"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "CIFR",
@@ -122,6 +132,44 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "WULF",
+   "rating": "Sell",
+   "score": -0.44,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "TeraWulf fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "COIN",
+   "rating": "Sell",
+   "score": -0.44,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Coinbase (crypto exchange) fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "UUUU",
    "rating": "Sell",
    "score": -0.45,
@@ -135,45 +183,26 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 47 healthy"
     }
    ],
    "exchange": "AMEX"
   },
   {
-   "symbol": "FUBO",
+   "symbol": "SOFI",
    "rating": "Sell",
-   "score": -0.47,
+   "score": -0.46,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 45/100 (Burry deep value 47, Buffett quality 40): - FCF yield -5%; + P/B 0.2; + 81% below 52-week high (unloved); + debt above cash; + 25% of shares sold short (crowded bet against it); - ROE only -6%; - thin margi"
+     "why": "value 47/100 (Burry deep value 39, Buffett quality 65): ? FCF yield (no data); + P/B 1.5; + 56% below 52-week high (unloved); + debt above cash; + 17% of shares sold short (crowded bet against it); - ROE only 7%; + profi"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 45 healthy"
-    }
-   ],
-   "exchange": "NYSE"
-  },
-  {
-   "symbol": "ADTN",
-   "rating": "Sell",
-   "score": -0.5,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 40/100 (Burry deep value 35, Buffett quality 50): - FCF yield -1%; + EV/EBITDA 11.5; - P/B 4.7; + 65% below 52-week high (unloved); - debt above cash; + 18% of shares sold short (crowded bet against it); - ROE only"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 48 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -192,67 +221,48 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 56 healthy"
     }
    ],
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "GLXY",
+   "symbol": "HIMS",
    "rating": "Sell",
-   "score": -0.55,
+   "score": -0.59,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "Galaxy Digital fund: no company to judge"
+     "why": "value 42/100 (Burry deep value 50, Buffett quality 25): + FCF yield 18%; - P/B 8.7; + 67% below 52-week high (unloved); - debt above cash; + 29% of shares sold short (crowded bet against it); - ROE only -41%; - thin marg"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 55 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "WULF",
-   "rating": "Sell",
-   "score": -0.55,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "TeraWulf fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "INFQ",
-   "rating": "Strong sell",
-   "score": -0.65,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 32/100 (Burry deep value 30, Buffett quality 35): - FCF yield -0%; - P/B 3.6; + 57% below 52-week high (unloved); + net cash; - ROE only -26%; - thin margin -191%; + debt/equity < 1; - negative free cash flow; + gr"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 50 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
     }
    ],
    "exchange": "NYSE"
+  },
+  {
+   "symbol": "RGTI",
+   "rating": "Strong sell",
+   "score": -0.62,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield -1%; - P/B 6.8; + 64% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -9%; - thin margin 0%; +"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   }
  ]
 }
