@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:27:43+00:00",
+ "updated": "2026-12-29T00:33:30+00:00",
  "picks": [
   {
    "symbol": "PURR",
@@ -72,25 +72,6 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 43 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "CIFR",
-   "rating": "Sell",
-   "score": -0.44,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Cipher Mining fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -172,6 +153,25 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "MP",
+   "rating": "Sell",
+   "score": -0.51,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 119.8; - P/B 3.8; + 45% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 40 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
    "symbol": "RGTI",
    "rating": "Sell",
    "score": -0.53,
@@ -204,25 +204,25 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 58 healthy"
     }
    ]
   },
   {
-   "symbol": "MP",
-   "rating": "Strong sell",
-   "score": -0.61,
+   "symbol": "CRCL",
+   "rating": "Sell",
+   "score": -0.56,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 40, Buffett quality 35): - FCF yield -6%; - EV/EBITDA 119.8; - P/B 3.8; + 45% below 52-week high (unloved); + net cash; + 22% of shares sold short (crowded bet against it); - ROE only -2%; "
+     "why": "value 48/100 (Burry deep value 40, Buffett quality 65): - FCF yield 2%; - EV/EBITDA 29.5; - P/B 3.2; + 67% below 52-week high (unloved); + net cash; + 13% of shares sold short (crowded bet against it); - ROE only 13%; + "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 49 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 51 healthy"
     }
    ],
    "exchange": "NYSE"
