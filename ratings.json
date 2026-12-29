@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:23:22+00:00",
+ "updated": "2026-12-29T11:45:30+00:00",
  "picks": [
   {
    "symbol": "U",
@@ -93,6 +93,54 @@
      "bot": "Rocket",
      "stance": "buy",
      "why": "opening-range breakout over 40.44 with volume, RSI 57"
+    }
+   ],
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "AAOI",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 54/100 (Burry deep value 55, Buffett quality 50): - FCF yield -45%; + P/B 1.3; + 86% below 52-week high (unloved); + net cash; + 21% of shares sold short (crowded bet against it); - ROE only -2%; - thin margin -4%;"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 31.57 with volume, RSI 60"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GLD",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Gold fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 329.04 with volume, RSI 57"
     }
    ],
    "exchange": "AMEX"
@@ -237,54 +285,6 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 68 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "TSHA",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 7% on 4.6M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield -7%; - P/B 3.8; + 42% below 52-week high (unloved); + net cash; + 18% of shares sold short (crowded bet against it); - ROE only -54%; - thin margin 0%; "
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 69 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "NXH",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 8% on 2.8M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 31/100 (Burry deep value 40, Buffett quality 10): - FCF yield -103%; + P/B 0.4; + 85% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE only -42%; - thin ma"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 80 healthy"
     }
    ],
    "exchange": "NASDAQ"
