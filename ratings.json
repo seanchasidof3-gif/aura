@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:24:05+00:00",
+ "updated": "2026-12-29T09:35:19+00:00",
  "picks": [
   {
    "symbol": "U",
@@ -10,7 +10,7 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 30/100 (Burry deep value 15, Buffett quality 65): - FCF yield 3%; - EV/EBITDA 62.3; - P/B 7.3; - 4% below 52-week high; + net cash; - ROE only -10%; - thin margin -16%; + debt/equity < 1; + positive free cash flow;"
+     "why": "value 30/100 (Burry deep value 15, Buffett quality 65): - FCF yield 3%; - EV/EBITDA 62.3; - P/B 7.3; - 3% below 52-week high; + net cash; - ROE only -10%; - thin margin -16%; + debt/equity < 1; + positive free cash flow;"
     },
     {
      "bot": "Chart",
@@ -170,30 +170,6 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "GLXY",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Galaxy Digital fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 10.59 with volume, RSI 62"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
    "symbol": "HUT",
    "rating": "Neutral",
    "score": 0.0,
@@ -285,6 +261,30 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "FIP",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 6% on 2.2M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 42/100 (Burry deep value 50, Buffett quality 25): + FCF yield 156%; - EV/EBITDA 16.7; + 52% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE only -82%; - t"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 68 healthy"
     }
    ],
    "exchange": "NASDAQ"
