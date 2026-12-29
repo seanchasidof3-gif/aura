@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:52:34+00:00",
+ "updated": "2026-12-29T02:03:33+00:00",
  "picks": [
   {
    "symbol": "U",
@@ -21,6 +21,30 @@
      "bot": "Surfer",
      "stance": "buy",
      "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 48"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "CCL",
+   "rating": "Strong buy",
+   "score": 0.82,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 30/100 (Burry deep value 17, Buffett quality 60): ? FCF yield (no data); + EV/EBITDA 9.0; + P/B 2.9; - 12% below 52-week high; - debt above cash; + ROE 23%; + profit margin >=10%; - high debt (D/E 1.8); ? positive "
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 55"
     }
    ],
    "exchange": "NYSE"
@@ -264,30 +288,6 @@
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "VELO",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 13% on 2.6M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 43/100 (Burry deep value 47, Buffett quality 35): - FCF yield -59%; + P/B 0.5; + 91% below 52-week high (unloved); + debt above cash; + 43% of shares sold short (crowded bet against it); - ROE only -66%; - thin mar"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   }
  ]
 }
