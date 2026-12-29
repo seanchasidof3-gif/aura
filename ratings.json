@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:16:22+00:00",
+ "updated": "2026-12-29T10:27:27+00:00",
  "picks": [
   {
    "symbol": "U",
@@ -98,6 +98,30 @@
    "exchange": "AMEX"
   },
   {
+   "symbol": "AAOI",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 54/100 (Burry deep value 55, Buffett quality 50): - FCF yield -45%; + P/B 1.3; + 86% below 52-week high (unloved); + net cash; + 21% of shares sold short (crowded bet against it); - ROE only -2%; - thin margin -4%;"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 31.57 with volume, RSI 60"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
+  {
    "symbol": "EWQ",
    "rating": "Neutral",
    "score": 0.0,
@@ -194,30 +218,6 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "MARA",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "MARA Holdings (penny-priced miner) fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 4.91 with volume, RSI 66"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
    "symbol": "VELO",
    "rating": "Neutral",
    "score": 0.0,
@@ -266,25 +266,25 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "NBIS",
+   "symbol": "TSHA",
    "rating": "Neutral",
-   "score": -0.02,
-   "penny": false,
+   "score": 0.0,
+   "penny": true,
    "votes": [
     {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 7% on 4.6M shares, holding above VWAP near the high"
+    },
+    {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 28/100 (Burry deep value 32, Buffett quality 20): - FCF yield -74%; - EV/EBITDA 59.1; + P/B 2.2; + 69% below 52-week high (unloved); - debt above cash; + 22% of shares sold short (crowded bet against it); - ROE onl"
+     "stance": "neutral",
+     "why": "value 36/100 (Burry deep value 40, Buffett quality 25): - FCF yield -7%; - P/B 3.8; + 42% below 52-week high (unloved); + net cash; + 18% of shares sold short (crowded bet against it); - ROE only -54%; - thin margin 0%; "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 66 healthy"
-    },
-    {
-     "bot": "Rocket",
-     "stance": "buy",
-     "why": "opening-range breakout over 93.72 with volume, RSI 66"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 69 healthy"
     }
    ],
    "exchange": "NASDAQ"
