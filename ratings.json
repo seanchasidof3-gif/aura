@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:41:23+00:00",
+ "updated": "2026-12-30T23:46:59+00:00",
  "picks": [
   {
    "symbol": "BB",
@@ -15,38 +15,10 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "SPCX",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 32/100 (Burry deep value 30, Buffett quality 35): ? FCF yield (no data); - EV/EBITDA 174.5; - P/B 11.6; + 33% below 52-week high (unloved); + net cash; ? ROE>=15% (no data); - thin margin -9%; + debt/equity < 1; ? "
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 56"
-    },
-    {
-     "bot": "Claude",
-     "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: win too small: 1 sh make $-3.95 after fees at the target, your minimum is $10.00"
-    }
-   ]
   },
   {
    "symbol": "ASST",
@@ -62,7 +34,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 66 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 63 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -81,7 +53,25 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 50 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 48 healthy"
+    }
+   ]
+  },
+  {
+   "symbol": "SPCX",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 32/100 (Burry deep value 30, Buffett quality 35): ? FCF yield (no data); - EV/EBITDA 174.5; - P/B 11.6; + 33% below 52-week high (unloved); + net cash; ? ROE>=15% (no data); - thin margin -9%; + debt/equity < 1; ? "
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 51 healthy"
     }
    ]
   },
@@ -99,7 +89,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 53 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -118,7 +108,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 55 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -137,10 +127,29 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 53 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 45 healthy"
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "NKE",
+   "rating": "Sell",
+   "score": -0.33,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 40/100 (Burry deep value 32, Buffett quality 60): ? FCF yield (no data); + EV/EBITDA 11.1; - P/B 3.1; + 53% below 52-week high (unloved); + debt above cash; + ROE 19%; - thin margin 6%; + debt/equity < 1; ? positiv"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 31 healthy"
+    }
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "IREN",
@@ -174,28 +183,10 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 69 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "BMNR",
-   "rating": "Sell",
-   "score": -0.44,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "BitMine (holds ether) fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 65 healthy"
-    }
-   ]
   },
   {
    "symbol": "IONQ",
@@ -211,7 +202,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 54 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -230,7 +221,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 54 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 51 healthy"
     }
    ],
    "exchange": "NASDAQ"
