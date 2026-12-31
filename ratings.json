@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-31T20:30:00+00:00",
+ "updated": "2026-12-31T20:36:06+00:00",
  "picks": [
-  {
-   "symbol": "INDI",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 9% on 6.5M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 34/100 (Burry deep value 40, Buffett quality 20): - FCF yield -9%; + P/B 1.3; + 69% below 52-week high (unloved); - debt above cash; + 29% of shares sold short (crowded bet against it); - ROE only -44%; - thin marg"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 76 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
   {
    "symbol": "EDHL",
    "rating": "Neutral",
@@ -39,17 +15,17 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 57"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 59"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "The market is risk-off, and this is a $49M micro-cap that is up about 5% on the day, stalled below its 8.90 high, with volume fading from tens of thousands of shares per bar to almost nothing. The strongest reason agains"
+     "why": "The market is risk-off and this is a $49M micro-cap with shrinking revenue, -52% ROE and a -141% margin, so it is neither deep value nor quality despite a reported 6% free cash flow yield. The strongest reason against th"
     }
    ],
    "exchange": "NASDAQ"
@@ -68,17 +44,17 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 60"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 57"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: loses even if it works: 23 sh make $2.30 at the target and the fees are $5.00"
+     "why": "Not reviewed, it can't be bought: loses even if it works: 23 sh make $3.45 at the target and the fees are $5.00"
     }
    ],
    "exchange": "NASDAQ"
@@ -97,12 +73,12 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 61 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 55"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 61"
     },
     {
      "bot": "Claude",
@@ -121,46 +97,22 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 39% on 15.7M shares, holding above VWAP near the high"
+     "why": "up 40% on 15.7M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
      "stance": "buy",
-     "why": "value 60/100 (Burry deep value 70, Buffett quality 35): + FCF yield 14%; + P/B 0.3; + 58% below 52-week high (unloved); + net cash; - ROE only -54%; - thin margin 0%; ? debt/equity < 1 (no data); + positive free cash flo"
+     "why": "value 60/100 (Burry deep value 70, Buffett quality 35): + FCF yield 14%; + P/B 0.3; + 57% below 52-week high (unloved); + net cash; - ROE only -54%; - thin margin 0%; ? debt/equity < 1 (no data); + positive free cash flo"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "The market is risk-off, and this stock is very jumpy: volume is real at over 21 times normal and price holds above VWAP at 1.79. The strongest reason against the trade is that it is already up about 39%, was rejected at "
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "GEMI",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 5% on 4.3M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 53/100 (Burry deep value 65, Buffett quality 25): + FCF yield 103%; + P/B 0.5; + 86% below 52-week high (unloved); - debt above cash; + 28% of shares sold short (crowded bet against it); - ROE only -76%; - thin mar"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+     "why": "The market is risk-off, and this is a volatile penny runner with real volume (about 15.7M shares versus a 0.4M average) that is holding above VWAP at 1.79. The strongest reason against it is that the stock is already up "
     }
    ],
    "exchange": "NASDAQ"
@@ -174,7 +126,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 14% on 3.0M shares, holding above VWAP near the high"
+     "why": "up 13% on 3.0M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -184,7 +136,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
     },
     {
      "bot": "Claude",
@@ -203,7 +155,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 8% on 20.7M shares, holding above VWAP near the high"
+     "why": "up 7% on 20.8M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -213,7 +165,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 74 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+    },
+    {
+     "bot": "Claude",
+     "stance": "avoid",
+     "why": "Not reviewed, it can't be bought: loses even if it works: 52 sh make $4.16 at the target and the fees are $5.00"
     }
    ],
    "exchange": "NASDAQ"
@@ -237,7 +194,7 @@
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: whales buying, +0.2% today on 3.3x the usual volume, 81% of the last hour was buying"
+     "why": "riding with the trend: whales buying, +0.2% today on 3.2x the usual volume, 81% of the last hour was buying"
     },
     {
      "bot": "Surfer",
@@ -266,7 +223,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 51 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -285,39 +242,77 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 43 healthy"
     }
    ],
    "exchange": "AMEX"
   },
   {
-   "symbol": "DNN",
-   "rating": "Sell",
-   "score": -0.26,
+   "symbol": "LAC",
+   "rating": "Neutral",
+   "score": -0.13,
    "penny": true,
    "votes": [
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 4% on 22.9M shares, holding above VWAP near the high"
+     "why": "up 6% on 13.6M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 21/100 (Burry deep value 22, Buffett quality 20): - FCF yield -7%; - P/B 6.7; + 55% below 52-week high (unloved); + debt above cash; - ROE only -15%; - thin margin 0%; - high debt (D/E 1.6); - negative free cash fl"
+     "stance": "neutral",
+     "why": "value 46/100 (Burry deep value 47, Buffett quality 45): - FCF yield -327%; + P/B 0.3; + 83% below 52-week high (unloved); + debt above cash; + 17% of shares sold short (crowded bet against it); + ROE 16%; - thin margin 0"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: loses even if it works: 45 sh make $2.25 at the target and the fees are $5.00"
+     "why": "The market is risk-off and jumpy, though LAC shows real relative strength: up 5.65%, above VWAP at 1.18, with 13.6M shares traded against an 11.2M average and rising volume in recent bars. The strongest reason against th"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "IE",
+   "rating": "Sell",
+   "score": -0.48,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 43/100 (Burry deep value 47, Buffett quality 35): - FCF yield -11%; + P/B 1.7; + 71% below 52-week high (unloved); + net cash; + 11% of shares sold short (crowded bet against it); - ROE only -4%; - thin margin 0%; "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 51 healthy"
     }
    ],
    "exchange": "AMEX"
+  },
+  {
+   "symbol": "DFLI",
+   "rating": "Strong sell",
+   "score": -1.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 14/100 (Burry deep value 15, Buffett quality 10): - FCF yield -211%; + 86% below 52-week high (unloved); - debt above cash; ? ROE>=15% (no data); - thin margin -128%; - high debt (D/E 1.7); - negative free cash flo"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   }
  ]
 }
