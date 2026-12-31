@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:07:15+00:00",
+ "updated": "2026-12-31T23:12:49+00:00",
  "picks": [
   {
    "symbol": "SPCX",
@@ -15,38 +15,19 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 64 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 65 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 64"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 65"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: loses even if it works: 1 sh make $0.73 at the target and the fees are $5.00"
+     "why": "Not reviewed, it can't be bought: loses even if it works: 1 sh make $0.75 at the target and the fees are $5.00"
     }
    ]
-  },
-  {
-   "symbol": "JEM",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 75/100 (Burry deep value 90, Buffett quality 40): + FCF yield 1525%; + EV/EBITDA 0.3; + P/B 0.1; + 100% below 52-week high (unloved); + net cash; - ROE only -410%; - thin margin -125%; + debt/equity < 1; + positive"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 40 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "SNDK",
@@ -62,7 +43,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 48 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -81,28 +62,28 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 51 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 49 healthy"
     }
    ]
   },
   {
-   "symbol": "ASST",
+   "symbol": "XLF",
    "rating": "Neutral",
    "score": 0.0,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
-     "stance": "buy",
-     "why": "value 54/100 (Burry deep value 55, Buffett quality 50): - FCF yield -7%; + P/B 0.8; + 62% below 52-week high (unloved); + net cash; + 19% of shares sold short (crowded bet against it); - ROE only -13%; - thin margin 0%; "
+     "stance": "neutral",
+     "why": "Banks fund: no company to judge"
     },
     {
      "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 56 healthy"
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 44 healthy"
     }
    ],
-   "exchange": "NASDAQ"
+   "exchange": "AMEX"
   },
   {
    "symbol": "WNW",
@@ -137,7 +118,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 48 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 43 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -174,9 +155,28 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
     }
    ]
+  },
+  {
+   "symbol": "WULF",
+   "rating": "Sell",
+   "score": -0.29,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "TeraWulf fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 44 healthy"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "INTC",
@@ -198,42 +198,42 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "SNAP",
+   "symbol": "SLV",
    "rating": "Sell",
-   "score": -0.45,
+   "score": -0.44,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 48/100 (Burry deep value 47, Buffett quality 50): + FCF yield 9%; - EV/EBITDA 60.9; - P/B 4.3; + 38% below 52-week high (unloved); + debt above cash; - ROE only -7%; - thin margin -2%; - high debt (D/E 1.9); + posi"
+     "why": "Silver fund: no company to judge"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 46 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 47 healthy"
     }
    ],
-   "exchange": "NYSE"
+   "exchange": "AMEX"
   },
   {
-   "symbol": "IONQ",
+   "symbol": "USAR",
    "rating": "Sell",
-   "score": -0.56,
+   "score": -0.47,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 48/100 (Burry deep value 47, Buffett quality 50): - FCF yield -1%; + P/B 2.8; + 56% below 52-week high (unloved); + net cash; + 12% of shares sold short (crowded bet against it); - ROE only 7%; + profit margin >=10"
+     "why": "value 46/100 (Burry deep value 55, Buffett quality 25): - FCF yield -10%; + P/B 0.5; + 80% below 52-week high (unloved); + net cash; + 27% of shares sold short (crowded bet against it); - ROE only -5%; - thin margin 0%; "
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; + MACD rising; + RSI 48 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 46 healthy"
     }
    ],
-   "exchange": "NYSE"
+   "exchange": "NASDAQ"
   }
  ]
 }
