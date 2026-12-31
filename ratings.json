@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-31T16:33:10+00:00",
+ "updated": "2026-12-31T16:39:26+00:00",
  "picks": [
   {
    "symbol": "JLHL",
    "rating": "Strong buy",
-   "score": 0.72,
+   "score": 0.68,
    "penny": false,
    "votes": [
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 30, Buffett quality 55): - FCF yield -1%; - EV/EBITDA 12.3; - P/B 41.8; + 53% below 52-week high (unloved); + net cash; + ROE 48%; - thin margin 10%; + debt/equity < 1; - negative free cash"
+     "why": "value 38/100 (Burry deep value 30, Buffett quality 55): - FCF yield -1%; - EV/EBITDA 12.3; - P/B 41.8; + 54% below 52-week high (unloved); + net cash; + ROE 48%; - thin margin 10%; + debt/equity < 1; - negative free cash"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -34,34 +34,10 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; - RSI 35 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; - RSI 31 healthy"
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "ANTD",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 13% on 38.6M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "only 0 of 7 company facts available: can't judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 71 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "TGB",
@@ -77,7 +53,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 67 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 66 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -96,7 +72,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -115,7 +91,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 59 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -129,39 +105,34 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 30/100 (Burry deep value 15, Buffett quality 65): - FCF yield 2%; - EV/EBITDA 61.8; - P/B 10.8; - 1% below 52-week high; + net cash; - ROE only 11%; + profit margin >=10%; + debt/equity < 1; + positive free cash fl"
+     "why": "value 30/100 (Burry deep value 15, Buffett quality 65): - FCF yield 2%; - EV/EBITDA 61.8; - P/B 10.8; - 2% below 52-week high; + net cash; - ROE only 11%; + profit margin >=10%; + debt/equity < 1; + positive free cash fl"
     },
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 44 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
     }
    ],
    "exchange": "NYSE"
   },
   {
-   "symbol": "DNN",
+   "symbol": "SCCO",
    "rating": "Neutral",
-   "score": -0.01,
-   "penny": true,
+   "score": 0.0,
+   "penny": false,
    "votes": [
     {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 5% on 11.2M shares, holding above VWAP near the high"
-    },
-    {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 21/100 (Burry deep value 22, Buffett quality 20): - FCF yield -7%; - P/B 6.7; + 55% below 52-week high (unloved); + debt above cash; - ROE only -15%; - thin margin 0%; - high debt (D/E 1.6); - negative free cash fl"
+     "stance": "buy",
+     "why": "value 68/100 (Burry deep value 54, Buffett quality 100): + FCF yield 5%; + EV/EBITDA 10.9; - P/B 9.1; + 33% below 52-week high (unloved); + debt above cash; + 11% of shares sold short (crowded bet against it); + ROE 53%;"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 61 healthy"
     }
    ],
-   "exchange": "AMEX"
+   "exchange": "NYSE"
   },
   {
    "symbol": "HBM",
@@ -177,7 +148,26 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 71 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 69 healthy"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
+   "symbol": "RBRK",
+   "rating": "Sell",
+   "score": -0.34,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "avoid",
+     "why": "value 21/100 (Burry deep value 15, Buffett quality 35): - FCF yield 2%; - 2% below 52-week high; + net cash; ? ROE>=15% (no data); - thin margin -14%; ? debt/equity < 1 (no data); + positive free cash flow; + growing rev"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 41 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -191,7 +181,7 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 43/100 (Burry deep value 18, Buffett quality 100): - FCF yield 3%; + EV/EBITDA 9.1; - P/B 3.4; + 29% below 52-week high; - debt above cash; + ROE 16%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
+     "why": "value 43/100 (Burry deep value 18, Buffett quality 100): - FCF yield 3%; + EV/EBITDA 9.1; - P/B 3.4; + 30% below 52-week high; - debt above cash; + ROE 16%; + profit margin >=10%; + debt/equity < 1; + positive free cash "
     },
     {
      "bot": "Chart",
