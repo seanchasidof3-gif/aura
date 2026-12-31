@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:47:28+00:00",
+ "updated": "2026-12-31T20:54:28+00:00",
  "picks": [
   {
    "symbol": "INDI",
@@ -10,7 +10,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 10% on 7.0M shares, holding above VWAP near the high"
+     "why": "up 10% on 7.1M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -49,7 +49,7 @@
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "The market is risk-off, and while EDHL is in a daily uptrend above VWAP 8.26 and stronger than SPY, its 5-minute chart is drifting sideways to down from the 8.90 high on fading volume with a negative MACD. The strongest "
+     "why": "The market is risk-off and this stock is jumpy, slipping from 8.79 to 8.51 over the last hour on very thin 5-minute volume with a negative MACD histogram, so the pullback has not yet shown a bounce. The strongest reason "
     }
    ],
    "exchange": "NASDAQ"
@@ -121,7 +121,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 39% on 15.8M shares, holding above VWAP near the high"
+     "why": "up 40% on 15.8M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -136,7 +136,7 @@
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "The market is risk-off, and this is a news-type gap: volume is real (about 22x normal, 15.8M shares) and price is holding above VWAP at 1.79 in a tight 1.88-1.91 range. The strongest reason against it is that the stock i"
+     "why": "The market is risk-off, and this stock is very jumpy: volume is real at about 22 times normal and price is holding a tight 1.88-1.91 shelf above VWAP at 1.79. The strongest reason against the trade is that it is already "
     }
    ],
    "exchange": "NASDAQ"
@@ -174,7 +174,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 7% on 21.4M shares, holding above VWAP near the high"
+     "why": "up 7% on 21.5M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -242,7 +242,7 @@
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: whales buying, +0.3% today on 3.2x the usual volume, 84% of the last hour was buying"
+     "why": "riding with the trend: whales buying, +0.2% today on 3.2x the usual volume, 84% of the last hour was buying"
     },
     {
      "bot": "Surfer",
@@ -276,7 +276,7 @@
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "riding with the trend: whales buying, +1.1% today on 2.7x the usual volume, 55% of the last hour was buying"
+     "why": "riding with the trend: whales buying, +0.8% today on 2.7x the usual volume, 55% of the last hour was buying"
     }
    ],
    "exchange": "NYSE"
@@ -303,13 +303,13 @@
   {
    "symbol": "LAC",
    "rating": "Neutral",
-   "score": -0.14,
+   "score": -0.13,
    "penny": true,
    "votes": [
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 4% on 14.5M shares, holding above VWAP near the high"
+     "why": "up 6% on 14.9M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -324,7 +324,7 @@
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "The market is risk-off, and LAC is up 4.36% and holding just above VWAP at 1.19 on heavy volume, which is real relative strength. The strongest reason against the trade is that price has stalled three times at the 1.23 d"
+     "why": "The market is risk-off and falling, while LAC is holding above VWAP at 1.19 with about 14.9M shares traded against an 11.2M average, so the intraday strength looks real. The strongest reason against the trade is cost: wi"
     }
    ],
    "exchange": "NYSE"
