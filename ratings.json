@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:46:06+00:00",
+ "updated": "2026-12-31T17:52:42+00:00",
  "picks": [
   {
    "symbol": "JLHL",
@@ -10,12 +10,12 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 38/100 (Burry deep value 30, Buffett quality 55): - FCF yield -1%; - EV/EBITDA 12.3; - P/B 41.8; + 51% below 52-week high (unloved); + net cash; + ROE 48%; - thin margin 10%; + debt/equity < 1; - negative free cash"
+     "why": "value 38/100 (Burry deep value 30, Buffett quality 55): - FCF yield -1%; - EV/EBITDA 12.3; - P/B 41.8; + 50% below 52-week high (unloved); + net cash; + ROE 48%; - thin margin 10%; + debt/equity < 1; - negative free cash"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -34,7 +34,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; - RSI 24 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; + MACD rising; - RSI 23 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -48,7 +48,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 4% on 4.1M shares, holding above VWAP near the high"
+     "why": "up 4% on 4.2M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -58,10 +58,39 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
     }
    ],
    "exchange": "NASDAQ"
+  },
+  {
+   "symbol": "GSG",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Commodity index fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 58 healthy"
+    },
+    {
+     "bot": "Rocket",
+     "stance": "buy",
+     "why": "opening-range breakout over 31.77 with volume, RSI 58"
+    },
+    {
+     "bot": "Claude",
+     "stance": "avoid",
+     "why": "Not reviewed, it can't be bought: loses even if it works: 5 sh make $0.40 at the target and the fees are $5.00"
+    }
+   ],
+   "exchange": "AMEX"
   },
   {
    "symbol": "TMQ",
@@ -72,7 +101,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 11% on 2.2M shares, holding above VWAP near the high"
+     "why": "up 10% on 2.2M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -82,7 +111,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -101,7 +130,7 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -120,29 +149,10 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NYSE"
-  },
-  {
-   "symbol": "EDHL",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 34, Buffett quality 40): + FCF yield 6%; - P/B 3.9; + 53% below 52-week high (unloved); + debt above cash; - ROE only -52%; - thin margin -141%; + debt/equity < 1; + positive free cash flow"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
   },
   {
    "symbol": "BB",
@@ -196,7 +206,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 62 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 59 healthy"
     }
    ],
    "exchange": "AMEX"
@@ -215,7 +225,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 53 healthy"
     }
    ],
    "exchange": "NYSE"
@@ -234,7 +244,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 52 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; + RSI 50 healthy"
     }
    ],
    "exchange": "NASDAQ"
