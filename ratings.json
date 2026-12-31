@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-31T18:28:47+00:00",
+ "updated": "2026-12-31T18:35:12+00:00",
  "picks": [
+  {
+   "symbol": "FNKO",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 51/100 (Burry deep value 52, Buffett quality 50): + FCF yield 13%; + EV/EBITDA 9.0; + P/B 2.0; - 4% below 52-week high; - debt above cash; + 21% of shares sold short (crowded bet against it); - ROE only 2%; - thin "
+    },
+    {
+     "bot": "Chart",
+     "stance": "buy",
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 54 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 54"
+    },
+    {
+     "bot": "Claude",
+     "stance": "avoid",
+     "why": "Not reviewed, it can't be bought: loses even if it works: 24 sh make $2.88 at the target and the fees are $5.00"
+    }
+   ],
+   "exchange": "NASDAQ"
+  },
   {
    "symbol": "UUP",
    "rating": "Neutral",
@@ -15,17 +44,46 @@
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 64 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 67 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 64"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 67"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
      "why": "Not reviewed, it can't be bought: loses even if it works: 5 sh make $0.25 at the target and the fees are $5.00"
+    }
+   ],
+   "exchange": "AMEX"
+  },
+  {
+   "symbol": "KOLD",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Natural gas 2x down fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "neutral",
+     "why": "+ above 50-day; + 50>200 uptrend; - above VWAP; - MACD rising; - RSI 37 healthy"
+    },
+    {
+     "bot": "Bounce",
+     "stance": "buy",
+     "why": "oversold dip in an uptrend, RSI 28, reversal bar"
+    },
+    {
+     "bot": "Claude",
+     "stance": "avoid",
+     "why": "Not reviewed, it can't be bought: your IBKR account isn't allowed to buy funds that multiply or reverse the market's moves"
     }
    ],
    "exchange": "AMEX"
@@ -44,12 +102,12 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 57 healthy"
+     "why": "- above 50-day; + 50>200 uptrend; + above VWAP; - MACD rising; + RSI 63 healthy"
     },
     {
      "bot": "Rocket",
      "stance": "buy",
-     "why": "opening-range breakout over 31.77 with volume, RSI 57"
+     "why": "opening-range breakout over 31.77 with volume, RSI 63"
     },
     {
      "bot": "Claude",
@@ -73,41 +131,12 @@
     {
      "bot": "Chart",
      "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 47 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 55"
-    },
-    {
-     "bot": "Claude",
-     "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: your IBKR account isn't allowed to buy funds that multiply or reverse the market's moves"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
-   "symbol": "PSQ",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "Nasdaq down fund: no company to judge"
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 55"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 47"
     },
     {
      "bot": "Claude",
@@ -126,7 +155,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 11% on 2.5M shares, holding above VWAP near the high"
+     "why": "up 12% on 2.5M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -136,10 +165,39 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 56 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 60 healthy"
     }
    ],
    "exchange": "AMEX"
+  },
+  {
+   "symbol": "DJT",
+   "rating": "Neutral",
+   "score": 0.0,
+   "penny": true,
+   "votes": [
+    {
+     "bot": "Gem",
+     "stance": "buy",
+     "why": "up 4% on 13.7M shares, holding above VWAP near the high"
+    },
+    {
+     "bot": "Sage",
+     "stance": "buy",
+     "why": "value 62/100 (Burry deep value 72, Buffett quality 40): + FCF yield 84%; + P/B 0.3; + 89% below 52-week high (unloved); + debt above cash; + 21% of shares sold short (crowded bet against it); - ROE only -45%; - thin marg"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 56 healthy"
+    },
+    {
+     "bot": "Claude",
+     "stance": "avoid",
+     "why": "Not reviewed, it can't be bought: loses even if it works: 54 sh make $3.78 at the target and the fees are $5.00"
+    }
+   ],
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "ASM",
@@ -150,7 +208,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 2.2M shares, holding above VWAP near the high"
+     "why": "up 6% on 2.3M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -160,12 +218,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 57 healthy"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: loses even if it works: 23 sh make $1.84 at the target and the fees are $5.00"
+     "why": "Not reviewed, it can't be bought: loses even if it works: 23 sh make $1.61 at the target and the fees are $5.00"
     }
    ],
    "exchange": "AMEX"
@@ -179,7 +237,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 3% on 4.5M shares, holding above VWAP near the high"
+     "why": "up 4% on 4.6M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -189,7 +247,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 55 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 52 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -208,55 +266,7 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 91 healthy"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "TGB",
-   "rating": "Neutral",
-   "score": 0.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 35/100 (Burry deep value 28, Buffett quality 50): - FCF yield -2%; + EV/EBITDA 7.2; - P/B 3.3; + 27% below 52-week high; - debt above cash; - ROE only 11%; - thin margin 7%; + debt/equity < 1; - negative free cash "
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 54 healthy"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
-   "symbol": "PONY",
-   "rating": "Neutral",
-   "score": -0.11,
-   "penny": true,
-   "votes": [
-    {
-     "bot": "Gem",
-     "stance": "buy",
-     "why": "up 5% on 2.8M shares, holding above VWAP near the high"
-    },
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 42/100 (Burry deep value 45, Buffett quality 35): - FCF yield -17%; + P/B 0.8; + 84% below 52-week high (unloved); + net cash; - ROE only -14%; - thin margin -133%; + debt/equity < 1; - negative free cash flow; + g"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 62 healthy"
-    },
-    {
-     "bot": "Claude",
-     "stance": "avoid",
-     "why": "Not reviewed, it can't be bought: loses even if it works: 32 sh make $2.24 at the target and the fees are $5.00"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; - RSI 74 healthy"
     }
    ],
    "exchange": "NASDAQ"
@@ -264,13 +274,13 @@
   {
    "symbol": "LAC",
    "rating": "Neutral",
-   "score": -0.15,
+   "score": -0.14,
    "penny": true,
    "votes": [
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 5% on 10.6M shares, holding above VWAP near the high"
+     "why": "up 5% on 10.5M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -280,12 +290,12 @@
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 69 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 66 healthy"
     },
     {
      "bot": "Claude",
      "stance": "avoid",
-     "why": "The strongest reason against this trade is the payoff: cash of $207.84 buys about 170 shares, so a full win of $0.07 a share makes roughly $11.90 before $5 in fees (about $6.90 net), while a stop-out loses about $5.10 pl"
+     "why": "The market is risk-off, and LAC is showing real relative strength: up 4.8%, above VWAP at 1.18, with about 10.5M shares reported traded. The strongest reason against the trade is the payoff: reward-to-risk is 2.33 before"
     }
    ],
    "exchange": "NYSE"
