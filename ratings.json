@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:01:22+00:00",
+ "updated": "2027-01-01T01:11:17+00:00",
  "picks": [
   {
    "symbol": "CCC",
@@ -34,7 +34,7 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 36/100 (Burry deep value 34, Buffett quality 40): + FCF yield 6%; - P/B 3.9; + 50% below 52-week high (unloved); + debt above cash; - ROE only -52%; - thin margin -141%; + debt/equity < 1; + positive free cash flow"
+     "why": "value 36/100 (Burry deep value 34, Buffett quality 40): + FCF yield 6%; - P/B 4.2; + 50% below 52-week high (unloved); + debt above cash; - ROE only -52%; - thin margin -141%; + debt/equity < 1; + positive free cash flow"
     },
     {
      "bot": "Chart",
@@ -232,6 +232,30 @@
    "exchange": "NASDAQ"
   },
   {
+   "symbol": "ITA",
+   "rating": "Neutral",
+   "score": -0.11,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "Defense fund: no company to judge"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 67 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 67"
+    }
+   ],
+   "exchange": "CBOE"
+  },
+  {
    "symbol": "IAUX",
    "rating": "Neutral",
    "score": -0.2,
@@ -251,25 +275,6 @@
      "bot": "Chart",
      "stance": "avoid",
      "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
-    }
-   ],
-   "exchange": "AMEX"
-  },
-  {
-   "symbol": "TGB",
-   "rating": "Sell",
-   "score": -0.32,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 28/100 (Burry deep value 18, Buffett quality 50): - FCF yield -1%; + EV/EBITDA 8.6; - P/B 4.1; + 27% below 52-week high; - debt above cash; - ROE only 11%; - thin margin 7%; + debt/equity < 1; - negative free cash "
-    },
-    {
-     "bot": "Chart",
-     "stance": "neutral",
-     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; + RSI 50 healthy"
     }
    ],
    "exchange": "AMEX"
