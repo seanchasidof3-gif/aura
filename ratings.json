@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:27:23+00:00",
+ "updated": "2027-01-01T05:38:15+00:00",
  "picks": [
   {
    "symbol": "DJT",
@@ -86,8 +86,8 @@
     },
     {
      "bot": "Sage",
-     "stance": "buy",
-     "why": "value 55/100 (Burry deep value 62, Buffett quality 40): + FCF yield 8%; + P/B 2.1; + 80% below 52-week high (unloved); + net cash; - ROE only -39%; - thin margin 0%; + debt/equity < 1; + positive free cash flow; ? growin"
+     "stance": "neutral",
+     "why": "value 46/100 (Burry deep value 49, Buffett quality 40): + FCF yield 8%; + P/B 2.1; + 80% below 52-week high (unloved); + net cash; - ROE only -39%; - thin margin 0%; + debt/equity < 1; + positive free cash flow; ? growin"
     },
     {
      "bot": "Chart",
