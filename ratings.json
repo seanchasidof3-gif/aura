@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:05:40+00:00",
+ "updated": "2027-01-01T02:15:33+00:00",
  "picks": [
   {
    "symbol": "CCC",
@@ -10,7 +10,7 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 33/100 (Burry deep value 19, Buffett quality 65): + FCF yield 7%; - EV/EBITDA 16.8; + P/B 2.5; - 11% below 52-week high; - debt above cash; - ROE only 4%; - thin margin 7%; + debt/equity < 1; + positive free cash f"
+     "why": "value 33/100 (Burry deep value 19, Buffett quality 65): + FCF yield 6%; - EV/EBITDA 16.8; + P/B 2.5; - 11% below 52-week high; - debt above cash; - ROE only 4%; - thin margin 7%; + debt/equity < 1; + positive free cash f"
     },
     {
      "bot": "Chart",
@@ -82,7 +82,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 6% on 15.8M shares, holding above VWAP near the high"
+     "why": "up 6% on 15.4M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -106,7 +106,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 14% on 3.5M shares, holding above VWAP near the high"
+     "why": "up 14% on 3.4M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
@@ -170,7 +170,7 @@
    "exchange": "NASDAQ"
   },
   {
-   "symbol": "DNN",
+   "symbol": "PGEN",
    "rating": "Neutral",
    "score": 0.0,
    "penny": true,
@@ -178,20 +178,20 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 5% on 26.6M shares, holding above VWAP near the high"
+     "why": "up 5% on 4.1M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 21/100 (Burry deep value 22, Buffett quality 20): - FCF yield -7%; - P/B 6.7; + 55% below 52-week high (unloved); + debt above cash; - ROE only -15%; - thin margin 0%; - high debt (D/E 1.6); - negative free cash fl"
+     "stance": "neutral",
+     "why": "value 34/100 (Burry deep value 25, Buffett quality 55): - FCF yield -5%; - EV/EBITDA 44.9; - P/B 19.7; + 48% below 52-week high (unloved); - debt above cash; + 23% of shares sold short (crowded bet against it); + ROE 39%"
     },
     {
      "bot": "Chart",
      "stance": "avoid",
-     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; - MACD rising; - RSI 44 healthy"
+     "why": "- above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 64 healthy"
     }
    ],
-   "exchange": "AMEX"
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "ITA",
@@ -226,7 +226,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 4% on 11.2M shares, holding above VWAP near the high"
+     "why": "up 4% on 11.0M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
