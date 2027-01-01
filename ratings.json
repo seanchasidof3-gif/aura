@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T11:32:40+00:00",
+ "updated": "2027-01-01T11:42:38+00:00",
  "picks": [
   {
-   "symbol": "CLF",
+   "symbol": "CCC",
    "rating": "Strong buy",
    "score": 0.83,
    "penny": false,
@@ -10,20 +10,20 @@
     {
      "bot": "Sage",
      "stance": "neutral",
-     "why": "value 32/100 (Burry deep value 25, Buffett quality 50): - FCF yield 3%; - EV/EBITDA 15.1; + P/B 1.3; - 14% below 52-week high; - debt above cash; + 11% of shares sold short (crowded bet against it); - ROE only -7%; - thi"
+     "why": "value 33/100 (Burry deep value 19, Buffett quality 65): + FCF yield 6%; - EV/EBITDA 16.8; + P/B 2.5; - 11% below 52-week high; - debt above cash; - ROE only 4%; - thin margin 7%; + debt/equity < 1; + positive free cash f"
     },
     {
      "bot": "Chart",
      "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 63 healthy"
+     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 59 healthy"
     },
     {
      "bot": "Surfer",
      "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 63"
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 59"
     }
    ],
-   "exchange": "NYSE"
+   "exchange": "NASDAQ"
   },
   {
    "symbol": "EDHL",
@@ -45,30 +45,6 @@
      "bot": "Surfer",
      "stance": "buy",
      "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 53"
-    }
-   ],
-   "exchange": "NASDAQ"
-  },
-  {
-   "symbol": "LSCC",
-   "rating": "Strong buy",
-   "score": 0.76,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "avoid",
-     "why": "value 22/100 (Burry deep value 10, Buffett quality 50): - FCF yield 1%; - EV/EBITDA 162.8; - P/B 17.6; - 8% below 52-week high; - debt above cash; + 16% of shares sold short (crowded bet against it); - ROE only 4%; - thi"
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 60 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 60"
     }
    ],
    "exchange": "NASDAQ"
@@ -211,6 +187,25 @@
     }
    ],
    "exchange": "AMEX"
+  },
+  {
+   "symbol": "FCX",
+   "rating": "Sell",
+   "score": -0.29,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 48/100 (Burry deep value 25, Buffett quality 100): - FCF yield 2%; + EV/EBITDA 10.0; - P/B 3.9; + 30% below 52-week high (unloved); - debt above cash; + ROE 16%; + profit margin >=10%; + debt/equity < 1; + positive"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
+    }
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "TGB",
