@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:26:43+00:00",
+ "updated": "2027-01-01T08:36:51+00:00",
  "picks": [
   {
    "symbol": "CCC",
@@ -165,6 +165,30 @@
    "exchange": "CBOE"
   },
   {
+   "symbol": "HAWK",
+   "rating": "Neutral",
+   "score": -0.11,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 36/100 (Burry deep value 37, Buffett quality 35): ? FCF yield (no data); - EV/EBITDA 641.5; + P/B 2.6; + 40% below 52-week high (unloved); + net cash; ? ROE>=15% (no data); - thin margin -12%; + debt/equity < 1; ? "
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
+    },
+    {
+     "bot": "Surfer",
+     "stance": "buy",
+     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 65"
+    }
+   ],
+   "exchange": "NYSE"
+  },
+  {
    "symbol": "IAUX",
    "rating": "Neutral",
    "score": -0.2,
@@ -187,25 +211,6 @@
     }
    ],
    "exchange": "AMEX"
-  },
-  {
-   "symbol": "FCX",
-   "rating": "Sell",
-   "score": -0.29,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "neutral",
-     "why": "value 48/100 (Burry deep value 25, Buffett quality 100): - FCF yield 2%; + EV/EBITDA 10.0; - P/B 3.9; + 30% below 52-week high (unloved); - debt above cash; + ROE 16%; + profit margin >=10%; + debt/equity < 1; + positive"
-    },
-    {
-     "bot": "Chart",
-     "stance": "avoid",
-     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
-    }
-   ],
-   "exchange": "NYSE"
   },
   {
    "symbol": "TGB",
