@@ -1,29 +1,6 @@
 {
- "updated": "2027-01-01T08:16:31+00:00",
+ "updated": "2027-01-01T08:26:43+00:00",
  "picks": [
-  {
-   "symbol": "HPQ",
-   "rating": "Strong buy",
-   "score": 1.0,
-   "penny": false,
-   "votes": [
-    {
-     "bot": "Sage",
-     "stance": "buy",
-     "why": "value 56/100 (Burry deep value 55, Buffett quality 60): + FCF yield 10%; + EV/EBITDA 7.8; - P/B 53.7; - 12% below 52-week high; - debt above cash; + 10% of shares sold short (crowded bet against it); + ROE 2680%; - thin "
-    },
-    {
-     "bot": "Chart",
-     "stance": "buy",
-     "why": "+ above 50-day; + 50>200 uptrend; + above VWAP; + MACD rising; + RSI 65 healthy"
-    },
-    {
-     "bot": "Surfer",
-     "stance": "buy",
-     "why": "steady uptrend (price > 20-day > 50-day), above VWAP, RSI 65"
-    }
-   ]
-  },
   {
    "symbol": "CCC",
    "rating": "Strong buy",
@@ -210,6 +187,25 @@
     }
    ],
    "exchange": "AMEX"
+  },
+  {
+   "symbol": "FCX",
+   "rating": "Sell",
+   "score": -0.29,
+   "penny": false,
+   "votes": [
+    {
+     "bot": "Sage",
+     "stance": "neutral",
+     "why": "value 48/100 (Burry deep value 25, Buffett quality 100): - FCF yield 2%; + EV/EBITDA 10.0; - P/B 3.9; + 30% below 52-week high (unloved); - debt above cash; + ROE 16%; + profit margin >=10%; + debt/equity < 1; + positive"
+    },
+    {
+     "bot": "Chart",
+     "stance": "avoid",
+     "why": "+ above 50-day; - 50>200 uptrend; - above VWAP; - MACD rising; - RSI 42 healthy"
+    }
+   ],
+   "exchange": "NYSE"
   },
   {
    "symbol": "TGB",
