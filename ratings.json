@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:19:02+00:00",
+ "updated": "2027-01-01T19:26:43+00:00",
  "picks": [
   {
    "symbol": "CCC",
@@ -58,7 +58,7 @@
     {
      "bot": "Gem",
      "stance": "buy",
-     "why": "up 14% on 66.6M shares, holding above VWAP near the high"
+     "why": "up 14% on 66.7M shares, holding above VWAP near the high"
     },
     {
      "bot": "Sage",
